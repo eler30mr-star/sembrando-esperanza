@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -16788,6 +16788,236 @@
             "en": "The greatest expression of purpose is surrendering our lives as a living sacrifice to God. By saying 'Thy will be done' in your day, you have allowed the light of Christ to shine through your obedience. Rest in the center of His perfect will tonight.",
             "pt": "A maior expressão de propósito é render nossa vida como um sacrifício agradável a Deus. Ao dizer 'Seja feita a tua vontade' em sua jornada, você permitiu que a luz de Cristo brilhasse através da sua obediência. Descanse no centro da vontade perfeita d'Ele esta noite.",
             "fr": "La plus grande expression du dessein est d'offrir notre vie comme un sacrifice agréable à Dieu. En disant 'Que Ta volonté soit faite' au cours de ta journée, tu as permis à la lumière de Christ de briller à travers ton obéissance. Repose-toi au centre de Sa volonté parfaite ce soir."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera mantuviste hoy viva tu devoción al Señor en lo cotidiano?",
+        "en": "How did you keep your devotion to the Lord alive in your daily life today?",
+        "pt": "De que maneira você manteve hoje viva sua devoção ao Senhor no cotidiano?",
+        "fr": "Comment as-tu gardé aujourd'hui ta dévotion au Seigneur vivante dans ton quotidien ?"
+      },
+      "options": [
+        {
+          "id": "primicias_dia",
+          "label": {
+            "es": "Primicias del día",
+            "en": "Firstfruits of the day",
+            "pt": "Primícias do dia",
+            "fr": "Prémices du jour"
+          },
+          "responseTitle": {
+            "es": "Tu mañana pertenece a Dios",
+            "en": "Your morning belongs to God",
+            "pt": "Sua manhã pertence a Deus",
+            "fr": "Ton matin appartient à Dieu"
+          },
+          "responseText": {
+            "es": "Entregar los primeros pensamientos al Señor establece el tono de paz para todo el día.",
+            "en": "Giving your first thoughts to the Lord sets a tone of peace for the entire day.",
+            "pt": "Entregar os primeiros pensamentos ao Senhor define o tom de paz para todo o dia.",
+            "fr": "Remettre ses premières pensées au Seigneur donne le ton de la paix pour toute la journée."
+          },
+          "verses": [
+            "Salmos 5:3"
+          ],
+          "reflectionHeader": {
+            "es": "Un despertar con propósito",
+            "en": "An awakening with purpose",
+            "pt": "Um despertar com propósito",
+            "fr": "Un réveil avec un but"
+          },
+          "reflection": {
+            "es": "Al buscar a Dios antes que a las distracciones del mundo, reconoces Su soberanía. Este hábito no solo fortalece tu fe, sino que te prepara para enfrentar cualquier desafío con una perspectiva eterna.",
+            "en": "By seeking God before the world's distractions, you acknowledge His sovereignty. This habit not only strengthens your faith but prepares you to face any challenge with an eternal perspective.",
+            "pt": "Ao buscar a Deus antes das distrações do mundo, você reconhece Sua soberania. Este hábito não apenas fortalece sua fé, mas o prepara para enfrentar qualquer desafio com uma perspectiva eterna.",
+            "fr": "En cherchant Dieu avant les distractions du monde, tu reconnais Sa souveraineté. Cette habitude fortifie non seulement ta foi, mais te prépare à affronter tout défi avec une perspective éternelle."
+          }
+        },
+        {
+          "id": "admirar_creacion",
+          "label": {
+            "es": "Admirar su obra",
+            "en": "Admiring His work",
+            "pt": "Admirar Sua obra",
+            "fr": "Admirer Son œuvre"
+          },
+          "responseTitle": {
+            "es": "Dios habla en lo creado",
+            "en": "God speaks in creation",
+            "pt": "Deus fala na criação",
+            "fr": "Dieu parle dans la création"
+          },
+          "responseText": {
+            "es": "Encontraste un momento para ver la gloria de Dios en los detalles de la naturaleza y tu entorno.",
+            "en": "You found a moment to see God's glory in the details of nature and your surroundings.",
+            "pt": "Você encontrou um momento para ver a glória de Deus nos detalhes da natureza e ao seu redor.",
+            "fr": "Tu as trouvé un moment pour voir la gloire de Dieu dans les détails de la nature et de ton environnement."
+          },
+          "verses": [
+            "Salmos 19:1"
+          ],
+          "reflectionHeader": {
+            "es": "Testigos del Creador",
+            "en": "Witnesses of the Creator",
+            "pt": "Testemunhas do Criador",
+            "fr": "Témoins du Créateur"
+          },
+          "reflection": {
+            "es": "La creación es un recordatorio constante de la presencia de Dios. Al detenerte a contemplar Su obra, tu corazón se llena de asombro y gratitud, recordándote que el mismo Dios que sostiene el universo te sostiene a ti.",
+            "en": "Creation is a constant reminder of God's presence. By pausing to contemplate His work, your heart fills with wonder and gratitude, reminding you that the same God who sustains the universe sustains you.",
+            "pt": "A criação é um lembrete constante da presença de Deus. Ao parar para contemplar Sua obra, seu coração se enche de admiração e gratidão, lembrando que o mesmo Deus que sustenta o universo sustenta você.",
+            "fr": "La création est un rappel constant de la présence de Dieu. En t'arrêtant pour contempler Son œuvre, ton cœur se remplit d'émerveillement et de gratitude, te rappelant que le même Dieu qui soutient l'univers te soutient aussi."
+          }
+        },
+        {
+          "id": "obediencia_cotidiana",
+          "label": {
+            "es": "Obediencia sencilla",
+            "en": "Simple obedience",
+            "pt": "Obediência simples",
+            "fr": "Obéissance simple"
+          },
+          "responseTitle": {
+            "es": "El amor se muestra haciendo",
+            "en": "Love is shown by doing",
+            "pt": "O amor se mostra fazendo",
+            "fr": "L'amour se montre par les actes"
+          },
+          "responseText": {
+            "es": "Seguir la voz de Dios en las pequeñas decisiones es la forma más pura de devoción.",
+            "en": "Following God's voice in small decisions is the purest form of devotion.",
+            "pt": "Seguir a voz de Deus nas pequenas decisões é a forma mais pura de devoção.",
+            "fr": "Suivre la voix de Dieu dans les petites décisions est la forme la plus pure de dévotion."
+          },
+          "verses": [
+            "Juan 14:15"
+          ],
+          "reflectionHeader": {
+            "es": "Fe en movimiento",
+            "en": "Faith in motion",
+            "pt": "Fé em movimento",
+            "fr": "La foi en mouvement"
+          },
+          "reflection": {
+            "es": "La devoción no es solo un sentimiento, es una acción. Cada vez que eliges la verdad sobre la mentira o la amabilidad sobre el juicio, estás rindiendo un culto vivo que agrada profundamente al Padre.",
+            "en": "Devotion is not just a feeling, it is an action. Every time you choose truth over lies or kindness over judgment, you are offering a living worship that deeply pleases the Father.",
+            "pt": "A devoção não é apenas um sentimento, é uma ação. Cada vez que você escolhe a verdade em vez da mentira ou a bondade em vez do julgamento, está oferecendo um culto vivo que agrada profundamente ao Pai.",
+            "fr": "La dévotion n'est pas seulement un sentiment, c'est une action. Chaque fois que tu choisis la vérité plutôt que le mensonge ou la bonté plutôt que le jugement, tu offres un culte vivant qui plaît profondément au Père."
+          }
+        },
+        {
+          "id": "dialogo_constante",
+          "label": {
+            "es": "Charla constante",
+            "en": "Constant dialogue",
+            "pt": "Conversa constante",
+            "fr": "Dialogue constant"
+          },
+          "responseTitle": {
+            "es": "Nunca caminas solo",
+            "en": "You never walk alone",
+            "pt": "Você nunca caminha só",
+            "fr": "Tu ne marches jamais seul"
+          },
+          "responseText": {
+            "es": "Integrar a Dios en tu conversación interna transforma tu jornada en una oración continua.",
+            "en": "Integrating God into your internal conversation transforms your day into a continuous prayer.",
+            "pt": "Integrar Deus em sua conversa interna transforma sua jornada em uma oração contínua.",
+            "fr": "Intégrer Dieu dans ta conversation intérieure transforme ta journée en une prière continue."
+          },
+          "verses": [
+            "1 Tesalonicenses 5:17"
+          ],
+          "reflectionHeader": {
+            "es": "Comunión sin interrupción",
+            "en": "Uninterrupted communion",
+            "pt": "Comunhão ininterrupta",
+            "fr": "Communion ininterrompue"
+          },
+          "reflection": {
+            "es": "La oración no se limita a un lugar o tiempo específico. Mantener un diálogo abierto con el Espíritu Santo durante tus tareas diarias te permite recibir guía y consuelo en tiempo real, fortaleciendo tu espíritu.",
+            "en": "Prayer is not limited to a specific place or time. Keeping an open dialogue with the Holy Spirit during your daily tasks allows you to receive guidance and comfort in real time, strengthening your spirit.",
+            "pt": "A oração não se limita a um lugar ou tempo específico. Manter um diálogo aberto com o Espírito Santo durante suas tarefas diárias permite que você receba orientação e consolo em tempo real, fortalecendo seu espírito.",
+            "fr": "La prière ne se limite pas à un lieu ou un moment précis. Garder un dialogue ouvert avec l'Esprit Saint pendant tes tâches quotidiennes te permet de recevoir direction et réconfort en temps réel, fortifiant ton esprit."
+          }
+        },
+        {
+          "id": "palabra_activa",
+          "label": {
+            "es": "Palabra en mente",
+            "en": "Word in mind",
+            "pt": "Palavra na mente",
+            "fr": "Parole en tête"
+          },
+          "responseTitle": {
+            "es": "Una mente bien anclada",
+            "en": "A well-anchored mind",
+            "pt": "Uma mente bem ancorada",
+            "fr": "Un esprit bien ancré"
+          },
+          "responseText": {
+            "es": "Meditaste en una promesa bíblica mientras realizabas tus actividades, nutriendo tu fe.",
+            "en": "You meditated on a biblical promise while going about your activities, nourishing your faith.",
+            "pt": "Você meditou em uma promessa bíblica enquanto realizava suas atividades, nutrindo sua fé.",
+            "fr": "Tu as médité une promesse biblique tout en vaquant à tes occupations, nourrissant ta foi."
+          },
+          "verses": [
+            "Josué 1:8"
+          ],
+          "reflectionHeader": {
+            "es": "Nutrición espiritual",
+            "en": "Spiritual nourishment",
+            "pt": "Nutrição espiritual",
+            "fr": "Nourriture spirituelle"
+          },
+          "reflection": {
+            "es": "Llevar la Palabra de Dios en el pensamiento es como un escudo contra la ansiedad. Al rumiar Sus promesas, permites que la Verdad moldee tus reacciones y te llene de la seguridad que solo Su consejo puede dar.",
+            "en": "Carrying God's Word in your thoughts is like a shield against anxiety. By dwelling on His promises, you allow Truth to shape your reactions and fill you with the security that only His counsel can provide.",
+            "pt": "Levar a Palavra de Deus no pensamento é como um escudo contra a ansiedade. Ao meditar em Suas promessas, você permite que a Verdade molde suas reações e o preencha com a segurança que só o Seu conselho pode dar.",
+            "fr": "Porter la Parole de Dieu dans ses pensées est comme un bouclier contre l'anxiété. En ruminant Ses promesses, tu permets à la Vérité de façonner tes réactions et de te remplir de la sécurité que seul Son conseil peut donner."
+          }
+        },
+        {
+          "id": "trabajo_como_altar",
+          "label": {
+            "es": "Trabajo como altar",
+            "en": "Work as an altar",
+            "pt": "Trabalho como altar",
+            "fr": "Travail comme autel"
+          },
+          "responseTitle": {
+            "es": "Tu esfuerzo es adoración",
+            "en": "Your effort is worship",
+            "pt": "Seu esforço é adoração",
+            "fr": "Ton effort est une adoration"
+          },
+          "responseText": {
+            "es": "Hiciste tus labores con excelencia y dedicación, ofreciéndolas como un regalo para el Señor.",
+            "en": "You performed your tasks with excellence and dedication, offering them as a gift to the Lord.",
+            "pt": "Você realizou suas tarefas com excelência e dedicação, oferecendo-as como um presente para o Senhor.",
+            "fr": "Tu as accompli tes tâches avec excellence et dévouement, les offrant comme un cadeau au Seigneur."
+          },
+          "verses": [
+            "1 Corintios 10:31"
+          ],
+          "reflectionHeader": {
+            "es": "Santificando lo ordinario",
+            "en": "Sanctifying the ordinary",
+            "pt": "Santificando o ordinário",
+            "fr": "Sanctifier l'ordinaire"
+          },
+          "reflection": {
+            "es": "No hay separación entre lo sagrado y lo secular cuando todo se hace para Dios. Tu diligencia y buena actitud en el trabajo o el estudio son un testimonio poderoso de que Cristo vive en ti y reina en cada área de tu vida.",
+            "en": "There is no separation between the sacred and the secular when everything is done for God. Your diligence and good attitude in work or study are a powerful testimony that Christ lives in you and reigns in every area of your life.",
+            "pt": "Não há separação entre o sagrado e o secular quando tudo é feito para Deus. Sua diligência e boa atitude no trabalho ou estudo são um testemunho poderoso de que Cristo vive em você e reina em cada área de sua vida.",
+            "fr": "Il n'y a pas de séparation entre le sacré et le séculier quand tout est fait pour Dieu. Ta diligence et ta bonne attitude au travail ou dans les études sont un témoignage puissant que Christ vit en toi et règne sur chaque domaine de ta vie."
           }
         }
       ]
