@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -17018,6 +17018,236 @@
             "en": "There is no separation between the sacred and the secular when everything is done for God. Your diligence and good attitude in work or study are a powerful testimony that Christ lives in you and reigns in every area of your life.",
             "pt": "Não há separação entre o sagrado e o secular quando tudo é feito para Deus. Sua diligência e boa atitude no trabalho ou estudo são um testemunho poderoso de que Cristo vive em você e reina em cada área de sua vida.",
             "fr": "Il n'y a pas de séparation entre le sacré et le séculier quand tout est fait pour Dieu. Ta diligence et ta bonne attitude au travail ou dans les études sont un témoignage puissant que Christ vit en toi et règne sur chaque domaine de ta vie."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera reflejaste hoy la mansedumbre de Cristo en tu trato con otros?",
+        "en": "In what way did you reflect the gentleness of Christ in your dealings with others today?",
+        "pt": "De que maneira você refletiu hoje a mansidão de Cristo em seu trato com os outros?",
+        "fr": "De quelle manière as-tu reflété aujourd'hui la douceur de Christ dans tes rapports avec autrui ?"
+      },
+      "options": [
+        {
+          "id": "listen_with_heart",
+          "label": {
+            "es": "Escucha atenta",
+            "en": "Attentive listening",
+            "pt": "Escuta atenta",
+            "fr": "Écoute attentive"
+          },
+          "responseTitle": {
+            "es": "Oído que ama",
+            "en": "Ear that loves",
+            "pt": "Ouvido que ama",
+            "fr": "Une oreille aimante"
+          },
+          "responseText": {
+            "es": "Al escuchar con paciencia, le diste un lugar al prójimo en tu corazón, imitando la escucha de Dios.",
+            "en": "By listening with patience, you gave your neighbor a place in your heart, imitating God's own listening.",
+            "pt": "Ao ouvir com paciência, você deu um lugar ao próximo em seu coração, imitando a escuta de Deus.",
+            "fr": "En écoutant avec patience, tu as fait une place à ton prochain dans ton cœur, imitant l'écoute de Dieu."
+          },
+          "verses": [
+            "Santiago 1:19"
+          ],
+          "reflectionHeader": {
+            "es": "Un oído santificado",
+            "en": "A sanctified ear",
+            "pt": "Um ouvido santificado",
+            "fr": "Une oreille sanctifiée"
+          },
+          "reflection": {
+            "es": "El silencio ante el otro es a menudo la forma más alta de caridad, permitiendo que la voz de Dios sea escuchada.",
+            "en": "Silence before another is often the highest form of charity, allowing God's voice to be heard.",
+            "pt": "O silêncio diante do outro é muitas vezes a forma mais alta de caridade, permitindo que a voz de Deus seja ouvida.",
+            "fr": "Le silence devant l'autre est souvent la forme la plus élevée de charité, permettant à la voix de Dieu d'être entendue."
+          }
+        },
+        {
+          "id": "soft_answers",
+          "label": {
+            "es": "Palabras suaves",
+            "en": "Gentle words",
+            "pt": "Palavras suaves",
+            "fr": "Paroles douces"
+          },
+          "responseTitle": {
+            "es": "Lengua que sana",
+            "en": "Tongue that heals",
+            "pt": "Língua que cura",
+            "fr": "Langue qui guérit"
+          },
+          "responseText": {
+            "es": "Tus palabras fueron medicina para el alma de quien te rodea, trayendo vida y no destrucción.",
+            "en": "Your words were medicine for the souls around you, bringing life instead of destruction.",
+            "pt": "Suas palavras foram remédio para a alma de quem te rodeia, trazendo vida e não destruição.",
+            "fr": "Tes paroles ont été un remède pour l'âme de ceux qui t'entourent, apportant la vie et non la destruction."
+          },
+          "verses": [
+            "Proverbios 15:4"
+          ],
+          "reflectionHeader": {
+            "es": "El poder de la dulzura",
+            "en": "The power of sweetness",
+            "pt": "O poder da doçura",
+            "fr": "Le pouvoir de la douceur"
+          },
+          "reflection": {
+            "es": "Una respuesta blanda tiene el poder de calmar tormentas internas y abrir puertas que el enojo mantiene cerradas.",
+            "en": "A soft answer has the power to calm internal storms and open doors that anger keeps shut.",
+            "pt": "Uma resposta branda tem o poder de acalmar tempestades internas e abrir portas que a raiva mantém fechadas.",
+            "fr": "Une réponse douce a le pouvoir de calmer les tempêtes intérieures et d'ouvrir des portes que la colère maintient fermées."
+          }
+        },
+        {
+          "id": "merciful_touch",
+          "label": {
+            "es": "Compasión activa",
+            "en": "Active compassion",
+            "pt": "Compaixão ativa",
+            "fr": "Compassion active"
+          },
+          "responseTitle": {
+            "es": "Corazón de Padre",
+            "en": "Father's heart",
+            "pt": "Coração de Pai",
+            "fr": "Cœur de Père"
+          },
+          "responseText": {
+            "es": "Al no juzgar y mostrar misericordia, permitiste que el amor incondicional del Padre fluyera a través de ti.",
+            "en": "By not judging and showing mercy, you allowed the Father's unconditional love to flow through you.",
+            "pt": "Ao não julgar e mostrar misericórdia, você permitiu que o amor incondicional do Pai fluísse através de você.",
+            "fr": "En ne jugeant pas et en faisant preuve de miséricorde, tu as laissé l'amour inconditionnel du Père couler à travers toi."
+          },
+          "verses": [
+            "Lucas 6:36"
+          ],
+          "reflectionHeader": {
+            "es": "Reflejo de la Gracia",
+            "en": "Reflection of Grace",
+            "pt": "Reflexo da Graça",
+            "fr": "Reflet de la Grâce"
+          },
+          "reflection": {
+            "es": "La misericordia no es ignorar el error, sino amar por encima de él, tal como Dios nos ama cada noche.",
+            "en": "Mercy is not ignoring error, but loving above it, just as God loves us every night.",
+            "pt": "A misericórdia não é ignorar o erro, mas amar acima dele, tal como Deus nos ama todas as noites.",
+            "fr": "La miséricorde n'est pas ignorer l'erreur, mais aimer par-dessus celle-ci, tout comme Dieu nous aime chaque soir."
+          }
+        },
+        {
+          "id": "harmony_seeker",
+          "label": {
+            "es": "Crear armonía",
+            "en": "Create harmony",
+            "pt": "Criar harmonia",
+            "fr": "Créer l'harmonie"
+          },
+          "responseTitle": {
+            "es": "Constructor de paz",
+            "en": "Peace builder",
+            "pt": "Construtor de paz",
+            "fr": "Artisan de paix"
+          },
+          "responseText": {
+            "es": "Buscaste la reconciliación y el entendimiento, trayendo un trozo del cielo a la tierra en este día.",
+            "en": "You sought reconciliation and understanding, bringing a piece of heaven to earth this day.",
+            "pt": "Você buscou a reconciliação e o entendimento, trazendo um pedaço do céu à terra neste dia.",
+            "fr": "Tu as cherché la réconciliation et la compréhension, apportant un morceau de ciel sur terre aujourd'hui."
+          },
+          "verses": [
+            "Romanos 12:18"
+          ],
+          "reflectionHeader": {
+            "es": "El Reino en unidad",
+            "en": "The Kingdom in unity",
+            "pt": "O Reino em unidade",
+            "fr": "Le Royaume en unité"
+          },
+          "reflection": {
+            "es": "Donde hay unidad, Dios envía bendición. Tu esfuerzo por la paz es una ofrenda preciosa ante Sus ojos.",
+            "en": "Where there is unity, God sends blessing. Your effort for peace is a precious offering in His eyes.",
+            "pt": "Onde há unidade, Deus envia bênção. Seu esforço pela paz é uma oferta preciosa diante de Seus olhos.",
+            "fr": "Là où il y a l'unité, Dieu envoie la bénédiction. Ton effort pour la paix est une offrande précieuse à Ses yeux."
+          }
+        },
+        {
+          "id": "cheerful_help",
+          "label": {
+            "es": "Servicio alegre",
+            "en": "Joyful service",
+            "pt": "Serviço alegre",
+            "fr": "Service joyeux"
+          },
+          "responseTitle": {
+            "es": "Alegría al servir",
+            "en": "Joy in serving",
+            "pt": "Alegria ao servir",
+            "fr": "La joie de servir"
+          },
+          "responseText": {
+            "es": "Tu disposición alegre convirtió una tarea común en un acto de adoración genuino al Señor.",
+            "en": "Your cheerful disposition turned a common task into a genuine act of worship to the Lord.",
+            "pt": "Sua disposição alegre transformou uma tarefa comum em um ato de adoração genuíno ao Senhor.",
+            "fr": "Ta disposition joyeuse a transformé une tâche commune en un acte d'adoration authentique pour le Seigneur."
+          },
+          "verses": [
+            "Salmos 100:2"
+          ],
+          "reflectionHeader": {
+            "es": "Luz en la rutina",
+            "en": "Light in the routine",
+            "pt": "Luz na rotina",
+            "fr": "Lumière dans la routine"
+          },
+          "reflection": {
+            "es": "El servicio hecho con gozo quita la carga del deber y la transforma en la libertad de los hijos de Dios.",
+            "en": "Service done with joy removes the burden of duty and transforms it into the freedom of God's children.",
+            "pt": "O serviço feito com alegria remove o peso do dever e o transforma na liberdade dos filhos de Deus.",
+            "fr": "Le service accompli avec joie ôte le fardeau du devoir et le transforme en la liberté des enfants de Dieu."
+          }
+        },
+        {
+          "id": "gentle_correction",
+          "label": {
+            "es": "Restaurar con amor",
+            "en": "Restore with love",
+            "pt": "Restaurar com amor",
+            "fr": "Restaurer avec amour"
+          },
+          "responseTitle": {
+            "es": "Humildad compartida",
+            "en": "Shared humility",
+            "pt": "Humildade compartilhada",
+            "fr": "Humilité partagée"
+          },
+          "responseText": {
+            "es": "Enfrentaste las fallas ajenas con humildad, recordando tu propia fragilidad y la gracia que te sostiene.",
+            "en": "You faced others' flaws with humility, remembering your own fragility and the grace that sustains you.",
+            "pt": "Você enfrentou as falhas alheias com humildade, lembrando sua própria fragilidade e a graça que o sustenta.",
+            "fr": "Tu as fait face aux fautes d'autrui avec humilité, te souvenant de ta propre fragilité et de la grâce qui te soutient."
+          },
+          "verses": [
+            "Gálatas 6:1"
+          ],
+          "reflectionHeader": {
+            "es": "La mansedumbre del redimido",
+            "en": "The meekness of the redeemed",
+            "pt": "A mansidão do redimido",
+            "fr": "La douceur du racheté"
+          },
+          "reflection": {
+            "es": "No restauramos para sentirnos superiores, sino para que nadie se quede atrás en el camino de la fe.",
+            "en": "We do not restore to feel superior, but so that no one is left behind on the path of faith.",
+            "pt": "Não restauramos para nos sentirmos superiores, mas para que ninguém fique para trás no caminho da fé.",
+            "fr": "Nous ne restaurons pas pour nous sentir supérieurs, mais pour que personne ne reste en arrière sur le chemin de la foi."
           }
         }
       ]
