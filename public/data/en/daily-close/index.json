@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -17248,6 +17248,236 @@
             "en": "We do not restore to feel superior, but so that no one is left behind on the path of faith.",
             "pt": "Não restauramos para nos sentirmos superiores, mas para que ninguém fique para trás no caminho da fé.",
             "fr": "Nous ne restaurons pas pour nous sentir supérieurs, mais pour que personne ne reste en arrière sur le chemin de la foi."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera experimentaste la cercanía de Dios en tus actividades de hoy?",
+        "en": "In what way did you experience God's closeness during your activities today?",
+        "pt": "De que maneira você experimentou a proximidade de Deus em suas atividades de hoje?",
+        "fr": "De quelle manière as-tu ressenti la présence de Dieu dans tes activités aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "oracion_silenciosa",
+          "label": {
+            "es": "Plegarias breves",
+            "en": "Short prayers",
+            "pt": "Orações breves",
+            "fr": "Courtes prières"
+          },
+          "responseTitle": {
+            "es": "Dios escucha cada suspiro del alma",
+            "en": "God hears every whisper of the soul",
+            "pt": "Deus ouve cada sussurro da alma",
+            "fr": "Dieu entend chaque soupir de l'âme"
+          },
+          "responseText": {
+            "es": "Buscar a Dios en lo sencillo renueva la mente y el corazón en medio del ajetreo.",
+            "en": "Seeking God in simple moments renews mind and heart amidst daily busyness.",
+            "pt": "Buscar a Deus no simples renova a mente e o coração no meio da agitação.",
+            "fr": "Chercher Dieu dans les choses simples renouvelle l'esprit et le cœur au milieu de l'agitation."
+          },
+          "verses": [
+            "Salmos 145:18"
+          ],
+          "reflectionHeader": {
+            "es": "Un diálogo continuo con el Creador",
+            "en": "A continuous dialogue with the Creator",
+            "pt": "Um diálogo contínuo com o Criador",
+            "fr": "Un dialogue continu avec le Créateur"
+          },
+          "reflection": {
+            "es": "No se necesitan largas horas para conectar con el Padre. Al entregarle pequeñas oraciones a lo largo del día, reconoces que Él camina a tu lado. Esta noche, descansa sabiendo que tus peticiones están guardadas en sus manos.",
+            "en": "It does not take long hours to connect with the Father. By offering small prayers throughout the day, you acknowledge He walks beside you. Tonight, rest knowing your requests are kept in His hands.",
+            "pt": "Não são necessárias largas horas para se conectar com o Pai. Ao oferecer pequenas orações ao longo do dia, você reconhece que Ele caminha ao seu lado. Esta noite, descanse sabendo que seus pedidos estão guardados nas mãos dEle.",
+            "fr": "Il ne faut pas de longues heures pour se connecter avec le Père. En lui offrant de courtes prières tout au long de la journée, tu reconnais qu'Il marche à tes côtés. Ce soir, repose-toi en sachant que tes requêtes sont entre Ses mains."
+          }
+        },
+        {
+          "id": "asombro_creacion",
+          "label": {
+            "es": "Asombro en lo cotidiano",
+            "en": "Awe in everyday life",
+            "pt": "Espanto no cotidiano",
+            "fr": "Émerveillement quotidien"
+          },
+          "responseTitle": {
+            "es": "La creación proclama la gloria divina",
+            "en": "Creation proclaims divine glory",
+            "pt": "A criação proclama a glória divina",
+            "fr": "La création proclame la gloire divine"
+          },
+          "responseText": {
+            "es": "Detenerse a contemplar los detalles del día nos recuerda la grandeza de nuestro Creador.",
+            "en": "Pausing to contemplate the day's details reminds us of our Creator's greatness.",
+            "pt": "Parar para contemplar os detalhes do dia nos lembra da grandeza do nosso Criador.",
+            "fr": "S'arrêter pour contempler les détails de la journée nous rappelle la grandeur de notre Créateur."
+          },
+          "verses": [
+            "Salmos 8:3-4"
+          ],
+          "reflectionHeader": {
+            "es": "La huella de Dios en lo sencillo",
+            "en": "God's imprint in simple things",
+            "pt": "A pegada de Deus no simples",
+            "fr": "L'empreinte de Dieu dans le simple"
+          },
+          "reflection": {
+            "es": "Cuando abres los ojos a las maravillas cotidianas, tu espíritu comprende que el mismo Dios que sostiene el universo cuida de ti. Deja ir las tensiones del día y contempla la fidelidad del Señor que permanece para siempre.",
+            "en": "When you open your eyes to daily wonders, your spirit realizes that the same God who holds the universe takes care of you. Let go of the day's tensions and contemplate the Lord's enduring faithfulness.",
+            "pt": "Quando você abre os olhos para as maravilhas cotidianas, seu espírito compreende que o mesmo Deus que sustenta o universo cuida de você. Deixe ir as tensões do dia e contemple a fidelidade do Senhor.",
+            "fr": "Lorsque tu ouvres les yeux sur les merveilles quotidiennes, ton esprit comprend que le même Dieu qui soutient l'univers prend soin de toi. Laisse aller les tensions de la journée et contemple la fidélité du Seigneur."
+          }
+        },
+        {
+          "id": "consuelo_compartido",
+          "label": {
+            "es": "Consuelo compartido",
+            "en": "Shared comfort",
+            "pt": "Consolo compartilhado",
+            "fr": "Réconfort partagé"
+          },
+          "responseTitle": {
+            "es": "El Señor reconforta el espíritu",
+            "en": "The Lord comforts the spirit",
+            "pt": "O Senhor reconforta o espírito",
+            "fr": "Le Seigneur réconforte l'esprit"
+          },
+          "responseText": {
+            "es": "Experimentar la ternura de Dios a través de un gesto o palabra renueva la esperanza interior.",
+            "en": "Experiencing God's tenderness through a gesture or word renews inner hope.",
+            "pt": "Experimentar a ternura de Deus através de um gesto ou palavra renova a esperança interior.",
+            "fr": "Faire l'expérience de la tendresse de Dieu à travers un geste ou un mot renouvelle l'espoir."
+          },
+          "verses": [
+            "2 Corintios 1:4"
+          ],
+          "reflectionHeader": {
+            "es": "Canal de la compasión divina",
+            "en": "Channel of divine compassion",
+            "pt": "Canal da compaixão divina",
+            "fr": "Canal de la compassion divine"
+          },
+          "reflection": {
+            "es": "Dios nos acompaña en cada momento de necesidad y nos capacita para extender esa misma paz a quienes nos rodean. Al cerrar este día, permite que su amor sane todo cansancio y te envuelva en una calma profunda.",
+            "en": "God accompanies us in every moment of need and empowers us to extend that same peace to those around us. As this day ends, allow His love to heal all weariness and wrap you in deep calm.",
+            "pt": "Deus nos acompanha em cada momento de necessidade e nos capacita a estender essa mesma paz aos que nos cercam. Ao fechar este dia, permita que Seu amor cure todo cansaço e o envolva em profunda calma.",
+            "fr": "Dieu nous accompagne dans chaque moment de besoin et nous donne la capacité d'étendre cette même paix à ceux qui nous entourent. En fermant cette journée, laisse Son amour guérir toute fatigue et t'envelopper d'un calme profond."
+          }
+        },
+        {
+          "id": "serenidad_en_espera",
+          "label": {
+            "es": "Serenidad en la espera",
+            "en": "Serenity in waiting",
+            "pt": "Serenidade na espera",
+            "fr": "Sérénité dans l'attente"
+          },
+          "responseTitle": {
+            "es": "Dios obra a su debido tiempo",
+            "en": "God works in His proper time",
+            "pt": "Deus atua no tempo certo",
+            "fr": "Dieu agit en Son temps"
+          },
+          "responseText": {
+            "es": "Confiar sin apurar los procesos nos permite vivir con calma y profunda certeza espiritual.",
+            "en": "Trusting without rushing processes lets us live with calm and deep spiritual certainty.",
+            "pt": "Confiar sem apressar os processos nos permite viver com calma e profunda certeza espiritual.",
+            "fr": "Faire confiance sans précipiter les choses nous permet de vivre dans le calme et la certitude."
+          },
+          "verses": [
+            "Salmos 27:14"
+          ],
+          "reflectionHeader": {
+            "es": "La paz de aguardar en el Señor",
+            "en": "The peace of waiting on the Lord",
+            "pt": "A paz de esperar no Senhor",
+            "fr": "La paix de l'attente du Seigneur"
+          },
+          "reflection": {
+            "es": "Aprender a esperar con paciencia es un acto de fe reverente. Dios sostiene tus tiempos y no llega tarde. Al recostarte hoy, suelta la prisa del mañana y descansa en la fidelidad de sus promesas eternas.",
+            "en": "Learning to wait patiently is an act of reverent faith. God holds your times and is never late. As you lie down today, let go of tomorrow's hurry and rest in the faithfulness of His eternal promises.",
+            "pt": "Aprender a esperar com paciência é um ato de fé reverente. Deus segura seus tempos e não se atrasa. Ao se deitar hoje, solte a pressa do amanhã e descanse na fidelidade de Suas promessas eternas.",
+            "fr": "Apprendre à attendre avec patience est un acte de foi. Dieu tient tes temps entre Ses mains et n'arrive jamais en retard. En te couchant aujourd'hui, abandonne la hâte de demain et repose-toi dans la fidélité de Ses promesses."
+          }
+        },
+        {
+          "id": "proteccion_en_camino",
+          "label": {
+            "es": "Cuidado en el camino",
+            "en": "Care on the journey",
+            "pt": "Cuidado no caminho",
+            "fr": "Protection en chemin"
+          },
+          "responseTitle": {
+            "es": "El Señor guarda tus pasos",
+            "en": "The Lord guards your steps",
+            "pt": "O Senhor guarda teus passos",
+            "fr": "Le Seigneur garde tes pas"
+          },
+          "responseText": {
+            "es": "Reconocer la mano de Dios guiando cada traslado y decisión llena la vida de seguridad.",
+            "en": "Recognizing God's hand guiding every move and decision fills life with security.",
+            "pt": "Reconhecer a mão de Deus guiando cada passo e decisão enche a vida de segurança.",
+            "fr": "Reconnaître la main de Dieu guidant chaque mouvement et décision remplit la vie de sécurité."
+          },
+          "verses": [
+            "Proverbios 3:6"
+          ],
+          "reflectionHeader": {
+            "es": "Guiados por la gracia divina",
+            "en": "Guided by divine grace",
+            "pt": "Guiados pela graça divina",
+            "fr": "Guidés par la grâce divine"
+          },
+          "reflection": {
+            "es": "En cada trayecto y en cada encrucijada del día, el Señor ha velado por ti. Su mano invisible aparta los peligros y alinea tus caminos. Acuéstate esta noche reconociendo que tu vida está firme bajo su amparo.",
+            "en": "In every journey and crossroads of the day, the Lord has watched over you. His invisible hand turns away danger and aligns your paths. Sleep tonight knowing your life stands firm under His protection.",
+            "pt": "Em cada caminho e encruzilhada do dia, o Senhor cuidou de você. Sua mão invisível afasta os perigos e alinha seus caminhos. Deite-se esta noite reconhecendo que sua vida está firme sob o amparo dEle.",
+            "fr": "Dans chaque trajet et carrefour de la journée, le Seigneur a veillé sur toi. Sa main invisible éloigne les dangers et aligne tes chemins. Couche-toi ce soir en sachant que ta vie est ferme sous Sa protection."
+          }
+        },
+        {
+          "id": "pensamiento_renovado",
+          "label": {
+            "es": "Pensamientos en paz",
+            "en": "Peaceful thoughts",
+            "pt": "Pensamentos em paz",
+            "fr": "Pensées en paix"
+          },
+          "responseTitle": {
+            "es": "Dios guarda la mente del creyente",
+            "en": "God guards the believer's mind",
+            "pt": "Deus guarda a mente do crente",
+            "fr": "Dieu garde l'esprit du croyant"
+          },
+          "responseText": {
+            "es": "Enfocar la mente en lo puro y verdadero disipa la ansiedad y llena el espíritu de quietud.",
+            "en": "Focusing the mind on what is pure and true dispels anxiety and fills the spirit with quiet.",
+            "pt": "Focar a mente no que é puro e verdadeiro dissipa a ansiedade e enche o espírito de quietude.",
+            "fr": "Focaliser son esprit sur ce qui est pur et vrai dissipe l'anxiété et remplit l'esprit de calme."
+          },
+          "verses": [
+            "Filipenses 4:8"
+          ],
+          "reflectionHeader": {
+            "es": "La serenidad de una mente sana",
+            "en": "The serenity of a healthy mind",
+            "pt": "A serenidade de uma mente sã",
+            "fr": "La sérénité d'un esprit sain"
+          },
+          "reflection": {
+            "es": "Cuando entregas tus pensamientos al Señor, la turbación pierde su fuerza. Meditar en su bondad limpia la mente del ruido y prepara el corazón para un sueño tranquilo. Ríndete hoy al descanso que Dios te regala.",
+            "en": "When you surrender your thoughts to the Lord, turmoil loses its power. Meditating on His goodness cleanses the mind of noise and prepares the heart for peaceful sleep. Surrender today to the rest God gives you.",
+            "pt": "Quando você entrega seus pensamentos ao Senhor, a agitação perde a força. Meditar em Sua bondade limpa a mente do ruído e prepara o coração para um sono tranquilo. Entregue-se hoje ao descanso que Deus lhe dá.",
+            "fr": "Lorsque tu remets tes pensées au Seigneur, l'agitation perd sa force. Méditer sur Sa bonté purifie l'esprit du bruit et prépare le cœur à un sommeil paisible. Abandonne-toi aujourd'hui au repos que Dieu te donne."
           }
         }
       ]
