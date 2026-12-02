@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -17478,6 +17478,236 @@
             "en": "When you surrender your thoughts to the Lord, turmoil loses its power. Meditating on His goodness cleanses the mind of noise and prepares the heart for peaceful sleep. Surrender today to the rest God gives you.",
             "pt": "Quando você entrega seus pensamentos ao Senhor, a agitação perde a força. Meditar em Sua bondade limpa a mente do ruído e prepara o coração para um sono tranquilo. Entregue-se hoje ao descanso que Deus lhe dá.",
             "fr": "Lorsque tu remets tes pensées au Seigneur, l'agitation perd sa force. Méditer sur Sa bonté purifie l'esprit du bruit et prépare le cœur à un sommeil paisible. Abandonne-toi aujourd'hui au repos que Dieu te donne."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera permitiste que el Espíritu Santo guiara tus acciones hoy?",
+        "en": "How did you allow the Holy Spirit to guide your actions today?",
+        "pt": "De que maneira você permitiu que o Espírito Santo guiasse suas ações hoje?",
+        "fr": "De quelle manière as-tu laissé le Saint-Esprit guider tes actions aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "impulso_del_espiritu",
+          "label": {
+            "es": "Seguir impulsos",
+            "en": "Following nudges",
+            "pt": "Seguir impulsos",
+            "fr": "Suivre l'élan"
+          },
+          "responseTitle": {
+            "es": "Sensibilidad al Espíritu",
+            "en": "Sensitivity to the Spirit",
+            "pt": "Sensibilidade ao Espírito",
+            "fr": "Sensibilité à l'Esprit"
+          },
+          "responseText": {
+            "es": "Has estado atento a los suaves impulsos del Consolador para actuar con gracia.",
+            "en": "You have been attentive to the Comforter's gentle nudges to act with grace.",
+            "pt": "Você esteve atento aos impulsos suaves do Consolador para agir com graça.",
+            "fr": "Tu as été attentif aux douces impulsions du Consolateur pour agir avec grâce."
+          },
+          "verses": [
+            "Hechos 16:6"
+          ],
+          "reflectionHeader": {
+            "es": "Oído atento",
+            "en": "Attentive ear",
+            "pt": "Ouvido atento",
+            "fr": "Oreille attentive"
+          },
+          "reflection": {
+            "es": "A veces Dios nos guía no solo por lo que debemos hacer, sino por lo que debemos evitar. Tu disposición a escuchar Su susurro hoy es una señal de crecimiento espiritual profundo.",
+            "en": "Sometimes God guides us not only by what we should do, but by what we should avoid. Your willingness to listen to His whisper today is a sign of deep spiritual growth.",
+            "pt": "Às vezes Deus nos guia não apenas pelo que devemos fazer, mas pelo que devemos evitar. Sua disposição em ouvir Seu sussurro hoje é um sinal de profundo crescimento espiritual.",
+            "fr": "Parfois, Dieu nous guide non seulement par ce que nous devons faire, mais aussi par ce que nous devons éviter. Ta volonté d'écouter Son murmure aujourd'hui est un signe de croissance spirituelle profonde."
+          }
+        },
+        {
+          "id": "paz_del_espiritu",
+          "label": {
+            "es": "Mente en calma",
+            "en": "Mind at peace",
+            "pt": "Mente em calma",
+            "fr": "Esprit en paix"
+          },
+          "responseTitle": {
+            "es": "Paz sobrenatural",
+            "en": "Supernatural peace",
+            "pt": "Paz sobrenatural",
+            "fr": "Paix surnaturelle"
+          },
+          "responseText": {
+            "es": "Elegiste fijar tu mente en lo espiritual, hallando reposo en medio de las tareas.",
+            "en": "You chose to set your mind on spiritual things, finding rest amidst your tasks.",
+            "pt": "Você escolheu fixar sua mente no espiritual, encontrando descanso em meio às tarefas.",
+            "fr": "Tu as choisi de fixer ton esprit sur le spirituel, trouvant le repos au milieu des tâches."
+          },
+          "verses": [
+            "Romanos 8:6"
+          ],
+          "reflectionHeader": {
+            "es": "Vida y paz",
+            "en": "Life and peace",
+            "pt": "Vida e paz",
+            "fr": "Vie et paix"
+          },
+          "reflection": {
+            "es": "Ocuparse del Espíritu es vida y paz. Al entregar tus pensamientos al control divino, permites que Su serenidad gobierne tu corazón más allá de cualquier circunstancia externa.",
+            "en": "To be minded of the Spirit is life and peace. By surrendering your thoughts to divine control, you allow His serenity to rule your heart beyond any external circumstances.",
+            "pt": "Ocupar-se do Espírito é vida e paz. Ao entregar seus pensamentos ao controle divino, você permite que Sua serenidade governe seu coração além de qualquer circunstância externa.",
+            "fr": "S'attacher aux choses de l'Esprit, c'est la vie et la paix. En abandonnant tes pensées au contrôle divin, tu laisses Sa sérénité gouverner ton cœur au-delà de toute circonstance extérieure."
+          }
+        },
+        {
+          "id": "fuerza_del_espiritu",
+          "label": {
+            "es": "Fortaleza interna",
+            "en": "Inner strength",
+            "pt": "Fortaleza interna",
+            "fr": "Force intérieure"
+          },
+          "responseTitle": {
+            "es": "Poder en el interior",
+            "en": "Power within",
+            "pt": "Poder no interior",
+            "fr": "Puissance intérieure"
+          },
+          "responseText": {
+            "es": "Buscaste al Espíritu para obtener la fuerza necesaria para enfrentar tus desafíos.",
+            "en": "You sought the Spirit for the strength needed to face your challenges.",
+            "pt": "Você buscou o Espírito para obter a força necessária para enfrentar seus desafios.",
+            "fr": "Tu as cherché l'Esprit pour obtenir la force nécessaire pour affronter tes défis."
+          },
+          "verses": [
+            "Efesios 3:16"
+          ],
+          "reflectionHeader": {
+            "es": "Hombre interior",
+            "en": "Inner man",
+            "pt": "Homem interior",
+            "fr": "L'homme intérieur"
+          },
+          "reflection": {
+            "es": "No dependes de tus propias energías agotables. El Espíritu de Dios fortalece tu ser interior, dándote la resistencia y el valor para terminar el día con victoria y propósito.",
+            "en": "You do not depend on your own exhaustible energies. God's Spirit strengthens your inner being, giving you the endurance and courage to finish the day with victory and purpose.",
+            "pt": "Você não depende de suas próprias energias exauríveis. O Espírito de Deus fortalece o seu ser interior, dando-lhe a resistência e a coragem para terminar o dia com vitória e propósito.",
+            "fr": "Tu ne dépends pas de tes propres énergies épuisables. L'Esprit de Dieu fortifie ton être intérieur, te donnant l'endurance et le courage de terminer la journée avec victoire et dessein."
+          }
+        },
+        {
+          "id": "amor_del_espiritu",
+          "label": {
+            "es": "Corazón paciente",
+            "en": "Patient heart",
+            "pt": "Coração paciente",
+            "fr": "Cœur patient"
+          },
+          "responseTitle": {
+            "es": "Amor derramado",
+            "en": "Love poured out",
+            "pt": "Amor derramado",
+            "fr": "Amour répandu"
+          },
+          "responseText": {
+            "es": "Permitiste que el amor de Dios fluyera a través de ti hacia quienes te rodean.",
+            "en": "You allowed God's love to flow through you to those around you.",
+            "pt": "Você permitiu que o amor de Deus fluísse através de você para aqueles ao seu redor.",
+            "fr": "Tu as permis à l'amour de Dieu de couler à travers toi vers ceux qui t'entourent."
+          },
+          "verses": [
+            "Romanos 5:5"
+          ],
+          "reflectionHeader": {
+            "es": "Gracia compartida",
+            "en": "Shared grace",
+            "pt": "Graça compartilhada",
+            "fr": "Grâce partagée"
+          },
+          "reflection": {
+            "es": "El amor que mostraste hoy no fue un esfuerzo humano, sino el fruto del Espíritu Santo obrando en tu corazón. Ese amor es la mayor evidencia de Su presencia en tu vida diaria.",
+            "en": "The love you showed today was not a human effort, but the fruit of the Holy Spirit working in your heart. That love is the greatest evidence of His presence in your daily life.",
+            "pt": "O amor que você demonstrou hoje não foi um esforço humano, mas o fruto do Espírito Santo agindo em seu coração. Esse amor é a maior evidência de Sua presença em sua vida diária.",
+            "fr": "L'amour que tu as manifesté aujourd'hui n'était pas un effort humain, mais le fruit du Saint-Esprit agissant dans ton cœur. Cet amour est la plus grande preuve de Sa présence dans ta vie."
+          }
+        },
+        {
+          "id": "guia_del_espiritu",
+          "label": {
+            "es": "Sabiduría diaria",
+            "en": "Daily wisdom",
+            "pt": "Sabedoria diária",
+            "fr": "Sagesse quotidienne"
+          },
+          "responseTitle": {
+            "es": "Guiados a la verdad",
+            "en": "Led into truth",
+            "pt": "Guiados à verdade",
+            "fr": "Guidés dans la vérité"
+          },
+          "responseText": {
+            "es": "Confiaste en que el Espíritu te mostraría el camino correcto en cada decisión.",
+            "en": "You trusted that the Spirit would show you the right path in every decision.",
+            "pt": "Você confiou que o Espírito lhe mostraria o caminho certo em cada decisão.",
+            "fr": "Tu as eu confiance que l'Esprit te montrerait le bon chemin dans chaque décision."
+          },
+          "verses": [
+            "Juan 16:13"
+          ],
+          "reflectionHeader": {
+            "es": "Dirección divina",
+            "en": "Divine direction",
+            "pt": "Direção divina",
+            "fr": "Direction divine"
+          },
+          "reflection": {
+            "es": "En un mundo de confusión, el Espíritu Santo es tu brújula infalible. Al buscar Su guía, no solo evitas errores, sino que caminas alineado con la voluntad perfecta del Padre.",
+            "en": "In a world of confusion, the Holy Spirit is your infallible compass. By seeking His guidance, you not only avoid mistakes but walk aligned with the Father's perfect will.",
+            "pt": "Em um mundo de confusão, o Espírito Santo é sua bússola infalível. Ao buscar Sua orientação, você não apenas evita erros, mas caminha alinhado com a vontade perfeita do Pai.",
+            "fr": "Dans un monde de confusion, le Saint-Esprit est ta boussole infaillible. En cherchant Sa direction, tu évites non seulement les erreurs, mais tu marches en accord avec la volonté parfaite du Père."
+          }
+        },
+        {
+          "id": "fruto_del_espiritu",
+          "label": {
+            "es": "Fruto del alma",
+            "en": "Fruit of the soul",
+            "pt": "Fruto da alma",
+            "fr": "Fruit de l'âme"
+          },
+          "responseTitle": {
+            "es": "Vida en el Espíritu",
+            "en": "Life in the Spirit",
+            "pt": "Vida no Espírito",
+            "fr": "Vie dans l'Esprit"
+          },
+          "responseText": {
+            "es": "Buscaste que tu carácter reflejara hoy el fruto genuino de una vida espiritual.",
+            "en": "You sought for your character to reflect the genuine fruit of a spiritual life today.",
+            "pt": "Você buscou que seu caráter refletisse hoje o fruto genuíno de uma vida espiritual.",
+            "fr": "Tu as cherché à ce que ton caractère reflète aujourd'hui le fruit authentique d'une vie spirituelle."
+          },
+          "verses": [
+            "Gálatas 5:25"
+          ],
+          "reflectionHeader": {
+            "es": "Andar coherente",
+            "en": "Consistent walk",
+            "pt": "Andar coerente",
+            "fr": "Marche cohérente"
+          },
+          "reflection": {
+            "es": "Si vivimos por el Espíritu, también debemos andar por Él. Tu esfuerzo por ser coherente con tu fe hoy honra a Dios y bendice a todos los que cruzaron tu camino.",
+            "en": "If we live by the Spirit, let us also walk by the Spirit. Your effort to be consistent with your faith today honors God and blesses all who crossed your path.",
+            "pt": "Se vivemos pelo Espírito, andemos também pelo Espírito. Seu esforço para ser coerente com sua fé hoje honra a Deus e abençoa todos os que cruzaram seu caminho.",
+            "fr": "Si nous vivons par l'Esprit, marchons aussi selon l'Esprit. Ton effort pour être cohérent avec ta foi aujourd'hui honore Dieu et bénit tous ceux qui ont croisé ton chemin."
           }
         }
       ]
