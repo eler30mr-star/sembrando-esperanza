@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -17708,6 +17708,236 @@
             "en": "If we live by the Spirit, let us also walk by the Spirit. Your effort to be consistent with your faith today honors God and blesses all who crossed your path.",
             "pt": "Se vivemos pelo Espírito, andemos também pelo Espírito. Seu esforço para ser coerente com sua fé hoje honra a Deus e abençoa todos os que cruzaram seu caminho.",
             "fr": "Si nous vivons par l'Esprit, marchons aussi selon l'Esprit. Ton effort pour être cohérent avec ta foi aujourd'hui honore Dieu et bénit tous ceux qui ont croisé ton chemin."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué forma percibiste hoy la presencia protectora de Dios?",
+        "en": "In what way did you perceive God's protective presence today?",
+        "pt": "De que forma você percebeu hoje a presença protetora de Deus?",
+        "fr": "De quelle manière as-tu perçu aujourd'hui la présence protectrice de Dieu ?"
+      },
+      "options": [
+        {
+          "id": "detalles_minimos",
+          "label": {
+            "es": "Atención a lo pequeño",
+            "en": "Focus on the small",
+            "pt": "Atenção ao pequeno",
+            "fr": "Attention au petit"
+          },
+          "responseTitle": {
+            "es": "Dios en lo cotidiano",
+            "en": "God in the everyday",
+            "pt": "Deus no cotidiano",
+            "fr": "Dieu au quotidien"
+          },
+          "responseText": {
+            "es": "Viste su mano en los detalles que otros pasan por alto.",
+            "en": "You saw His hand in details that others overlook.",
+            "pt": "Você viu a mão d'Ele nos detalhes que outros ignoram.",
+            "fr": "Tu as vu sa main dans des détails que d'autres ignorent."
+          },
+          "verses": [
+            "Mateo 10:30"
+          ],
+          "reflectionHeader": {
+            "es": "Cuidado minucioso",
+            "en": "Meticulous care",
+            "pt": "Cuidado minucioso",
+            "fr": "Soin minutieux"
+          },
+          "reflection": {
+            "es": "Incluso los cabellos de tu cabeza están contados. Nada de tu vida es insignificante para el Padre Celestial.",
+            "en": "Even the hairs of your head are numbered. Nothing in your life is insignificant to the Heavenly Father.",
+            "pt": "Até os cabelos da sua cabeça estão contados. Nada em sua vida é insignificante para o Pai Celestial.",
+            "fr": "Même les cheveux de votre tête sont comptés. Rien dans votre vie n'est insignifiant pour le Père Céleste."
+          }
+        },
+        {
+          "id": "rumbos_divinos",
+          "label": {
+            "es": "Rumbos inesperados",
+            "en": "Unexpected paths",
+            "pt": "Rumos inesperados",
+            "fr": "Chemins inattendus"
+          },
+          "responseTitle": {
+            "es": "Guía en la incertidumbre",
+            "en": "Guidance in uncertainty",
+            "pt": "Guia na incerteza",
+            "fr": "Guide dans l'incertitude"
+          },
+          "responseText": {
+            "es": "Aceptaste con paz un cambio de planes guiado por el Espíritu.",
+            "en": "You peacefully accepted a change of plans led by the Spirit.",
+            "pt": "Você aceitou com paz uma mudança de planos guiada pelo Espírito.",
+            "fr": "Tu as accepté avec paix un changement de plans guidé par l'Esprit."
+          },
+          "verses": [
+            "Isaías 55:9"
+          ],
+          "reflectionHeader": {
+            "es": "Caminos más altos",
+            "en": "Higher ways",
+            "pt": "Caminhos mais altos",
+            "fr": "Chemins plus élevés"
+          },
+          "reflection": {
+            "es": "Sus pensamientos son más altos que los nuestros. Confiar en sus desvíos es confiar en su protección perfecta.",
+            "en": "His thoughts are higher than ours. Trusting His detours is trusting His perfect protection.",
+            "pt": "Seus pensamentos são mais altos que os nossos. Confiar em Seus desvios é confiar em Sua proteção perfeita.",
+            "fr": "Ses pensées sont plus élevées que les nôtres. Faire confiance à ses détours, c'est faire confiance à sa protection parfaite."
+          }
+        },
+        {
+          "id": "palabras_vida",
+          "label": {
+            "es": "Palabras que sanan",
+            "en": "Words that heal",
+            "pt": "Palavras que curam",
+            "fr": "Mots qui guérissent"
+          },
+          "responseTitle": {
+            "es": "Refugio en la verdad",
+            "en": "Refuge in truth",
+            "pt": "Refúgio na verdade",
+            "fr": "Refuge dans la vérité"
+          },
+          "responseText": {
+            "es": "Recibiste aliento a través de alguien en el momento justo.",
+            "en": "You received encouragement through someone at the right time.",
+            "pt": "Você recebeu encorajamento por meio de alguém no momento certo.",
+            "fr": "Tu as reçu des encouragements par quelqu'un au bon moment."
+          },
+          "verses": [
+            "Proverbios 16:24"
+          ],
+          "reflectionHeader": {
+            "es": "Dulzura al alma",
+            "en": "Sweetness to the soul",
+            "pt": "Doçura para a alma",
+            "fr": "Douceur pour l'âme"
+          },
+          "reflection": {
+            "es": "Las palabras amables son panal de miel. Dios usa a otros como instrumentos de su consuelo y protección.",
+            "en": "Kind words are a honeycomb. God uses others as instruments of His comfort and protection.",
+            "pt": "Palavras amáveis são favo de mel. Deus usa os outros como instrumentos de Seu consolo e proteção.",
+            "fr": "Les paroles aimables sont un rayon de miel. Dieu utilise les autres comme instruments de sa consolation et de sa protection."
+          }
+        },
+        {
+          "id": "vigor_espiritual",
+          "label": {
+            "es": "Fuerza renovada",
+            "en": "Renewed strength",
+            "pt": "Força renovada",
+            "fr": "Force renouvelée"
+          },
+          "responseTitle": {
+            "es": "Sostén en el cansancio",
+            "en": "Support in fatigue",
+            "pt": "Sustento no cansaço",
+            "fr": "Soutien dans la fatigue"
+          },
+          "responseText": {
+            "es": "Sentiste una energía sobrenatural para terminar tus labores.",
+            "en": "You felt supernatural energy to finish your tasks.",
+            "pt": "Você sentiu uma energia sobrenatural para terminar suas tarefas.",
+            "fr": "Tu as ressenti une énergie surnaturelle pour terminer tes tâches."
+          },
+          "verses": [
+            "Isaías 40:29"
+          ],
+          "reflectionHeader": {
+            "es": "Poder al cansado",
+            "en": "Power to the weary",
+            "pt": "Poder ao cansado",
+            "fr": "Puissance au fatigué"
+          },
+          "reflection": {
+            "es": "Él da esfuerzo al cansado. Tu capacidad hoy no vino de ti, sino de la gracia que te sostiene.",
+            "en": "He gives power to the weak. Your ability today did not come from you, but from the grace that sustains you.",
+            "pt": "Ele dá força ao cansado. Sua capacidade hoje não veio de você, mas da graça que o sustenta.",
+            "fr": "Il donne de la force à celui qui est fatigué. Ta capacité aujourd'hui n'est pas venue de toi, mais de la grâce qui te soutient."
+          }
+        },
+        {
+          "id": "espera_confiada",
+          "label": {
+            "es": "Paz en la espera",
+            "en": "Peace in waiting",
+            "pt": "Paz na espera",
+            "fr": "Paix dans l'attente"
+          },
+          "responseTitle": {
+            "es": "Serenidad paciente",
+            "en": "Patient serenity",
+            "pt": "Serenidade paciente",
+            "fr": "Sérénité patiente"
+          },
+          "responseText": {
+            "es": "Lograste aguardar una respuesta sin caer en la angustia.",
+            "en": "You managed to wait for an answer without falling into distress.",
+            "pt": "Você conseguiu esperar por uma resposta sem cair na angústia.",
+            "fr": "Tu as réussi à attendre une réponse sans tomber dans la détresse."
+          },
+          "verses": [
+            "Lamentaciones 3:25"
+          ],
+          "reflectionHeader": {
+            "es": "Bondad en la espera",
+            "en": "Goodness in waiting",
+            "pt": "Bondade na espera",
+            "fr": "Bonté dans l'attente"
+          },
+          "reflection": {
+            "es": "Bueno es el Señor para los que en Él esperan. Tu quietud es testimonio de que confías en su soberanía.",
+            "en": "The Lord is good to those who wait for Him. Your stillness is testimony that you trust His sovereignty.",
+            "pt": "O Senhor é bom para aqueles que esperam por Ele. Sua quietude é testemunho de que você confia em Sua soberania.",
+            "fr": "L'Éternel a de la bonté pour ceux qui espèrent en lui. Ton calme est le témoignage que tu as confiance en sa souveraineté."
+          }
+        },
+        {
+          "id": "descanso_futuro",
+          "label": {
+            "es": "Entrega del mañana",
+            "en": "Surrendering tomorrow",
+            "pt": "Entrega do amanhã",
+            "fr": "Remise du lendemain"
+          },
+          "responseTitle": {
+            "es": "Libertad de afán",
+            "en": "Freedom from worry",
+            "pt": "Liberdade de afã",
+            "fr": "Liberté de l'anxiété"
+          },
+          "responseText": {
+            "es": "Decidiste no cargar hoy con las preocupaciones del futuro.",
+            "en": "You decided not to carry today the worries of the future.",
+            "pt": "Você decidiu não carregar hoje as preocupações do futuro.",
+            "fr": "Tu as décidé de ne pas porter aujourd'hui les soucis de l'avenir."
+          },
+          "verses": [
+            "Mateo 6:34"
+          ],
+          "reflectionHeader": {
+            "es": "Gracia para hoy",
+            "en": "Grace for today",
+            "pt": "Graça para hoje",
+            "fr": "Grâce pour aujourd'hui"
+          },
+          "reflection": {
+            "es": "Cada día tiene su propio afán. Descansa sabiendo que el Dios que te guardó hoy, ya está en tu mañana.",
+            "en": "Each day has enough trouble of its own. Rest knowing the God who kept you today is already in your tomorrow.",
+            "pt": "Cada dia tem seu próprio mal. Descanse sabendo que o Deus que te guardou hoje já está no seu amanhã.",
+            "fr": "À chaque jour suffit sa peine. Repose-toi en sachant que le Dieu qui t'a gardé aujourd'hui est déjà dans ton lendemain."
           }
         }
       ]
