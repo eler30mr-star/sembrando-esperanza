@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -17938,6 +17938,236 @@
             "en": "Each day has enough trouble of its own. Rest knowing the God who kept you today is already in your tomorrow.",
             "pt": "Cada dia tem seu próprio mal. Descanse sabendo que o Deus que te guardou hoje já está no seu amanhã.",
             "fr": "À chaque jour suffit sa peine. Repose-toi en sachant que le Dieu qui t'a gardé aujourd'hui est déjà dans ton lendemain."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿Cómo influyó hoy la verdad de Dios en tu perspectiva sobre los demás?",
+        "en": "How did God's truth influence your perspective on others today?",
+        "pt": "Como a verdade de Deus influenciou sua perspectiva sobre os outros hoje?",
+        "fr": "Comment la vérité de Dieu a-t-elle influencé ton regard sur les autres aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "ver_dignidad_divina",
+          "label": {
+            "es": "Ver su valor",
+            "en": "See their value",
+            "pt": "Ver seu valor",
+            "fr": "Voir leur valeur"
+          },
+          "responseTitle": {
+            "es": "Imagen de Dios",
+            "en": "God's Image",
+            "pt": "Imagem de Deus",
+            "fr": "Image de Dieu"
+          },
+          "responseText": {
+            "es": "Reconociste que cada persona que encontraste hoy lleva la marca del Creador.",
+            "en": "You recognized that every person you met today carries the Creator's mark.",
+            "pt": "Você reconheceu que cada pessoa que encontrou hoje carrega a marca do Criador.",
+            "fr": "Tu as reconnu que chaque personne rencontrée aujourd'hui porte la marque du Créateur."
+          },
+          "verses": [
+            "Génesis 1:27"
+          ],
+          "reflectionHeader": {
+            "es": "Un reflejo sagrado",
+            "en": "A Sacred Reflection",
+            "pt": "Um reflexo sagrado",
+            "fr": "Un reflet sacré"
+          },
+          "reflection": {
+            "es": "Al ver a los demás a través de los ojos de Dios, recordamos que su valor no depende de sus actos, sino de su origen divino. Esta verdad transforma el respeto en un acto de adoración.",
+            "en": "By seeing others through God's eyes, we remember that their value does not depend on their actions, but on their divine origin. This truth transforms respect into an act of worship.",
+            "pt": "Ao ver os outros através dos olhos de Deus, lembramos que seu valor não depende de seus atos, mas de sua origem divina. Esta verdade transforma o respeito em um ato de adoração.",
+            "fr": "En voyant les autres à travers les yeux de Dieu, nous nous rappelons que leur valeur ne dépend pas de leurs actes, mais de leur origine divine. Cette vérité transforme le respect en acte d'adoration."
+          }
+        },
+        {
+          "id": "mirada_misericordiosa",
+          "label": {
+            "es": "Mirada de perdón",
+            "en": "Look of forgiveness",
+            "pt": "Olhar de perdão",
+            "fr": "Regard de pardon"
+          },
+          "responseTitle": {
+            "es": "Gracia extendida",
+            "en": "Extended Grace",
+            "pt": "Graça estendida",
+            "fr": "Grâce étendue"
+          },
+          "responseText": {
+            "es": "Decidiste no guardar rencor, recordando cuánto te ha perdonado el Señor a ti.",
+            "en": "You chose not to hold a grudge, remembering how much the Lord has forgiven you.",
+            "pt": "Você decidiu não guardar rancor, lembrando o quanto o Senhor o perdoou.",
+            "fr": "Tu as choisi de ne pas garder rancune, te rappelant combien le Seigneur t'a pardonné."
+          },
+          "verses": [
+            "Colosenses 3:13"
+          ],
+          "reflectionHeader": {
+            "es": "El puente del perdón",
+            "en": "The Bridge of Forgiveness",
+            "pt": "A ponte do perdão",
+            "fr": "Le pont du pardon"
+          },
+          "reflection": {
+            "es": "El perdón no es solo un acto, es una forma de ver la fragilidad humana con la misma compasión que Dios nos muestra cada mañana. Al perdonar, liberamos nuestro propio corazón para amar más.",
+            "en": "Forgiveness is not just an act, it is a way of seeing human fragility with the same compassion that God shows us every morning. By forgiving, we free our own hearts to love more.",
+            "pt": "O perdão não é apenas um ato, é uma forma de ver a fragilidade humana com a mesma compaixão que Deus nos mostra todas as manhãs. Ao perdoar, libertamos nosso próprio coração para amar mais.",
+            "fr": "Le pardon n'est pas seulement un acte, c'est une façon de voir la fragilité humaine avec la même compassion que Dieu nous témoigne chaque matin. En pardonnant, nous libérons notre cœur pour aimer davantage."
+          }
+        },
+        {
+          "id": "servicio_humilde",
+          "label": {
+            "es": "Servir con amor",
+            "en": "Serve with love",
+            "pt": "Servir com amor",
+            "fr": "Servir avec amour"
+          },
+          "responseTitle": {
+            "es": "Manos dispuestas",
+            "en": "Willing Hands",
+            "pt": "Mãos dispostas",
+            "fr": "Mains disposées"
+          },
+          "responseText": {
+            "es": "Pusiste las necesidades de alguien más antes que las tuyas, siguiendo el ejemplo de Jesús.",
+            "en": "You put someone else's needs before your own, following the example of Jesus.",
+            "pt": "Você colocou as necessidades de outra pessoa antes das suas, seguindo o exemplo de Jesus.",
+            "fr": "Tu as fait passer les besoins d'autrui avant les tiens, suivant l'exemple de Jésus."
+          },
+          "verses": [
+            "Gálatas 5:13"
+          ],
+          "reflectionHeader": {
+            "es": "El camino del servicio",
+            "en": "The Path of Service",
+            "pt": "O caminho do serviço",
+            "fr": "Le chemin du service"
+          },
+          "reflection": {
+            "es": "Servir es la expresión más pura del amor de Dios en la tierra. Hoy, al ayudar sin buscar reconocimiento, fuiste un canal vivo de su bondad infinita hacia los demás.",
+            "en": "Serving is the purest expression of God's love on earth. Today, by helping without seeking recognition, you were a living channel of His infinite goodness toward others.",
+            "pt": "Servir é a expressão mais pura do amor de Deus na terra. Hoje, ao ajudar sem buscar reconhecimento, você foi um canal vivo de sua bondade infinita para com os outros.",
+            "fr": "Servir est l'expression la plus pure de l'amour de Dieu sur terre. Aujourd'hui, en aidant sans chercher de reconnaissance, tu as été un canal vivant de sa bonté infinie envers les autres."
+          }
+        },
+        {
+          "id": "edificar_palabras",
+          "label": {
+            "es": "Palabras de aliento",
+            "en": "Words of comfort",
+            "pt": "Palavras de ânimo",
+            "fr": "Paroles d'encouragement"
+          },
+          "responseTitle": {
+            "es": "Aliento de vida",
+            "en": "Breath of Life",
+            "pt": "Sopro de vida",
+            "fr": "Souffle de vie"
+          },
+          "responseText": {
+            "es": "Tus palabras fueron medicina para un alma cansada, trayendo luz en un momento gris.",
+            "en": "Your words were medicine for a weary soul, bringing light in a gray moment.",
+            "pt": "Suas palavras foram remédio para uma alma cansada, trazendo luz em um momento cinzento.",
+            "fr": "Tes paroles ont été un remède pour une âme lassée, apportant de la lumière dans un moment gris."
+          },
+          "verses": [
+            "1 Tesalonicenses 5:11"
+          ],
+          "reflectionHeader": {
+            "es": "Sembrar esperanza",
+            "en": "Sowing Hope",
+            "pt": "Semear esperança",
+            "fr": "Semer l'espoir"
+          },
+          "reflection": {
+            "es": "Una palabra oportuna puede cambiar el rumbo del día de una persona. Dios usó tu voz para recordar a otros que son vistos, amados y que no están solos en su camino.",
+            "en": "A timely word can change the course of a person's day. God used your voice to remind others that they are seen, loved, and not alone on their journey.",
+            "pt": "Uma palavra oportuna pode mudar o rumo do dia de uma pessoa. Deus usou sua voz para lembrar aos outros que são vistos, amados e que não estão sozinhos em sua jornada.",
+            "fr": "Une parole opportune peut changer le cours de la journée d'une personne. Dieu a utilisé ta voix pour rappeler aux autres qu'ils sont vus, aimés et qu'ils ne sont pas seuls."
+          }
+        },
+        {
+          "id": "evitar_el_juicio",
+          "label": {
+            "es": "Evitar el juicio",
+            "en": "Avoid judgment",
+            "pt": "Evitar o julgamento",
+            "fr": "Éviter le jugement"
+          },
+          "responseTitle": {
+            "es": "Corazón humilde",
+            "en": "Humble Heart",
+            "pt": "Coração humilde",
+            "fr": "Cœur humble"
+          },
+          "responseText": {
+            "es": "En lugar de señalar faltas, elegiste mirar tu propio corazón y extender empatía.",
+            "en": "Instead of pointing out faults, you chose to look at your own heart and extend empathy.",
+            "pt": "Em vez de apontar falhas, você escolheu olhar para o seu próprio coração e oferecer empatia.",
+            "fr": "Au lieu de pointer les fautes, tu as choisi de regarder ton propre cœur et de faire preuve d'empathie."
+          },
+          "verses": [
+            "Mateo 7:1"
+          ],
+          "reflectionHeader": {
+            "es": "Mirada sin prejuicios",
+            "en": "Unbiased Gaze",
+            "pt": "Olhar sem preconceitos",
+            "fr": "Regard sans préjugés"
+          },
+          "reflection": {
+            "es": "Cuando dejamos de juzgar, abrimos espacio para que el Espíritu Santo trabaje. La humildad nos permite amar sin condiciones, tal como Cristo nos ama a pesar de nuestras debilidades.",
+            "en": "When we stop judging, we open space for the Holy Spirit to work. Humility allows us to love unconditionally, just as Christ loves us despite our weaknesses.",
+            "pt": "Quando paramos de julgar, abrimos espaço para o Espírito Santo trabalhar. A humildade nos permite amar incondicionalmente, assim como Cristo nos ama apesar de nossas fraquezas.",
+            "fr": "Quand nous cessons de juger, nous laissons la place à l'Esprit Saint. L'humilité nous permet d'aimer sans condition, tout comme Christ nous aime malgré nos faiblesses."
+          }
+        },
+        {
+          "id": "fomentar_unidad",
+          "label": {
+            "es": "Buscar la unidad",
+            "en": "Seek unity",
+            "pt": "Buscar a unidade",
+            "fr": "Chercher l'unité"
+          },
+          "responseTitle": {
+            "es": "Vínculo de paz",
+            "en": "Bond of Peace",
+            "pt": "Vínculo de paz",
+            "fr": "Lien de paix"
+          },
+          "responseText": {
+            "es": "Te esforzaste por mantener la armonía y la paz en tus relaciones, uniendo voluntades.",
+            "en": "You strove to maintain harmony and peace in your relationships, joining wills together.",
+            "pt": "Você se esforçou para manter a harmonia e a paz em seus relacionamentos, unindo vontades.",
+            "fr": "Tu t'es efforcé de maintenir l'harmonie et la paix dans tes relations, en unissant les volontés."
+          },
+          "verses": [
+            "Efesios 4:3"
+          ],
+          "reflectionHeader": {
+            "es": "Arquitecto de paz",
+            "en": "Architect of Peace",
+            "pt": "Arquiteto da paz",
+            "fr": "Architecte de paix"
+          },
+          "reflection": {
+            "es": "La unidad no es uniformidad, sino el esfuerzo intencional de amarnos a pesar de nuestras diferencias. Al buscar la paz, honras el deseo de Dios de que seamos un solo cuerpo.",
+            "en": "Unity is not uniformity, but the intentional effort to love each other despite our differences. By seeking peace, you honor God's desire for us to be one body.",
+            "pt": "A unidade não é uniformidade, mas o esforço intencional de nos amarmos apesar de nossas diferenças. Ao buscar a paz, você honra o desejo de Deus de que sejamos um só corpo.",
+            "fr": "L'unité n'est pas l'uniformité, mais l'effort intentionnel de s'aimer malgré nos différences. En cherchant la paix, tu honores le désir de Dieu que nous soyons un seul corps."
           }
         }
       ]
