@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -18168,6 +18168,236 @@
             "en": "Unity is not uniformity, but the intentional effort to love each other despite our differences. By seeking peace, you honor God's desire for us to be one body.",
             "pt": "A unidade não é uniformidade, mas o esforço intencional de nos amarmos apesar de nossas diferenças. Ao buscar a paz, você honra o desejo de Deus de que sejamos um só corpo.",
             "fr": "L'unité n'est pas l'uniformité, mais l'effort intentionnel de s'aimer malgré nos différences. En cherchant la paix, tu honores le désir de Dieu que nous soyons un seul corps."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera cuidaste hoy la paz de tu mente antes de ir a descansar?",
+        "en": "In what way did you guard your peace of mind before going to rest today?",
+        "pt": "De que maneira você cuidou hoje da paz da sua mente antes de descansar?",
+        "fr": "De quelle manière as-tu préservé la paix de ton esprit avant de dormir ?"
+      },
+      "options": [
+        {
+          "id": "soltar_ansiedades",
+          "label": {
+            "es": "Soltar ansiedades",
+            "en": "Release anxieties",
+            "pt": "Soltar ansiedades",
+            "fr": "Lâcher l'anxiété"
+          },
+          "responseTitle": {
+            "es": "Entregando tus cavilaciones",
+            "en": "Surrendering your worries",
+            "pt": "Entregando suas preocupações",
+            "fr": "Abandonner tes inquiétudes"
+          },
+          "responseText": {
+            "es": "Al finalizar el día, depositas en Dios los pensamientos que intentan inquietar tu espíritu.",
+            "en": "As the day ends, you place before God the thoughts that try to disturb your spirit.",
+            "pt": "Ao terminar o dia, você entrega a Deus os pensamentos que tentam inquietar seu espírito.",
+            "fr": "En cette fin de journée, tu déposes devant Dieu les pensées qui troublent ton esprit."
+          },
+          "verses": [
+            "Salmos 94:19"
+          ],
+          "reflectionHeader": {
+            "es": "Paz para la mente fatigada",
+            "en": "Peace for the weary mind",
+            "pt": "Paz para a mente cansada",
+            "fr": "Paix pour l'esprit fatigué"
+          },
+          "reflection": {
+            "es": "Cuando la mente se llena de preocupaciones, el Señor ofrece su consuelo para calmar cada rincón de nuestro ser. Deja que su ternura apague la inquietud y te prepare para un sueño tranquilo.",
+            "en": "When the mind fills with worries, the Lord offers His comfort to calm every part of our being. Let His tenderness quiet your anxiety and prepare you for a restful sleep.",
+            "pt": "Quando a mente se enche de preocupações, o Senhor oferece Seu consolo para acalmar cada parte do nosso ser. Deixe que Sua ternura desfaça a inquietação e prepare você para um sono tranquilo.",
+            "fr": "Lorsque l'esprit se remplit de soucis, le Seigneur offre son réconfort pour apaiser notre être. Laisse sa tendresse dissiper l'inquiétude et te préparer à un sommeil paisible."
+          }
+        },
+        {
+          "id": "filtrar_pensamientos",
+          "label": {
+            "es": "Filtrar lo que pienso",
+            "en": "Filter my thoughts",
+            "pt": "Filtrar pensamentos",
+            "fr": "Filtrer mes pensées"
+          },
+          "responseTitle": {
+            "es": "Evaluando cada idea con fe",
+            "en": "Evaluating thoughts with faith",
+            "pt": "Avaliando ideias com fé",
+            "fr": "Évaluer tes pensées avec foi"
+          },
+          "responseText": {
+            "es": "Decidiste no permitir que pensamientos destructivos habiten en tu mente, alineando tus reflexiones con la verdad divina.",
+            "en": "You chose not to let destructive thoughts dwell in your mind, aligning your reflections with divine truth.",
+            "pt": "Você decidiu não permitir que pensamentos destrutivos habitem em sua mente, alinhando suas reflexões com a verdade divina.",
+            "fr": "Tu as choisi de ne pas laisser des pensées destructrices s'installer, en alignant tes réflexions sur la vérité divine."
+          },
+          "verses": [
+            "2 Corintios 10:5"
+          ],
+          "reflectionHeader": {
+            "es": "La verdad libera tu mente",
+            "en": "Truth sets your mind free",
+            "pt": "A verdade liberta sua mente",
+            "fr": "La vérité libère ton esprit"
+          },
+          "reflection": {
+            "es": "No todo pensamiento que llega a nuestra mente merece quedarse. Al pasar cada reflexión por el filtro del amor y la verdad de Cristo, hallamos la claridad y serenidad necesarias para descansar.",
+            "en": "Not every thought that enters our mind deserves to stay. By sifting each reflection through Christ's love and truth, we find the clarity and serenity needed to rest.",
+            "pt": "Nem todo pensamento que surge merece permanecer. Ao passar cada reflexão pelo filtro do amor e da verdade de Cristo, encontramos a clareza e a serenidade necessárias para descansar.",
+            "fr": "Toute pensée qui survient ne mérite pas de rester. En passant chaque réflexion au filtre de l'amour et de la vérité du Christ, nous trouvons la clarté et la sérénité nécessaires au repos."
+          }
+        },
+        {
+          "id": "meditar_promesas",
+          "label": {
+            "es": "Recordar promesas",
+            "en": "Remember promises",
+            "pt": "Lembrar promessas",
+            "fr": "Méditer ses promesses"
+          },
+          "responseTitle": {
+            "es": "Fijando el alma en Su palabra",
+            "en": "Anchoring your soul in His word",
+            "pt": "Fixando a alma na Palavra",
+            "fr": "Ancrer ton âme dans sa parole"
+          },
+          "responseText": {
+            "es": "Buscaste refugio en las escrituras para recordar que la fidelidad de Dios sostiene tu vida.",
+            "en": "You sought refuge in Scripture to remember that God's faithfulness sustains your life.",
+            "pt": "Você buscou refúgio nas Escrituras para lembrar que a fidelidade de Deus sustenta sua vida.",
+            "fr": "Tu as cherché refuge dans les Écritures pour te rappeler que la fidélité de Dieu soutient ta vie."
+          },
+          "verses": [
+            "Salmos 119:50"
+          ],
+          "reflectionHeader": {
+            "es": "La seguridad de Su fidelidad",
+            "en": "The security of His faithfulness",
+            "pt": "A segurança da Sua fidelidade",
+            "fr": "La sécurité de sa fidélité"
+          },
+          "reflection": {
+            "es": "Las promesas de Dios son un ancla firme cuando el entorno se torna incierto. Guardar sus palabras en el corazón renueva nuestras fuerzas y devuelve la calma en medio de la noche.",
+            "en": "God's promises are a firm anchor when our surroundings become uncertain. Keeping His words in our heart renews our strength and brings back calm in the midst of the night.",
+            "pt": "As promessas de Deus são uma âncora firme quando o redor se torna incerto. Guardar Suas palavras no coração renova nossas forças e devolve a calma no meio da noite.",
+            "fr": "Les promesses de Dieu sont une ancre solide lorsque le monde devient incertain. Garder ses paroles dans notre cœur renouvelle nos forces et ramène le calme au milieu de la nuit."
+          }
+        },
+        {
+          "id": "silencio_orante",
+          "label": {
+            "es": "Buscar el silencio",
+            "en": "Seek prayerful quiet",
+            "pt": "Buscar o silêncio",
+            "fr": "Chercher le silence"
+          },
+          "responseTitle": {
+            "es": "Apreciando la calma de Dios",
+            "en": "Treasuring God's calm",
+            "pt": "Apreciando a calma de Deus",
+            "fr": "Apprécier le calme de Dieu"
+          },
+          "responseText": {
+            "es": "Te alejaste del ruido cotidiano para reposar tu corazón en la presencia apacible del Creador.",
+            "en": "You stepped away from daily noise to rest your heart in the peaceful presence of the Creator.",
+            "pt": "Você se afastou do ruído cotidiano para repousar seu coração na presença aprazível do Criador.",
+            "fr": "Tu t'es éloigné du bruit quotidien pour reposer ton cœur dans la paisible présence du Créateur."
+          },
+          "verses": [
+            "Salmos 62:5"
+          ],
+          "reflectionHeader": {
+            "es": "Reposo profundo en la oración",
+            "en": "Deep rest in prayer",
+            "pt": "Repouso profundo na oração",
+            "fr": "Repos profond dans la prière"
+          },
+          "reflection": {
+            "es": "El silencio santo nos permite escuchar la voz apacible de Dios. Al acallar las presiones externas, descubrimos que nuestro espíritu encuentra su verdadero reposo únicamente en Él.",
+            "en": "Holy silence allows us to hear God's gentle voice. By hushing external pressures, we discover that our spirit finds its true rest in Him alone.",
+            "pt": "O silêncio santo nos permite ouvir a voz suave de Deus. Ao calar as pressões externas, descobrimos que nosso espírito encontra seu verdadeiro repouso unicamente d'Ele.",
+            "fr": "Le silence saint nous permet d'entendre la douce voix de Dieu. En faisant taire les pressions extérieures, nous découvrons que notre esprit trouve son vrai repos en lui seul."
+          }
+        },
+        {
+          "id": "contar_bendiciones",
+          "label": {
+            "es": "Contar bendiciones",
+            "en": "Count your blessings",
+            "pt": "Contar bênçãos",
+            "fr": "Compter les bienfaits"
+          },
+          "responseTitle": {
+            "es": "Reconociendo el bien recibido",
+            "en": "Recognizing received good",
+            "pt": "Reconhecendo o bem recebido",
+            "fr": "Reconnaître les bienfaits"
+          },
+          "responseText": {
+            "es": "Elegiste enfocar tu mente en los detalles de gracia y bondad que Dios te regaló hoy.",
+            "en": "You chose to focus your mind on the moments of grace and kindness God gifted you today.",
+            "pt": "Você escolheu focar sua mente nos detalhes de graça e bondade que Deus lhe deu hoje.",
+            "fr": "Tu as choisi de concentrer ton esprit sur les marques de grâce et de bonté offertes aujourd'hui."
+          },
+          "verses": [
+            "Salmos 68:19"
+          ],
+          "reflectionHeader": {
+            "es": "Gratitud al cerrar la jornada",
+            "en": "Gratitude at day's end",
+            "pt": "Gratidão ao fechar o dia",
+            "fr": "Gratitude en fin de journée"
+          },
+          "reflection": {
+            "es": "Recordar los favores del Señor disipa la pesadez del día. Una mente agradecida duerme en paz, reconociendo que cada instante vivido ha estado envuelto en Su bondadosa provisión.",
+            "en": "Remembering the Lord's favors dispels the heavy weight of the day. A grateful mind sleeps in peace, recognizing that every moment lived was wrapped in His gracious provision.",
+            "pt": "Lembrar os favores do Senhor dissipa o peso do dia. Uma mente agradecida dorme em paz, reconhecendo que cada instante vivido esteve envolvido na Sua bondosa provisão.",
+            "fr": "Se rappeler les bienfaits du Seigneur dissipe la lourdeur de la journée. Un esprit reconnaissant dort en paix, sachant que chaque moment a été enveloppé de sa grâce."
+          }
+        },
+        {
+          "id": "renovar_perspectiva",
+          "label": {
+            "es": "Renovar la mirada",
+            "en": "Renew my perspective",
+            "pt": "Renovar o olhar",
+            "fr": "Renouveler le regard"
+          },
+          "responseTitle": {
+            "es": "Transformando la mente en Dios",
+            "en": "Transforming the mind in God",
+            "pt": "Transformando a mente em Deus",
+            "fr": "Transformer l'esprit en Dieu"
+          },
+          "responseText": {
+            "es": "Permitiste que el Espíritu transforme tu forma de ver las cosas, hallando esperanza en lo cotidiano.",
+            "en": "You allowed the Spirit to transform your view of things, finding hope in daily life.",
+            "pt": "Você permitiu que o Espírito transformasse sua maneira de ver as coisas, achando esperança no cotidiano.",
+            "fr": "Tu as laissé l'Esprit transformer ta façon de voir les choses, trouvant l'espoir dans le quotidien."
+          },
+          "verses": [
+            "Romanos 12:2"
+          ],
+          "reflectionHeader": {
+            "es": "Una perspectiva llena de fe",
+            "en": "A faith-filled perspective",
+            "pt": "Uma perspectiva cheia de fé",
+            "fr": "Une perspective pleine de foi"
+          },
+          "reflection": {
+            "es": "Renovar nuestra manera de pensar nos libera de esquemas de desánimo o desconfianza. Mirar la vida desde la perspectiva de Dios llena el corazón de luz y serenidad para el descanso nocturno.",
+            "en": "Renewing our way of thinking frees us from patterns of discouragement or doubt. Viewing life from God's perspective fills the heart with light and serenity for night's rest.",
+            "pt": "Renovar nossa forma de pensar nos liberta de esquemas de desânimo ou desconfiança. Olhar a vida sob a perspectiva de Deus enche o coração de luz e serenidade para o descanso noturno.",
+            "fr": "Renouveler notre manière de penser nous libère du découragement et du doute. Voir la vie selon la perspective de Dieu emplit le cœur de lumière et de sérénité pour la nuit."
           }
         }
       ]
