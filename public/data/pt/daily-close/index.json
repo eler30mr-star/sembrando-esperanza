@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -18398,6 +18398,236 @@
             "en": "Renewing our way of thinking frees us from patterns of discouragement or doubt. Viewing life from God's perspective fills the heart with light and serenity for night's rest.",
             "pt": "Renovar nossa forma de pensar nos liberta de esquemas de desânimo ou desconfiança. Olhar a vida sob a perspectiva de Deus enche o coração de luz e serenidade para o descanso noturno.",
             "fr": "Renouveler notre manière de penser nous libère du découragement et du doute. Voir la vie selon la perspective de Dieu emplit le cœur de lumière et de sérénité pour la nuit."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera permitiste hoy que la luz de Cristo brillara a través de tu vida?",
+        "en": "In what way did you allow Christ's light to shine through your life today?",
+        "pt": "De que maneira você permitiu hoje que a luz de Cristo brilhasse através da sua vida?",
+        "fr": "Comment as-tu laissé aujourd'hui la lumière du Christ briller à travers ta vie ?"
+      },
+      "options": [
+        {
+          "id": "gesto_bondad_diaria",
+          "label": {
+            "es": "Gesto de bondad",
+            "en": "Act of kindness",
+            "pt": "Gesto de bondade",
+            "fr": "Geste de bonté"
+          },
+          "responseTitle": {
+            "es": "La luz de la bondad",
+            "en": "The light of kindness",
+            "pt": "A luz da bondade",
+            "fr": "La lumière de la bonté"
+          },
+          "responseText": {
+            "es": "Tus pequeños actos de amor reflejan la generosidad infinita del Padre hacia nosotros.",
+            "en": "Your small acts of love reflect the Father's infinite generosity toward us.",
+            "pt": "Seus pequenos atos de amor refletem a generosidade infinita do Pai para conosco.",
+            "fr": "Tes petits actes d'amour reflètent la générosité infinie du Père envers nous."
+          },
+          "verses": [
+            "Mateo 5:16"
+          ],
+          "reflectionHeader": {
+            "es": "Un destello de Su amor",
+            "en": "A spark of His love",
+            "pt": "Um brilho do Seu amor",
+            "fr": "Un éclat de Son amour"
+          },
+          "reflection": {
+            "es": "Cuando eliges ser bondadoso sin esperar nada a cambio, estás permitiendo que el mundo vea una pincelada del carácter de Dios. Descansa sabiendo que tu amabilidad ha dejado una huella eterna.",
+            "en": "When you choose to be kind without expecting anything in return, you allow the world to see a brushstroke of God's character. Rest knowing that your kindness has left an eternal mark.",
+            "pt": "Quando você escolhe ser bondoso sem esperar nada em troca, está permitindo que o mundo veja um traço do caráter de Deus. Descanse sabendo que sua bondade deixou uma marca eterna.",
+            "fr": "Quand tu choisis d'être bon sans rien attendre en retour, tu permets au monde de voir un trait du caractère de Dieu. Repose-toi en sachant que ta bonté a laissé une empreinte éternelle."
+          }
+        },
+        {
+          "id": "integridad_y_verdad",
+          "label": {
+            "es": "Integridad diaria",
+            "en": "Daily integrity",
+            "pt": "Integridade diária",
+            "fr": "Intégrité quotidienne"
+          },
+          "responseTitle": {
+            "es": "Luz en la verdad",
+            "en": "Light in the truth",
+            "pt": "Luz na verdade",
+            "fr": "Lumière dans la vérité"
+          },
+          "responseText": {
+            "es": "Tu honestidad en lo cotidiano es un testimonio poderoso de la justicia divina en la tierra.",
+            "en": "Your honesty in daily life is a powerful testimony of divine justice on earth.",
+            "pt": "Sua honestidade no cotidiano é um testemunho poderoso da justiça divina na terra.",
+            "fr": "Ton honnêteté au quotidien est un puissant témoignage de la justice divine sur terre."
+          },
+          "verses": [
+            "Proverbios 11:3"
+          ],
+          "reflectionHeader": {
+            "es": "Caminar en rectitud",
+            "en": "Walking in uprightness",
+            "pt": "Caminhar em retidão",
+            "fr": "Marcher dans la droiture"
+          },
+          "reflection": {
+            "es": "La integridad no siempre es el camino más fácil, pero es el que más glorifica a Dios. Al actuar con rectitud, brillas con una luz que no se apaga ante las presiones del mundo.",
+            "en": "Integrity is not always the easiest path, but it is the one that glorifies God most. By acting uprightly, you shine with a light that does not fade under the world's pressures.",
+            "pt": "A integridade nem sempre é o caminho mais fácil, mas é o que mais glorifica a Deus. Ao agir com retidão, você brilha com uma luz que não se apaga diante das pressões do mundo.",
+            "fr": "L'intégrité n'est pas toujours le chemin le plus facile, mais c'est celui qui glorifie le plus Dieu. En agissant avec droiture, tu brilles d'une lumière qui ne s'éteint pas face aux pressions du monde."
+          }
+        },
+        {
+          "id": "palabra_que_edifica",
+          "label": {
+            "es": "Hablar esperanza",
+            "en": "Speaking hope",
+            "pt": "Falar esperança",
+            "fr": "Parler d'espoir"
+          },
+          "responseTitle": {
+            "es": "Mensajero de luz",
+            "en": "Messenger of light",
+            "pt": "Mensageiro de luz",
+            "fr": "Messager de lumière"
+          },
+          "responseText": {
+            "es": "Tus palabras de aliento hoy pudieron ser el faro que alguien necesitaba en medio de su tempestad.",
+            "en": "Your words of encouragement today may have been the lighthouse someone needed in their storm.",
+            "pt": "Suas palavras de encorajamento hoje podem ter sido o farol que alguém precisava em meio à tempestade.",
+            "fr": "Tes paroles d'encouragement aujourd'hui ont pu être le phare dont quelqu'un avait besoin dans sa tempête."
+          },
+          "verses": [
+            "1 Pedro 3:15"
+          ],
+          "reflectionHeader": {
+            "es": "Semillas de vida",
+            "en": "Seeds of life",
+            "pt": "Sementes de vida",
+            "fr": "Semences de vie"
+          },
+          "reflection": {
+            "es": "Una palabra a tiempo, llena de gracia y verdad, revela el corazón del Padre. Has sembrado esperanza en otros, y Dios cuidará de que esas semillas den fruto en su momento.",
+            "en": "A word in due season, full of grace and truth, reveals the Father's heart. You have sown hope in others, and God will see that those seeds bear fruit in due time.",
+            "pt": "Uma palavra no tempo certo, cheia de graça e verdade, revela o coração do Pai. Você semeou esperança nos outros, e Deus cuidará para que essas sementes deem fruto no tempo certo.",
+            "fr": "Une parole à point nommé, pleine de grâce et de vérité, révèle le cœur du Père. Tu as semé l'espoir chez les autres, et Dieu veillera à ce que ces semences portent du fruit en temps voulu."
+          }
+        },
+        {
+          "id": "reflejo_del_perdon",
+          "label": {
+            "es": "Brillar perdonando",
+            "en": "Shining by forgiving",
+            "pt": "Brilhar perdoando",
+            "fr": "Briller en pardonnant"
+          },
+          "responseTitle": {
+            "es": "El brillo del perdón",
+            "en": "The glow of forgiveness",
+            "pt": "O brilho do perdão",
+            "fr": "L'éclat du pardon"
+          },
+          "responseText": {
+            "es": "Al perdonar, disipas las sombras del rencor y permites que la luz de la cruz brille en tus relaciones.",
+            "en": "By forgiving, you dispel the shadows of resentment and let the light of the cross shine in your relationships.",
+            "pt": "Ao perdoar, você dissipa as sombras do rancor e permite que a luz da cruz brilhe em seus relacionamentos.",
+            "fr": "En pardonnant, tu dissipes les ombres de la rancœur et laisses la lumière de la croix briller dans tes relations."
+          },
+          "verses": [
+            "Efesios 4:32"
+          ],
+          "reflectionHeader": {
+            "es": "Libertad y gracia",
+            "en": "Freedom and grace",
+            "pt": "Liberdade e graça",
+            "fr": "Liberté et grâce"
+          },
+          "reflection": {
+            "es": "El perdón es uno de los reflejos más nítidos del amor de Cristo. Al elegir la gracia sobre el juicio, has actuado conforme al Reino. Duerme en paz, libre de toda carga emocional.",
+            "en": "Forgiveness is one of the clearest reflections of Christ's love. By choosing grace over judgment, you have acted according to the Kingdom. Sleep in peace, free from all emotional burdens.",
+            "pt": "O perdão é um dos reflexos mais nítidos do amor de Cristo. Ao escolher a graça em vez do julgamento, você agiu de acordo com o Reino. Durma em paz, livre de qualquer fardo emocional.",
+            "fr": "Le pardon est l'un des reflets les plus nets de l'amour de Christ. En choisissant la grâce plutôt que le jugement, tu as agi selon le Royaume. Dors en paix, libre de tout fardeau émotionnel."
+          }
+        },
+        {
+          "id": "gozo_que_testifica",
+          "label": {
+            "es": "Gozo contagioso",
+            "en": "Contagious joy",
+            "pt": "Alegria contagiante",
+            "fr": "Joie contagieuse"
+          },
+          "responseTitle": {
+            "es": "Reflejo de Su alegría",
+            "en": "Reflection of His joy",
+            "pt": "Reflexo da Sua alegria",
+            "fr": "Reflet de Sa joie"
+          },
+          "responseText": {
+            "es": "Tu alegría, aun en la rutina, es una luz que atrae a los demás hacia la fuente de tu esperanza.",
+            "en": "Your joy, even in routine, is a light that draws others toward the source of your hope.",
+            "pt": "Sua alegria, mesmo na rotina, é uma luz que atrai os outros para a fonte da sua esperança.",
+            "fr": "Ta joie, même dans la routine, est une lumière qui attire les autres vers la source de ton espérance."
+          },
+          "verses": [
+            "Nehemías 8:10"
+          ],
+          "reflectionHeader": {
+            "es": "Fuerza en el espíritu",
+            "en": "Strength in the spirit",
+            "pt": "Força no espírito",
+            "fr": "Force dans l'esprit"
+          },
+          "reflection": {
+            "es": "El gozo del Señor es tu fuerza y tu mejor testimonio. Al mostrar una actitud alegre y agradecida, demuestras que tu paz no depende de las circunstancias, sino de Aquel que te sostiene.",
+            "en": "The joy of the Lord is your strength and your best testimony. By showing a joyful and grateful attitude, you demonstrate that your peace does not depend on circumstances, but on the One who sustains you.",
+            "pt": "A alegria do Senhor é a sua força e o seu melhor testemunho. Ao mostrar uma atitude alegre e agradecida, você demonstra que sua paz não depende das circunstâncias, mas dAquele que te sustenta.",
+            "fr": "La joie du Seigneur est ta force et ton meilleur témoignage. En montrant une attitude joyeuse et reconnaissante, tu démontres que ta paix ne dépend pas des circonstances, mais de Celui qui te soutient."
+          }
+        },
+        {
+          "id": "luz_en_intercesion",
+          "label": {
+            "es": "Luz en oración",
+            "en": "Light in prayer",
+            "pt": "Luz em oração",
+            "fr": "Lumière en prière"
+          },
+          "responseTitle": {
+            "es": "Luz que intercede",
+            "en": "Light that intercedes",
+            "pt": "Luz que intercede",
+            "fr": "Lumière qui intercède"
+          },
+          "responseText": {
+            "es": "Al orar por otros hoy, llevaste la luz de Dios a situaciones y vidas que quizás están en oscuridad.",
+            "en": "By praying for others today, you brought God's light into situations and lives that may be in darkness.",
+            "pt": "Ao orar pelos outros hoje, você levou a luz de Deus para situações e vidas que talvez estejam na escuridão.",
+            "fr": "En priant pour les autres aujourd'hui, tu as apporté la lumière de Dieu dans des situations et des vies qui sont peut-être dans l'obscurité."
+          },
+          "verses": [
+            "Santiago 5:16"
+          ],
+          "reflectionHeader": {
+            "es": "El poder de clamar",
+            "en": "The power of crying out",
+            "pt": "O poder de clamar",
+            "fr": "Le pouvoir de crier"
+          },
+          "reflection": {
+            "es": "Interceder es un acto de amor puro y silencioso que mueve el cielo. Has sido un canal de bendición hoy; descansa con la certeza de que Dios escucha cada una de tus oraciones por los demás.",
+            "en": "Interceding is a pure and silent act of love that moves heaven. You have been a channel of blessing today; rest with the certainty that God hears every one of your prayers for others.",
+            "pt": "Interceder é um ato de amor puro e silencioso que move o céu. Você foi um canal de bênção hoje; descanse com a certeza de que Deus ouve cada uma das suas orações pelos outros.",
+            "fr": "Intercéder est un acte d'amour pur et silencieux qui fait bouger le ciel. Tu as été un canal de bénédiction aujourd'hui ; repose-toi avec la certitude que Dieu entend chacune de tes prières pour les autres."
           }
         }
       ]
