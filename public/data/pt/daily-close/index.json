@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -18628,6 +18628,236 @@
             "en": "Interceding is a pure and silent act of love that moves heaven. You have been a channel of blessing today; rest with the certainty that God hears every one of your prayers for others.",
             "pt": "Interceder é um ato de amor puro e silencioso que move o céu. Você foi um canal de bênção hoje; descanse com a certeza de que Deus ouve cada uma das suas orações pelos outros.",
             "fr": "Intercéder est un acte d'amour pur et silencieux qui fait bouger le ciel. Tu as été un canal de bénédiction aujourd'hui ; repose-toi avec la certitude que Dieu entend chacune de tes prières pour les autres."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera alineaste hoy tus decisiones con la voluntad de Dios?",
+        "en": "In what way did you align your decisions with God's will today?",
+        "pt": "De que maneira você alinhou hoje suas decisões com a vontade de Deus?",
+        "fr": "De quelle manière as-tu aligné tes choix sur la volonté de Dieu aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "consultar_en_oracion",
+          "label": {
+            "es": "Consultar antes",
+            "en": "Pray before acting",
+            "pt": "Consultar em oração",
+            "fr": "Prier avant d'agir"
+          },
+          "responseTitle": {
+            "es": "Buscando su dirección previa",
+            "en": "Seeking His prior guidance",
+            "pt": "Buscando sua direção prévia",
+            "fr": "Chercher sa direction au préalable"
+          },
+          "responseText": {
+            "es": "Hoy preferiste presentar tus planes al Señor antes de tomar decisiones apresuradas.",
+            "en": "Today you chose to present your plans to the Lord before making hasty decisions.",
+            "pt": "Hoje você preferiu apresentar seus planos ao Senhor antes de tomar decisões precipitadas.",
+            "fr": "Aujourd'hui, tu as préféré présenter tes projets au Seigneur avant de prendre des décisions hâtives."
+          },
+          "verses": [
+            "Proverbios 3:5"
+          ],
+          "reflectionHeader": {
+            "es": "La paz de pedir consejo al Padre",
+            "en": "The peace of asking the Father for counsel",
+            "pt": "A paz de pedir conselho ao Pai",
+            "fr": "La paix de demander conseil au Père"
+          },
+          "reflection": {
+            "es": "Cuando llevamos nuestros proyectos a Dios en oración antes de actuar, reconocemos nuestra necesidad de Él. Esta pequeña pausa transforma el rumbo del día y nos permite descansar sabiendo que sus caminos son más altos que los nuestros. Al dormir esta noche, entrega tus pensamientos al Señor y confía en su perfecta sabiduría.",
+            "en": "When we bring our projects to God in prayer before acting, we acknowledge our need for Him. This small pause transforms the course of the day and allows us to rest knowing His ways are higher than ours. As you sleep tonight, surrender your thoughts to the Lord and trust in His perfect wisdom.",
+            "pt": "Quando levamos nossos projetos a Deus em oração antes de agir, reconhecemos nossa necessidade d'Ele. Esta pequena pausa transforma o rumo do dia e nos permite descansar sabendo que seus caminhos são mais altos que os nossos. Ao dormir esta noite, entregue seus pensamentos ao Senhor e confie em sua perfeita sabedoria.",
+            "fr": "Lorsque nous apportons nos projets à Dieu dans la prière avant d'agir, nous reconnaissons notre besoin de Lui. Cette courte pause transforme le cours de la journée et nous permet de me reposer en sachant que ses voies sont au-dessus des nôtres. Ce soir, confie tes pensées au Seigneur et fie-toi à sa parfaite sagesse."
+          }
+        },
+        {
+          "id": "renunciar_al_control",
+          "label": {
+            "es": "Soltar el control",
+            "en": "Surrendering control",
+            "pt": "Entregar o controle",
+            "fr": "Lâcher le contrôle"
+          },
+          "responseTitle": {
+            "es": "Confiar tus caminos al Señor",
+            "en": "Entrusting your ways to the Lord",
+            "pt": "Confiar seus caminhos ao Senhor",
+            "fr": "Confier tes voies au Seigneur"
+          },
+          "responseText": {
+            "es": "Decidiste dejar de forzar las situaciones y depositar los resultados en manos de Dios.",
+            "en": "You decided to stop forcing situations and place the outcomes in God's hands.",
+            "pt": "Você decidiu parar de forçar as situações e depositar os resultados nas mãos de Deus.",
+            "fr": "Tu as décidé d'arrêter de forcer les choses et de remettre les résultats entre les mains de Dieu."
+          },
+          "verses": [
+            "Salmos 37:5"
+          ],
+          "reflectionHeader": {
+            "es": "La libertad de soltar las riendas",
+            "en": "The freedom of letting go of the reins",
+            "pt": "A liberdade de soltar as rédeas",
+            "fr": "La liberté de lâcher les rennes"
+          },
+          "reflection": {
+            "es": "Aprender a soltar la necesidad de controlar cada detalle nos libera de una enorme carga emocional y espiritual. Al confiar en la fidelidad del Señor, descubrimos que Él opera con mayor gracia cuando le permitimos gobernar. Descansa esta noche con el corazón tranquilo, sabiendo que el mañana está seguro bajo su amparo.",
+            "en": "Learning to let go of the need to control every detail frees us from a huge emotional and spiritual burden. By trusting in the Lord's faithfulness, we discover that He works with greater grace when we allow Him to rule. Rest tonight with a quiet heart, knowing tomorrow is safe under His care.",
+            "pt": "Aprender a soltar a necessidade de controlar cada detalhe nos liberta de um enorme peso emocional e espiritual. Ao confiar na fidelidade do Senhor, descobrimos que Ele atua com maior graça quando permitimos que Ele governe. Descanse esta noite com o coração tranquilo, sabendo que o amanhã está seguro sob a proteção d'Ele.",
+            "fr": "Apprendre à lâcher le besoin de tout contrôler nous libère d'un poids émotionnel et spirituel immense. En faisant confiance à la fidélité du Seigneur, nous découvrons qu'Il agit avec plus de grâce lorsque nous Le laissons régner. Repose-toi ce soir avec un cœur paisible, sachant que demain est en sécurité sous sa protection."
+          }
+        },
+        {
+          "id": "obedecer_en_silencio",
+          "label": {
+            "es": "Obediencia discreta",
+            "en": "Quiet obedience",
+            "pt": "Obediência discreta",
+            "fr": "Obéissance discrète"
+          },
+          "responseTitle": {
+            "es": "Responder sin demoras ni alarde",
+            "en": "Responding without delay or boast",
+            "pt": "Responder sem demora nem alarde",
+            "fr": "Répondre sans délai ni vantardise"
+          },
+          "responseText": {
+            "es": "Elegiste hacer lo correcto ante Dios sin buscar el aplauso ni el reconocimiento público.",
+            "en": "You chose to do what is right before God without seeking applause or public recognition.",
+            "pt": "Você escolheu fazer o correto diante de Deus sem buscar aplausos ou reconhecimento público.",
+            "fr": "Tu as choisi de faire ce qui est juste devant Dieu sans chercher les applaudissements ou la reconnaissance."
+          },
+          "verses": [
+            "Salmos 119:60"
+          ],
+          "reflectionHeader": {
+            "es": "El valor de un paso firme y humilde",
+            "en": "The value of a firm and humble step",
+            "pt": "O valor de um passo firme e humilde",
+            "fr": "La valeur d'un pas ferme et humble"
+          },
+          "reflection": {
+            "es": "La obediencia verdadera no necesita ser anunciada; florece en la serenidad de una conciencia limpia ante Dios. Al actuar con integridad discreta, fortaleces tu carácter cristiano y demuestras la solidez de tu fe. Deja que el Señor selle tu día con su paz mientras te dispones a dormir reposadamente.",
+            "en": "True obedience does not need to be announced; it blooms in the serenity of a clear conscience before God. By acting with quiet integrity, you strengthen your Christian character and show the solidity of your faith. Let the Lord seal your day with His peace as you settle down for a restful sleep.",
+            "pt": "A verdadeira obediência não precisa ser anunciada; ela floresce na serenidade de uma consciência limpa diante de Deus. Ao agir com integridade discreta, você fortalece seu caráter cristão e demonstra a solidez da sua fé. Deixe que o Senhor sele o seu dia com sua paz enquanto você se dispõe a dormir tranquilamente.",
+            "fr": "La vraie obéissance n'a pas besoin d'être proclamée ; elle s'épanouit dans la sérénité d'une conscience pure devant Dieu. En agissant avec une discrète intégrité, tu affermis ton caractère chrétien et tu démontres la solidité de ta foi. Laisse le Seigneur sceller ta journée de sa paix alors que tu te prépares à bien dormir."
+          }
+        },
+        {
+          "id": "escuchar_sabio_consejo",
+          "label": {
+            "es": "Buscar buen consejo",
+            "en": "Seeking wise counsel",
+            "pt": "Buscar bom conselho",
+            "fr": "Chercher un conseil"
+          },
+          "responseTitle": {
+            "es": "Aprender de la sabiduría ajena",
+            "en": "Learning from the wisdom of others",
+            "pt": "Aprender com a sabedoria alheia",
+            "fr": "Apprendre de la sagesse des autres"
+          },
+          "responseText": {
+            "es": "Buscaste la orientación de personas temerosas de Dios para tomar una determinación prudente.",
+            "en": "You sought guidance from God-fearing people to make a prudent determination.",
+            "pt": "Você buscou a orientação de pessoas tementes a Deus para tomar uma decisão prudente.",
+            "fr": "Tu as recherché les conseils de personnes craignant Dieu pour prendre une décision prudente."
+          },
+          "verses": [
+            "Proverbios 15:22"
+          ],
+          "reflectionHeader": {
+            "es": "La humildad que fortalece los planes",
+            "en": "The humility that strengthens plans",
+            "pt": "A humildade que fortalece os planos",
+            "fr": "L'humilité qui fortifie les projets"
+          },
+          "reflection": {
+            "es": "Reconocer que necesitamos el consejo de otros es un acto de sabiduría e humildad cristiana. Dios suele hablar y guiarnos a través de la experiencia de hermanos maduros en la fe. Da gracias esta noche por la comunidad y las personas sabias que Él ha puesto a tu alrededor para proteger tu camino.",
+            "en": "Recognizing that we need the counsel of others is an act of Christian wisdom and humility. God often speaks and guides us through the experience of mature brothers and sisters in the faith. Give thanks tonight for the community and wise people He has placed around you to guard your walk.",
+            "pt": "Reconhecer que precisamos do conselho de outros é um ato de sabedoria e humildade cristã. Deus costuma falar e nos guiar através da experiência de irmãos maduros na fé. Dê graças esta noite pela comunidade e pelas pessoas sábias que Ele colocou ao seu redor para proteger o seu caminho.",
+            "fr": "Reconnaître que nous avons besoin du conseil des autres est un acte de sagesse et d'humilité chrétienne. Dieu parle et nous guide souvent à travers l'expérience de frères et sœurs mûrs dans la foi. Rend grâce ce soir pour la communauté et les personnes sages qu'Il a placées autour de toi pour protéger ton chemin."
+          }
+        },
+        {
+          "id": "discernir_en_calma",
+          "label": {
+            "es": "Pausar y discernir",
+            "en": "Pause and discern",
+            "pt": "Pausar e discernir",
+            "fr": "Faire une pause"
+          },
+          "responseTitle": {
+            "es": "Filtrar todo con madurez espiritual",
+            "en": "Filtering everything with spiritual maturity",
+            "pt": "Filtrar tudo com maturidade espiritual",
+            "fr": "Examiner tout avec maturité"
+          },
+          "responseText": {
+            "es": "Te tomaste el tiempo necesario para evaluar tus opciones a la luz de los principios bíblicos.",
+            "en": "You took the necessary time to evaluate your options in light of biblical principles.",
+            "pt": "Você reservou o tempo necessário para avaliar suas opções à luz dos princípios bíblicos.",
+            "fr": "Tu as pris le temps nécessaire pour évaluer tes options à la lumière des principes bibliques."
+          },
+          "verses": [
+            "1 Tesalonicenses 5:21"
+          ],
+          "reflectionHeader": {
+            "es": "Elegir lo bueno con sobriedad",
+            "en": "Choosing the good with sobriety",
+            "pt": "Escolher o bem com sobriedade",
+            "fr": "Choisir le bien avec sobriété"
+          },
+          "reflection": {
+            "es": "El discernimiento es un regalo divino que exige serenidad y moderación ante las presiones del entorno. Al pausar para medir cada decisión según la Verdad, evitas tropezar en atajos destructivos. Acuéstate con la satisfacción de haber protegido tu corazón y tu fe en las decisiones de hoy.",
+            "en": "Discernment is a divine gift that requires serenity and moderation amid external pressures. By pausing to weigh every decision against the Truth, you avoid stumbling into destructive shortcuts. Go to bed with the satisfaction of having guarded your heart and faith in today's decisions.",
+            "pt": "O discernimento é um presente divino que exige serenidade e moderação diante das pressões externas. Ao pausar para medir cada decisão segundo a Verdade, você evita tropeçar em atalhos destrutivos. Vá para a cama com a satisfação de ter protegido seu coração e sua fé nas decisões de hoje.",
+            "fr": "Le discernement est un don divin qui exige sérénité et modération face aux pressions extérieures. En prenant le temps de peser chaque décision à la lumière de la Vérité, tu évites de trébucher dans des raccourcis destructeurs. Couche-toi avec la satisfaction d'avoir gardé ton cœur et ta foi dans tes choix du jour."
+          }
+        },
+        {
+          "id": "aceptar_un_no",
+          "label": {
+            "es": "Aceptar un cambio",
+            "en": "Accepting a change",
+            "pt": "Aceitar uma mudança",
+            "fr": "Accepter le changement"
+          },
+          "responseTitle": {
+            "es": "Confiar cuando las puertas se cierran",
+            "en": "Trusting when doors close",
+            "pt": "Confiar quando as portas se fecham",
+            "fr": "Faire confiance aux portes fermées"
+          },
+          "responseText": {
+            "es": "Acogiste con paz una interrupción o un cambio de planes, reconociendo el cuidado de Dios.",
+            "en": "You welcomed an interruption or change of plans with peace, recognizing God's care.",
+            "pt": "Você acolheu com paz uma interrupção ou mudança de planos, reconhecendo o cuidado de Deus.",
+            "fr": "Tu as accueilli avec paix une interruption ou un changement de programme, y voyant le soin de Dieu."
+          },
+          "verses": [
+            "Hechos 16:7"
+          ],
+          "reflectionHeader": {
+            "es": "La protección divina detrás de un 'no'",
+            "en": "Divine protection behind a 'no'",
+            "pt": "A proteção divina por trás de um 'não'",
+            "fr": "La protection divine derrière un 'non'"
+          },
+          "reflection": {
+            "es": "A veces la mano del Señor se manifiesta desviando nuestra ruta o cerrando accesos que parecían prometedores. Aceptar que Dios tiene un calendario y un diseño superior redime cualquier desilusión pasajera. Que tu descanso de hoy esté impregnado de una profunda certeza en su perfecta providencia.",
+            "en": "Sometimes the Lord's hand manifests by rerouting our path or closing doors that seemed promising. Accepting that God has a timeline and a higher design redeems any fleeting disappointment. May your rest tonight be filled with a deep certainty in His perfect providence.",
+            "pt": "Às vezes a mão do Senhor se manifesta redirecionando nossa rota ou fechando acessos que pareciam promissores. Aceitar que Deus tem um tempo e um plano superior redime qualquer desilusão passageira. Que o seu descanso de hoje esteja impregnado de uma profunda certeza na sua perfeita providência.",
+            "fr": "Parfois, la main du Seigneur se manifeste en déviant notre route ou en fermant des portes qui semblaient prometteuses. Accepter que Dieu a un calendrier et un projet supérieur rachète toute déception passagère. Que ton repos de ce soir soit rempli d'une certitude profonde dans sa parfaite providence."
           }
         }
       ]
