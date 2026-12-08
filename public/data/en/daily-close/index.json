@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -18858,6 +18858,236 @@
             "en": "Sometimes the Lord's hand manifests by rerouting our path or closing doors that seemed promising. Accepting that God has a timeline and a higher design redeems any fleeting disappointment. May your rest tonight be filled with a deep certainty in His perfect providence.",
             "pt": "Às vezes a mão do Senhor se manifesta redirecionando nossa rota ou fechando acessos que pareciam promissores. Aceitar que Deus tem um tempo e um plano superior redime qualquer desilusão passageira. Que o seu descanso de hoje esteja impregnado de uma profunda certeza na sua perfeita providência.",
             "fr": "Parfois, la main du Seigneur se manifeste en déviant notre route ou en fermant des portes qui semblaient prometteuses. Accepter que Dieu a un calendrier et un projet supérieur rachète toute déception passagère. Que ton repos de ce soir soit rempli d'une certitude profonde dans sa parfaite providence."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera honraste hoy a Dios a través de tus palabras y conversaciones?",
+        "en": "In what way did you honor God through your words and conversations today?",
+        "pt": "De que maneira você honrou hoje a Deus por meio de suas palavras e conversas?",
+        "fr": "De quelle manière as-tu honoré Dieu aujourd'hui à travers tes paroles ?"
+      },
+      "options": [
+        {
+          "id": "palabras_gracia",
+          "label": {
+            "es": "Hablar con gracia",
+            "en": "Speaking with grace",
+            "pt": "Falar com graça",
+            "fr": "Parler avec grâce"
+          },
+          "responseTitle": {
+            "es": "Palabras que traen vida",
+            "en": "Words that bring life",
+            "pt": "Palavras que trazem vida",
+            "fr": "Des paroles de vie"
+          },
+          "responseText": {
+            "es": "Hoy procuraste que tus palabras reflejaran la amabilidad y el amor de Dios hacia quienes te escucharon.",
+            "en": "Today you sought to let your words reflect God's kindness and love to those who heard you.",
+            "pt": "Hoje você procurou fazer com que suas palavras refletissem a bondade e o amor de Deus aos ouvintes.",
+            "fr": "Aujourd'hui, tu as veillé à ce que tes paroles reflètent la bonté et l'amour de Dieu pour ceux qui t'écoutaient."
+          },
+          "verses": [
+            "Colosenses 4:6"
+          ],
+          "reflectionHeader": {
+            "es": "El poder de bendecir",
+            "en": "The power to bless",
+            "pt": "O poder de abençoar",
+            "fr": "Le pouvoir de bénir"
+          },
+          "reflection": {
+            "es": "Nuestra voz tiene el potencial de edificar y traer calma a los ambientes donde nos desenvolvemos. Al elegir palabras sazonadas con gracia, nos convertimos en instrumentos de la paz divina para quienes nos rodean. Al cerrar este día, da gracias al Señor por permitirte ser un canal de aliento y testimonio a través de lo que hablas.",
+            "en": "Our voice holds the potential to build up and bring calm to our surroundings. By choosing words seasoned with grace, we become instruments of divine peace to those around us. As this day ends, thank the Lord for allowing you to be a channel of encouragement and witness through your speech.",
+            "pt": "Nossa voz tem o potencial de edificar e trazer calma aos ambientes onde vivemos. Ao escolher palavras temperadas com graça, nos tornamos instrumentos da paz divina. Ao fechar este dia, agradeça ao Senhor por permitir que você seja um canal de encorajamento através do seu falar.",
+            "fr": "Notre voix a le pouvoir d'édifier et d'apporter la paix autour de nous. En choisissant des paroles assaisonnées de grâce, nous devenons des instruments de la paix divine. En terminant cette journée, remercie le Seigneur de t'avoir permis d'être un canal d'encouragement par tes mots."
+          }
+        },
+        {
+          "id": "frenar_la_queja",
+          "label": {
+            "es": "Evitar la queja",
+            "en": "Avoiding complaints",
+            "pt": "Evitar reclamações",
+            "fr": "Éviter les plaintes"
+          },
+          "responseTitle": {
+            "es": "Corazón que agradece",
+            "en": "A thankful heart",
+            "pt": "Coração agradecido",
+            "fr": "Un cœur reconnaissant"
+          },
+          "responseText": {
+            "es": "Elegiste guardar tus labios del murmullo y enfocar tu atención en el bien que recibiste hoy.",
+            "en": "You chose to guard your lips from complaining and focused your mind on the good you received today.",
+            "pt": "Você escolheu guardar seus lábios das murmurações e focar no bem que recebeu hoje.",
+            "fr": "Tu as choisi de préserver tes lèvres des murmures et de te concentrer sur le bien reçu aujourd'hui."
+          },
+          "verses": [
+            "Filipenses 2:14"
+          ],
+          "reflectionHeader": {
+            "es": "Transformar la actitud",
+            "en": "Transforming attitude",
+            "pt": "Transformar a atitude",
+            "fr": "Transformer l'attitude"
+          },
+          "reflection": {
+            "es": "Detener el impulso de la queja abre espacio para que la gratitud transforme nuestra perspectiva interior. Cuando rehusamos murmurar ante los desacuerdos o la fatiga, demostramos una confianza profunda en la soberanía de Dios. Descansa esta noche sabiendo que una actitud agradecida guarda la paz del alma.",
+            "en": "Stopping the urge to complain opens space for gratitude to transform our inner perspective. When we refuse to murmur amidst disagreement or weariness, we demonstrate a deep trust in God's sovereignty. Rest tonight knowing that a thankful attitude preserves the soul's peace.",
+            "pt": "Parar o impulso da reclamação abre espaço para que a gratidão transforme nossa perspectiva interior. Quando recusamos murmurar diante do cansaço, demonstramos profunda confiança em Deus. Descanse esta noite sabendo que uma atitude grata guarda a paz da alma.",
+            "fr": "Freiner l'élan de la plainte laisse la place à la gratitude pour transformer notre perspective intérieure. En refusant de murmurer face à la fatigue, nous faisons preuve d'une profonde confiance en Dieu. Repose-toi ce soir en sachant qu'un cœur reconnaissant préserve la paix."
+          }
+        },
+        {
+          "id": "verdad_con_amor",
+          "label": {
+            "es": "Verdad con amor",
+            "en": "Truth in love",
+            "pt": "Verdade com amor",
+            "fr": "Vérité avec amour"
+          },
+          "responseTitle": {
+            "es": "Sinceridad y afecto",
+            "en": "Honesty and affection",
+            "pt": "Sinceridade e afeto",
+            "fr": "Sincérité et affection"
+          },
+          "responseText": {
+            "es": "Buscaste comunicarte de forma transparente sin perder la ternura ni el respeto por el prójimo.",
+            "en": "You sought to communicate transparently without losing tenderness or respect for others.",
+            "pt": "Você buscou se comunicar com transparência sem perder a ternura e o respeito pelo próximo.",
+            "fr": "Tu as cherché à communiquer avec transparence sans perdre la tendresse et le respect d'autrui."
+          },
+          "verses": [
+            "Efesios 4:15"
+          ],
+          "reflectionHeader": {
+            "es": "Edificar en la verdad",
+            "en": "Building up in truth",
+            "pt": "Edificar na verdade",
+            "fr": "Édifier dans la vérité"
+          },
+          "reflection": {
+            "es": "Decir la verdad es fundamental, pero entregarla con amor es lo que sana y edifica. Cuando equilibramos la firmeza de la honestidad con la dulzura del espíritu de Cristo, fortalecemos las relaciones y damos testimonio de la madurez espiritual. Que la tranquilidad sea tu refugio al concluir el día.",
+            "en": "Speaking the truth is essential, but delivering it in love is what heals and builds up. Balancing the firmness of honesty with the sweetness of Christ's spirit strengthens relationships and reflects spiritual maturity. May tranquility be your refuge as you end the day.",
+            "pt": "Falar a verdade é essencial, mas entregá-la com amor é o que cura e edifica. Quando equilibramos a firmeza da honestidade com a doçura do espírito de Cristo, fortalecemos as relações. Que a tranquilidade seja seu refúgio ao concluir o dia.",
+            "fr": "Dire la vérité est essentiel, mais la transmettre avec amour est ce qui guérit et édifie. Équilibrer la honnêteté avec la douceur de l'Esprit du Christ fortifie les relations. Que la sérénité soit ton refuge alors que s'achève la journée."
+          }
+        },
+        {
+          "id": "saber_callar",
+          "label": {
+            "es": "Prudencia al callar",
+            "en": "Prudence in silence",
+            "pt": "Prudência ao calar",
+            "fr": "Prudence du silence"
+          },
+          "responseTitle": {
+            "es": "Sabiduría en el silencio",
+            "en": "Wisdom in silence",
+            "pt": "Sabedoria no silêncio",
+            "fr": "Sagesse dans le silence"
+          },
+          "responseText": {
+            "es": "Decidiste guardar silencio a tiempo para evitar conflictos innecesarios y proteger la armonía.",
+            "en": "You decided to keep silent in time to avoid unnecessary conflict and protect harmony.",
+            "pt": "Você decidiu guardar silêncio a tempo para evitar conflitos desnecessários e proteger a harmonia.",
+            "fr": "Tu as décidé de garder le silence à temps pour éviter des conflits inutiles et préserver l'harmonie."
+          },
+          "verses": [
+            "Proverbios 10:19"
+          ],
+          "reflectionHeader": {
+            "es": "El valor de la prudencia",
+            "en": "The value of prudence",
+            "pt": "O valor da prudência",
+            "fr": "La valeur de la prudence"
+          },
+          "reflection": {
+            "es": "Saber cuándo hablar es una virtud, pero saber cuándo callar demuestra autodominio y profunda sabiduría. El silencio prudente evita ofensas y calma los ánimos ante momentos de tensión. Entrega esta noche al Señor tus palabras retenidas y goza de la serena paz de haber actuado con prudencia.",
+            "en": "Knowing when to speak is a virtue, but knowing when to remain silent shows self-control and deep wisdom. Prudent silence avoids offenses and calms tense moments. Hand over your unsaid words to the Lord tonight and enjoy the peaceful serenity of having acted with restraint.",
+            "pt": "Saber quando falar é uma virtude, mas saber quando calar demonstra domínio próprio e profunda sabedoria. O silêncio prudente evita ofensas e acalma tensões. Entregue esta noite ao Senhor suas palavras contidas e desfrute da paz de ter agido com prudência.",
+            "fr": "Savoir quand parler est une vertu, mais savoir quand se taire montre de la maîtrise de soi et une grande sagesse. Le silence prudent évite les offenses y apaise les tensions. Confie ce soir au Seigneur tes mots retenus et profite de la paix d'avoir agi avec retenue."
+          }
+        },
+        {
+          "id": "alentar_al_triste",
+          "label": {
+            "es": "Consolar al afligido",
+            "en": "Comforting the weary",
+            "pt": "Consolar o aflito",
+            "fr": "Réconforter l'affligé"
+          },
+          "responseTitle": {
+            "es": "Bálsamo para el alma",
+            "en": "Balm for the soul",
+            "pt": "Bálsamo para a alma",
+            "fr": "Baume pour l'âme"
+          },
+          "responseText": {
+            "es": "Usaste tus palabras para animar a alguien que atravesaba un momento de desánimo o preocupación.",
+            "en": "You used your words to encourage someone going through a moment of discouragement or worry.",
+            "pt": "Você usou suas palavras para encorajar alguém que passava por um momento de desânimo.",
+            "fr": "Tu as utilisé tes paroles pour encourager quelqu'un qui traversait un moment de découragement."
+          },
+          "verses": [
+            "Proverbios 12:25"
+          ],
+          "reflectionHeader": {
+            "es": "Sembrar consuelo",
+            "en": "Sowing comfort",
+            "pt": "Semear consolo",
+            "fr": "Semer le réconfort"
+          },
+          "reflection": {
+            "es": "Una palabra oportuna de consuelo puede disipar la pesadez del corazón de quien sufre. Dios nos llama a ser voceros de su amor en medio de un mundo cansado y necesitado de esperanza. Siéntete en paz al descansar, sabiendo que tu mensaje de aliento dejó una huella bendita en otra vida.",
+            "en": "A timely word of comfort can lift the heaviness of a hurting heart. God calls us to be spokespersons of His love in a weary world needing hope. Feel at peace as you rest, knowing that your message of encouragement left a blessed mark on another life.",
+            "pt": "Uma palavra oportuna de consolo pode aliviar o peso do coração de quem sofre. Deus nos chama a ser porta-vozes do seu amor em um mundo necessitado de esperança. Sinta-se em paz ao descansar, sabendo que sua palavra de alento fez a diferença.",
+            "fr": "Une parole de réconfort dite au bon moment peut alléger le poids d'un cœur souffrant. Dieu nous appelle à être les porteurs de son amour dans un monde ayant besoin d'espoir. Sois en paix au moment de te reposer, sachant que ton encouragement a fait du bien."
+          }
+        },
+        {
+          "id": "oracion_intercesora",
+          "label": {
+            "es": "Orar por otros",
+            "en": "Praying for others",
+            "pt": "Orar pelos outros",
+            "fr": "Prier pour les autres"
+          },
+          "responseTitle": {
+            "es": "Intercesión sincera",
+            "en": "Sincere intercession",
+            "pt": "Intercessão sincera",
+            "fr": "Intercession sincère"
+          },
+          "responseText": {
+            "es": "Llevaste en tus pláticas y conversaciones el deseo sincero de clamar a Dios por las necesidades ajenas.",
+            "en": "You brought into your conversations a sincere desire to pray to God for the needs of others.",
+            "pt": "Você levou em suas conversas o desejo sincero de clamar a Deus pelas necessidades alheias.",
+            "fr": "Tu as porté dans tes échanges le désir sincère de prier Dieu pour les besoins des autres."
+          },
+          "verses": [
+            "1 Timoteo 2:1"
+          ],
+          "reflectionHeader": {
+            "es": "El alcance de la oración",
+            "en": "The reach of prayer",
+            "pt": "O alcance da oração",
+            "fr": "La portée de la prière"
+          },
+          "reflection": {
+            "es": "Hablar de Dios es valioso, pero hablar con Dios a favor de los demás transforma realidades. La intercesión demuestra un amor abnegado que se preocupa genuinamente por el bienestar de los demás. Deposita esta noche a tus seres queridos e intenciones en el regazo de Dios y descansa en su bondad.",
+            "en": "Speaking about God is valuable, but speaking with God on behalf of others changes lives. Intercession shows a selfless love that genuinely cares for the well-being of others. Place your loved ones and prayers into God's hands tonight and rest in His goodness.",
+            "pt": "Falar de Deus é valioso, mas falar com Deus em favor dos outros transforma vidas. A intercessão demonstra um amor generoso que se importa de verdade com o próximo. Deposite esta noite seus entes queridos nas mãos de Deus e descanse na sua bondade.",
+            "fr": "Parler de Dieu est précieux, mais parler à Dieu en faveur des autres transforme des lives. L'intercession montre un amour désintéressé qui se soucie réellement du bien d'autrui. Confie ce soir tes proches entre les mains de Dieu et repose-toi dans sa bonté."
           }
         }
       ]
