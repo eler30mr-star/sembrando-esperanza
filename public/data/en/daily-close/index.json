@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -19088,6 +19088,236 @@
             "en": "Speaking about God is valuable, but speaking with God on behalf of others changes lives. Intercession shows a selfless love that genuinely cares for the well-being of others. Place your loved ones and prayers into God's hands tonight and rest in His goodness.",
             "pt": "Falar de Deus é valioso, mas falar com Deus em favor dos outros transforma vidas. A intercessão demonstra um amor generoso que se importa de verdade com o próximo. Deposite esta noite seus entes queridos nas mãos de Deus e descanse na sua bondade.",
             "fr": "Parler de Dieu est précieux, mais parler à Dieu en faveur des autres transforme des lives. L'intercession montre un amour désintéressé qui se soucie réellement du bien d'autrui. Confie ce soir tes proches entre les mains de Dieu et repose-toi dans sa bonté."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera cuidaste hoy tu caminar en la presencia de Dios?",
+        "en": "In what way did you nurture your walk in God's presence today?",
+        "pt": "De que maneira você cuidou hoje da sua caminhada com Deus?",
+        "fr": "De quelle manière as-tu veillé aujourd'hui sur ta marche avec Dieu ?"
+      },
+      "options": [
+        {
+          "id": "refugio_en_oracion",
+          "label": {
+            "es": "Refugio en oración",
+            "en": "Refuge in prayer",
+            "pt": "Refúgio na oração",
+            "fr": "Refuge en prière"
+          },
+          "responseTitle": {
+            "es": "Dios es tu amparo constante",
+            "en": "God is your constant shelter",
+            "pt": "Deus é seu amparo constante",
+            "fr": "Dieu est ton refuge constant"
+          },
+          "responseText": {
+            "es": "Al buscar refugio en la oración durante el día, le abriste espacio a Dios para restaurar tus fuerzas interiores.",
+            "en": "By seeking refuge in prayer throughout the day, you made room for God to restore your inner strength.",
+            "pt": "Ao buscar refúgio na oração durante o dia, você abriu espaço para Deus restaurar suas forças interiores.",
+            "fr": "En cherchant refuge dans la prière durant la journée, tu as laissé la place à Dieu pour restaurer tes forces."
+          },
+          "verses": [
+            "Salmos 62:7"
+          ],
+          "reflectionHeader": {
+            "es": "Un espacio sagrado en la noche",
+            "en": "A sacred space in the evening",
+            "pt": "Um espaço sagrado na noite",
+            "fr": "Un espace sacré ce soir"
+          },
+          "reflection": {
+            "es": "Terminar la jornada acudiendo al Señor fortalece el alma. En la presencia de Dios no hay necesidad de fingir; puedes entregarle cada carga y descansar sabiendo que en Él estás verdaderamente seguro.",
+            "en": "Ending the day by turning to the Lord strengthens the soul. In God's presence there is no need to pretend; you can hand over every burden and rest knowing that in Him you are truly safe.",
+            "pt": "Terminar o dia recorrendo ao Senhor fortalece a alma. Na presença de Deus não há necessidade de fingir; você pode entregar cada fardo e descansar sabendo que Nele está verdadeiramente seguro.",
+            "fr": "Terminer la journée en vous tournant vers le Seigneur fortifie l'âme. En la présence de Dieu, il n'est nul besoin de feindre ; tu peux déposer chaque fardeau et vous reposer en sachant qu'en Lui tu es en sécurité."
+          }
+        },
+        {
+          "id": "ancla_en_promesas",
+          "label": {
+            "es": "Firme en la promesa",
+            "en": "Firm in the promise",
+            "pt": "Firme na promessa",
+            "fr": "Ferme dans la promesse"
+          },
+          "responseTitle": {
+            "es": "Sus palabras no fallan",
+            "en": "His words never fail",
+            "pt": "Suas palavras não falham",
+            "fr": "Ses paroles ne faillissent pas"
+          },
+          "responseText": {
+            "es": "Elegiste afianzar tus certezas en lo que Dios ha dicho, manteniendo la calma cuando las circunstancias variaban.",
+            "en": "You chose to anchor your certainty in what God has spoken, staying calm as circumstances shifted.",
+            "pt": "Você escolheu firmar suas certezas no que Deus disse, mantendo a calma quando as circunstâncias mudavam.",
+            "fr": "Tu as choisi d'ancrer tes certitudes dans ce que Dieu a dit, restant calme face aux événements."
+          },
+          "verses": [
+            "Josué 21:45"
+          ],
+          "reflectionHeader": {
+            "es": "Certeza para cerrar el día",
+            "en": "Certainty as the day ends",
+            "pt": "Certeza para fechar o dia",
+            "fr": "Une certitude pour ce soir"
+          },
+          "reflection": {
+            "es": "Las promesas divinas son el cimiento sólido sobre el cual podemos edificar cada noche de descanso. Lo que Dios ha empeñado en su verdad permanece inalterable ante el paso del tiempo.",
+            "en": "Divine promises are the solid foundation upon which we can build each night's rest. What God has pledged in His truth remains unshakeable over time.",
+            "pt": "As promessas divinas são o alicerce sólido sobre o qual podemos edificar cada noite de descanso. O que Deus empenhou em sua verdade permanece inalterável com o passar do tempo.",
+            "fr": "Les promesses divines sont le fondement solide sur lequel nous pouvons bâtir chaque nuit de repos. Ce que Dieu a promis dans sa vérité reste inaltérable au fil du temps."
+          }
+        },
+        {
+          "id": "reposo_interior",
+          "label": {
+            "es": "Reposo interior",
+            "en": "Inner rest",
+            "pt": "Repouso interior",
+            "fr": "Repos intérieur"
+          },
+          "responseTitle": {
+            "es": "Descanso para tu alma",
+            "en": "Rest for your soul",
+            "pt": "Descanso para sua alma",
+            "fr": "Du repos pour ton âme"
+          },
+          "responseText": {
+            "es": "Detuviste el ajetreo para recordar que tu verdadero sosiego proviene de caminar por los senderos del Señor.",
+            "en": "You paused the rush to remember that your true quietness comes from walking in the Lord's paths.",
+            "pt": "Você parou a correria para lembrar que o seu verdadeiro sossego vem de caminhar pelos caminhos do Senhor.",
+            "fr": "Tu as interrompu la précipitation pour rappeler que ton vrai calme vient des sentiers du Seigneur."
+          },
+          "verses": [
+            "Jeremías 6:16"
+          ],
+          "reflectionHeader": {
+            "es": "Paz para el corazón fatigado",
+            "en": "Peace for the weary heart",
+            "pt": "Paz para o coração cansado",
+            "fr": "La paix pour le cœur lassé"
+          },
+          "reflection": {
+            "es": "El reposo no es solo la ausencia de actividad física, sino la Quietud del alma que confía en el cuidado paternal de Dios. Al apagar las luces hoy, permite que su paz envuelva tu mente.",
+            "en": "Rest is not merely the absence of physical labor, but the stillness of a soul trusting in God's fatherly care. As you turn off the lights today, let His peace cover your mind.",
+            "pt": "O repouso não é apenas a ausência de atividade física, mas a quietude da alma que confia no cuidado paternal de Deus. Ao apagar as luzes hoje, permita que a paz Dele envolva sua mente.",
+            "fr": "Le repos n'est pas seulement l'absence d'effort physique, mais le calme de l'âme qui se fie au soin paternel de Dieu. En éteignant la lumière, laisse sa paix envelopper ton esprit."
+          }
+        },
+        {
+          "id": "generosidad_humilde",
+          "label": {
+            "es": "Manos abiertas",
+            "en": "Open hands",
+            "pt": "Mãos abertas",
+            "fr": "Mains ouvertes"
+          },
+          "responseTitle": {
+            "es": "Dar con alegría sincera",
+            "en": "Giving with genuine joy",
+            "pt": "Dar com alegria sincera",
+            "fr": "Donner avec une joie sincère"
+          },
+          "responseText": {
+            "es": "Compartiste de lo que Dios te ha dado con una actitud dispuesta, reflejando el amor de Cristo a tu alrededor.",
+            "en": "You shared what God has given you with a willing heart, reflecting Christ's love to those around you.",
+            "pt": "Você compartilhou do que Deus lhe deu com uma atitude disposta, refletindo o amor de Cristo ao seu redor.",
+            "fr": "Tu as partagé ce que Dieu t'a donné de bon cœur, reflétant l'amour de Christ autour de toi."
+          },
+          "verses": [
+            "2 Corintios 9:7"
+          ],
+          "reflectionHeader": {
+            "es": "La abundancia del dar",
+            "en": "The richness of giving",
+            "pt": "A abundância do doar",
+            "fr": "La richesse de donner"
+          },
+          "reflection": {
+            "es": "Cuando vivimos con manos y corazón abiertos, experimentamos la libertad que viene del Evangelio. La generosidad desinteresada siembra semillas de bendición que perduran más allá del día.",
+            "en": "When we live with open hands and hearts, we experience the freedom that comes from the Gospel. Unselfish generosity sows seeds of blessing that endure well beyond today.",
+            "pt": "Quando vivemos com mãos e coração abertos, experimentamos a liberdade que vem do Evangelho. A generosidade desinteressada semeia sementes de bênção que duram além do dia.",
+            "fr": "Quand nous vivons les mains et le cœur ouverts, nous faisons l'expérience de la liberté de l'Évangile. La générosité désintéressée sème des graines de bénédiction durables."
+          }
+        },
+        {
+          "id": "vigilancia_del_alma",
+          "label": {
+            "es": "Guardar el alma",
+            "en": "Guard your soul",
+            "pt": "Guardar a alma",
+            "fr": "Garder ton âme"
+          },
+          "responseTitle": {
+            "es": "Prudencia en cada paso",
+            "en": "Wisdom in every step",
+            "pt": "Prudência em cada passo",
+            "fr": "La sagesse à chaque pas"
+          },
+          "responseText": {
+            "es": "Procuraste guardar tus pensamientos e intenciones con integridad, buscando complacer al Señor en privado.",
+            "en": "You sought to guard your thoughts and intentions with integrity, seeking to please the Lord in private.",
+            "pt": "Você procurou guardar seus pensamentos e intenções com integridade, buscando agradar ao Senhor em particular.",
+            "fr": "Tu as veillé sur tes pensées et tes intentions avec intégrité, cherchant à plaire au Seigneur en secret."
+          },
+          "verses": [
+            "Salmos 101:2"
+          ],
+          "reflectionHeader": {
+            "es": "Integridad en la sombra",
+            "en": "Integrity in the quiet",
+            "pt": "Integridade na sombra",
+            "fr": "L'intégrité dans le calme"
+          },
+          "reflection": {
+            "es": "El carácter cristiano se cultiva especialmente en la intimidad cotidiana. Dios observa con agrado el esfuerzo sincero de quien procura caminar con rectitud en lo escondido de su hogar.",
+            "en": "Christian character is nurtured especially in daily privacy. God looks with favor upon the sincere effort of anyone striving to walk uprightly in the quiet of their home.",
+            "pt": "O caráter cristão é cultivado especialmente na intimidade cotidiana. Deus observa com agrado o esforço sincero de quem procura caminhar com retidão no secreto do seu lar.",
+            "fr": "Le caractère chrétien se cultive surtout dans le quotidien secret. Dieu regarde avec faveur l'effort sincère de quiconque cherche à marcher avec droiture chez soi."
+          }
+        },
+        {
+          "id": "mirada_en_lo_eterno",
+          "label": {
+            "es": "Mirada en lo eterno",
+            "en": "Eyes on eternity",
+            "pt": "Olhar no eterno",
+            "fr": "Regard sur l'éternel"
+          },
+          "responseTitle": {
+            "es": "Perspectiva del cielo",
+            "en": "Heavenly perspective",
+            "pt": "Perspectiva do céu",
+            "fr": "Une perspective céleste"
+          },
+          "responseText": {
+            "es": "Elevaste tus pensamientos por encima de las presiones diarias, recordando la esperanza eterna que tienes en Cristo.",
+            "en": "You raised your thoughts above daily pressures, remembering the eternal hope you have in Christ.",
+            "pt": "Você elevou seus pensamentos acima das pressões diárias, lembrando da esperança eterna que tem em Cristo.",
+            "fr": "Tu as élevé tes pensées au-dessus des pressions quotidiennes, te souvenant de l'espérance éternelle en Christ."
+          },
+          "verses": [
+            "Colosenses 3:2"
+          ],
+          "reflectionHeader": {
+            "es": "La esperanza sobre lo terrenal",
+            "en": "Hope above earthly things",
+            "pt": "A esperança sobre o terreno",
+            "fr": "L'espérance au-dessus du monde"
+          },
+          "reflection": {
+            "es": "Mirar a las cosas de arriba nos ayuda a colocar los afanes cotidianos en su dimensión correcta. En Cristo, nuestro futuro está asegurado, lo que nos llena de serenidad para descansar hoy.",
+            "en": "Setting our minds on things above helps put daily cares into their proper perspective. In Christ, our future is secure, filling us with serenity to rest tonight.",
+            "pt": "Pensar nas coisas do alto nos ajuda a colocar os afazeres diários em sua dimensão correta. Em Cristo, nosso futuro está garantido, o que nos enche de serenidade para descansar hoje.",
+            "fr": "Fixer nos pensées sur les réalités d'en haut nous aide a remettre les soucis à leur juste place. En Christ, notre avenir est assuré, nous remplissant de sérénité pour ce soir."
           }
         }
       ]
