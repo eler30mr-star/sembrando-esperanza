@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -19318,6 +19318,236 @@
             "en": "Setting our minds on things above helps put daily cares into their proper perspective. In Christ, our future is secure, filling us with serenity to rest tonight.",
             "pt": "Pensar nas coisas do alto nos ajuda a colocar os afazeres diários em sua dimensão correta. Em Cristo, nosso futuro está garantido, o que nos enche de serenidade para descansar hoje.",
             "fr": "Fixer nos pensées sur les réalités d'en haut nous aide a remettre les soucis à leur juste place. En Christ, notre avenir est assuré, nous remplissant de sérénité pour ce soir."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera fortaleciste hoy tu esperanza ante las incertidumbres?",
+        "en": "How did you strengthen your hope against today's uncertainties?",
+        "pt": "De que maneira você fortaleceu hoje sua esperança diante das incertezas?",
+        "fr": "Comment as-tu fortifié aujourd'hui ton espérance face aux incertitudes ?"
+      },
+      "options": [
+        {
+          "id": "anclar_en_promesas",
+          "label": {
+            "es": "Anclarme en promesas",
+            "en": "Anchoring in promises",
+            "pt": "Ancorar em promessas",
+            "fr": "M'ancrer aux promesses"
+          },
+          "responseTitle": {
+            "es": "Una esperanza firme en la Palabra",
+            "en": "A firm hope in God's Word",
+            "pt": "Uma esperança firme na Palavra",
+            "fr": "Une espérance ferme dans la Parole"
+          },
+          "responseText": {
+            "es": "Decidiste fijar tu mente en lo que Dios ha dicho y no en las dudas del momento.",
+            "en": "You chose to fix your mind on what God has spoken rather than moment's doubts.",
+            "pt": "Você decidiu fixar sua mente no que Deus disse e não nas dúvidas do momento.",
+            "fr": "Tu as choisi de fixer ton esprit sur ce que Dieu a dit plutôt que sur les doutes."
+          },
+          "verses": [
+            "Hebreos 6:19"
+          ],
+          "reflectionHeader": {
+            "es": "Anclados a lo eterno",
+            "en": "Anchored to the eternal",
+            "pt": "Ancorados no eterno",
+            "fr": "Ancrés dans l'éternel"
+          },
+          "reflection": {
+            "es": "Las promesas de Dios actúan como un ancla segura para el alma. Aunque las olas del día intenten mover tu serenidad, la verdad divina permanece inamovible. Al descansar esta noche, recuerda que el Señor sostiene cada una de sus palabras para tu vida.",
+            "en": "God's promises act as a secure anchor for the soul. Even when the day's waves try to shake your serenity, divine truth remains unmovable. As you rest tonight, remember that the Lord upholds every single word spoken over your life.",
+            "pt": "As promessas de Deus funcionam como uma âncora segura para a alma. Embora as ondas do dia tentem abalar sua serenidade, a verdade divina permanece inabalável. Ao descansar esta noite, lembre-se de que o Senhor sustenta cada palavra dita sobre sua vida.",
+            "fr": "Les promesses de Dieu sont comme une ancre solide pour l'âme. Même si les vagues du jour cherchent à ébranler ta sérénité, la vérité divine reste inébranlable. En te reposant ce soir, rappelle-toi que le Seigneur accomplit chacune de ses paroles."
+          }
+        },
+        {
+          "id": "confiar_el_porvenir",
+          "label": {
+            "es": "Entregar el mañana",
+            "en": "Surrendering tomorrow",
+            "pt": "Entregar o amanhã",
+            "fr": "Confier le lendemain"
+          },
+          "responseTitle": {
+            "es": "El futuro en las mejores manos",
+            "en": "The future in the best hands",
+            "pt": "O futuro nas melhores mãos",
+            "fr": "L'avenir entre de bonnes mains"
+          },
+          "responseText": {
+            "es": "Elegiste depositar tus planes e inquietudes futuras bajo el cuidado paternal de Dios.",
+            "en": "You chose to place your future plans and concerns under God's loving care.",
+            "pt": "Você escolheu depositar seus planos e inquietações futuras sob o cuidado de Deus.",
+            "fr": "Tu as choisi de remettre tes projets et tes inquiétudes entre les mains de Dieu."
+          },
+          "verses": [
+            "Jeremías 29:11"
+          ],
+          "reflectionHeader": {
+            "es": "Caminar con la certeza divina",
+            "en": "Walking with divine certainty",
+            "pt": "Caminhar com a certeza divina",
+            "fr": "Marcher avec la certitude divine"
+          },
+          "reflection": {
+            "es": "Pensar en el mañana puede generar ansiedad cuando intentamos resolverlo solos. Sin embargo, cuando recordamos que Dios ya habita en nuestro futuro y prepara caminos de bien, la tensión cede el paso al descanso. Puedes dormir en paz sabiendo que tu mañana está resguardado.",
+            "en": "Thinking about tomorrow can breed anxiety when we try to solve it alone. However, when we remember that God is already in our future preparing paths of good, tension gives way to rest. You can sleep in peace knowing your tomorrow is secure.",
+            "pt": "Pensar no amanhã pode gerar ansiedade quando tentamos resolver tudo sozinhos. No entanto, quando lembramos que Deus já está no nosso futuro preparando caminhos de bem, a tensão dá lugar ao descanso. Você pode dormir em paz sabendo que seu amanhã está guardado.",
+            "fr": "Penser au lendemain peut susciter de l'inquiétude lorsqu'on cherche à tout gérer seul. Mais en se rappelant que Dieu devance nos pas et prépare des voies de paix, la tension laisse place au repos. Tu peux dormir paisiblement en sachant que ton avenir est protégé."
+          }
+        },
+        {
+          "id": "recordar_fidelidades",
+          "label": {
+            "es": "Recordar su fidelidad",
+            "en": "Remember His grace",
+            "pt": "Lembrar sua fidelidade",
+            "fr": "Se rappeler sa grâce"
+          },
+          "responseTitle": {
+            "es": "Memoria de sus bondades pasadas",
+            "en": "Remembering His past goodness",
+            "pt": "Memória de suas bondades passadas",
+            "fr": "Mémoire de ses bontés passées"
+          },
+          "responseText": {
+            "es": "Trajiste a la memoria las ocasiones previas donde el Señor te sostuvo con gracia.",
+            "en": "You brought to mind previous times when the Lord sustained you with grace.",
+            "pt": "Você trouxe à memória as ocasiões anteriores em que o Senhor o sustentou.",
+            "fr": "Tu as rappelé à ton souvenir les moments où le Seigneur t'a soutenu par sa grâce."
+          },
+          "verses": [
+            "Lamentaciones 3:22-23"
+          ],
+          "reflectionHeader": {
+            "es": "La fidelidad como escudo",
+            "en": "Faithfulness as a shield",
+            "pt": "A fidelidade como escudo",
+            "fr": "La fidélité comme bouclier"
+          },
+          "reflection": {
+            "es": "Mirar hacia atrás y ver la huella de Dios en nuestro camino es la mejor medicina contra la duda. Si Él estuvo presente en batallas pasadas, no te abandonará en los desafíos presentes. Su misericordia se renueva cada mañana y su fidelidad es tu respaldo constante.",
+            "en": "Looking back and seeing God's footprint on our journey is the best remedy against doubt. If He was present in past battles, He will not leave you in current challenges. His mercy is renewed every morning and His faithfulness is your constant support.",
+            "pt": "Olhar para trás e ver a marca de Deus em nossa caminhada é o melhor remédio contra a dúvida. Se Ele esteve presente em batalhas passadas, não o abandonará nos desafios atuais. Sua misericórdia se renova a cada manhã e sua fidelidade é seu suporte constante.",
+            "fr": "Regarder en arrière et voir l'empreinte de Dieu sur notre parcours est le meilleur remède contre le doute. S'il était là dans tes combats passés, il ne t'abandonnera pas aujourd'hui. Sa miséricorde se renouvelle chaque matin et sa fidélité te soutient toujours."
+          }
+        },
+        {
+          "id": "descansar_en_su_amor",
+          "label": {
+            "es": "Refugio en su amor",
+            "en": "Refuge in His love",
+            "pt": "Refúgio em seu amor",
+            "fr": "Refuge dans son amour"
+          },
+          "responseTitle": {
+            "es": "Seguridad bajo sus alas",
+            "en": "Safety under His wings",
+            "pt": "Segurança sob suas asas",
+            "fr": "Sécurité sous ses ailes"
+          },
+          "responseText": {
+            "es": "Hallaste calma al saberte amado incondicionalmente por tu Creador en todo momento.",
+            "en": "You found calm knowing you are unconditionally loved by your Creator at all times.",
+            "pt": "Você encontrou calma ao se saber incondicionalmente amado pelo seu Criador.",
+            "fr": "Tu as trouvé la sérénité en te sachant aimé inconditionnellement par ton Créateur."
+          },
+          "verses": [
+            "Salmos 91:4"
+          ],
+          "reflectionHeader": {
+            "es": "El descanso de la protección",
+            "en": "The rest of His protection",
+            "pt": "O descanso da proteção",
+            "fr": "Le repos de la protection"
+          },
+          "reflection": {
+            "es": "El amor perfecto de Dios echa fuera el temor. Cuando comprendes que estás cobijado bajo sus alas, las presiones externas pierden la capacidad de turbar tu espíritu. Esta noche puedes soltar las cargas y permitir que la calidez de su amor te rodee por completo.",
+            "en": "God's perfect love drives away fear. When you realize you are sheltered under His wings, external pressures lose the power to disturb your spirit. Tonight you can release your burdens and let the warmth of His love surround you completely.",
+            "pt": "O perfeito amor de Deus lança fora o medo. Quando você compreende que está abrigado sob as asas Dele, as pressões externas perdem a capacidade de perturbar seu espírito. Esta noite você pode soltar os fardos e permitir que o amor de Deus o envolva.",
+            "fr": "L'amour parfait de Dieu bannit la peur. Lorsque tu comprends que tu es abrité sous ses ailes, les pressions extérieures ne peuvent plus troubler ton esprit. Ce soir, tu peux déposer tes fardeaux et laisser la chaleur de son amour t'envelopper."
+          }
+        },
+        {
+          "id": "soltar_el_control",
+          "label": {
+            "es": "Rendir el control",
+            "en": "Yielding control",
+            "pt": "Render o controle",
+            "fr": "Lâcher le contrôle"
+          },
+          "responseTitle": {
+            "es": "Paz al soltar el timón",
+            "en": "Peace in letting go of control",
+            "pt": "Paz ao soltar o controle",
+            "fr": "La paix en lâchant prise"
+          },
+          "responseText": {
+            "es": "Reconociste que no necesitas tener todas las respuestas para estar en paz hoy.",
+            "en": "You recognized that you do not need to have all answers to be at peace today.",
+            "pt": "Você reconheceu que não precisa ter todas as respostas para ter paz hoje.",
+            "fr": "Tu as reconnu qu'il n'est pas nécessaire d'avoir toutes les réponses pour être en paix."
+          },
+          "verses": [
+            "Proverbios 16:3"
+          ],
+          "reflectionHeader": {
+            "es": "La libertad de confiar",
+            "en": "The freedom of trusting",
+            "pt": "A liberdade de confiar",
+            "fr": "La liberté de faire confiance"
+          },
+          "reflection": {
+            "es": "Intentar controlar cada detalle del día genera un desgaste agotador. Rendir el control ante el Señor no es rendición ni derrota, sino un acto sublime de sabiduría y fe. Al poner tus obras en sus manos, tus pensamientos se afirman y la verdadera serenidad florece.",
+            "en": "Trying to control every detail of the day creates exhausting weariness. Surrendering control to the Lord is not defeat, but a supreme act of wisdom and faith. By committing your work to Him, your thoughts are established and true peace flourishes.",
+            "pt": "Tentar controlar cada detalhe do dia causa um cansaço desgastante. Entregar o controle ao Senhor não é derrota, mas um ato sublime de sabedoria e fé. Ao colocar suas obras nas mãos Dele, seus pensamentos se firmam e a verdadeira serenidade floresce.",
+            "fr": "Chercher à tout contrôler génère une fatigue épuisante. Remettre le contrôle au Seigneur n'est pas un abandon, mais un acte d'une profonde sagesse. En remettant tes œuvres entre ses mains, tes pensées s'affermissent et la paix véritable s'installe."
+          }
+        },
+        {
+          "id": "alabanza_en_la_espera",
+          "label": {
+            "es": "Alabar en la espera",
+            "en": "Praise while waiting",
+            "pt": "Louvar na espera",
+            "fr": "Louer dans l'attente"
+          },
+          "responseTitle": {
+            "es": "Cántico que transforma el alma",
+            "en": "A song that transforms the soul",
+            "pt": "Cântico que transforma a alma",
+            "fr": "Un chant qui transforme l'âme"
+          },
+          "responseText": {
+            "es": "Elegiste alabar al Señor aun mientras aguardas la respuesta a tus oraciones.",
+            "en": "You chose to praise the Lord even while awaiting answers to your prayers.",
+            "pt": "Você escolheu louvar ao Senhor mesmo enquanto aguarda respostas às suas orações.",
+            "fr": "Tu as choisi de louer le Seigneur tout en attendant la réponse a tes prières."
+          },
+          "verses": [
+            "Salmos 42:11"
+          ],
+          "reflectionHeader": {
+            "es": "Gratitud antes del milagro",
+            "en": "Gratitude before the miracle",
+            "pt": "Gratidão antes do milagre",
+            "fr": "Gratitude avant le miracle"
+          },
+          "reflection": {
+            "es": "La alabanza en medio del silencio o la espera cambia la perspectiva de nuestro corazón. No alabamos por lo que vemos, sino por la grandeza de quien nos cuida. Al elevar tu gratitud esta noche, tu espíritu cobra renovado aliento y fortaleza interior.",
+            "en": "Praise amidst silence or waiting transforms the perspective of our heart. We do not praise for what we see, but for the greatness of the One who cares for us. As you lift your gratitude tonight, your spirit gains renewed breath and inner strength.",
+            "pt": "O louvor no meio do silêncio ou da espera transforma a perspectiva do nosso coração. Não louvamos pelo que vemos, mas pela grandeza de Quem cuida de nós. Ao elevar sua gratidão esta noite, seu espírito ganha novo fôlego e força interior.",
+            "fr": "La louange au cœur du silence ou de l'attente transforme la perspective de notre cœur. Nous ne louons pas pour ce que nous voyons, mais pour la grandeur de Celui qui prend soin de nous. En exprimant ta gratitude ce soir, ton esprit trouve un souffle nouveau."
           }
         }
       ]
