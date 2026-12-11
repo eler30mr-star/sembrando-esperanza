@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -19548,6 +19548,236 @@
             "en": "Praise amidst silence or waiting transforms the perspective of our heart. We do not praise for what we see, but for the greatness of the One who cares for us. As you lift your gratitude tonight, your spirit gains renewed breath and inner strength.",
             "pt": "O louvor no meio do silêncio ou da espera transforma a perspectiva do nosso coração. Não louvamos pelo que vemos, mas pela grandeza de Quem cuida de nós. Ao elevar sua gratidão esta noite, seu espírito ganha novo fôlego e força interior.",
             "fr": "La louange au cœur du silence ou de l'attente transforme la perspective de notre cœur. Nous ne louons pas pour ce que nous voyons, mais pour la grandeur de Celui qui prend soin de nous. En exprimant ta gratitude ce soir, ton esprit trouve un souffle nouveau."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera sembraste hoy semillas de paz en tu entorno?",
+        "en": "In what way did you sow seeds of peace in your environment today?",
+        "pt": "De que maneira você semeou hoje sementes de paz ao seu redor?",
+        "fr": "De quelle manière as-tu semé aujourd'hui des graines de paix ?"
+      },
+      "options": [
+        {
+          "id": "sembrar_perdon",
+          "label": {
+            "es": "Perdonar de corazón",
+            "en": "Forgiving from heart",
+            "pt": "Perdoar de coração",
+            "fr": "Pardonner de cœur"
+          },
+          "responseTitle": {
+            "es": "El perdón abre espacio a la paz de Dios",
+            "en": "Forgiveness opens space for God's peace",
+            "pt": "O perdão abre espaço para a paz de Deus",
+            "fr": "Le pardon ouvre la voie à la paix"
+          },
+          "responseText": {
+            "es": "Decidir no guardar resentimiento quita un peso enorme de tus hombros y sana las relaciones.",
+            "en": "Choosing not to hold a grudge lifts a heavy weight from your shoulders and heals relationships.",
+            "pt": "Escolher não guardar rancor tira um peso enorme dos seus ombros e cura relacionamentos.",
+            "fr": "Choisir de ne pas garder de rancœur enlève un poids énorme de tes épaules et guérit les relations."
+          },
+          "verses": [
+            "Marcos 11:25"
+          ],
+          "reflectionHeader": {
+            "es": "Soltar las cargas antes de dormir",
+            "en": "Releasing burdens before sleeping",
+            "pt": "Soltar os fardos antes de dormir",
+            "fr": "Déposer les fardeaux avant de dormir"
+          },
+          "reflection": {
+            "es": "Al liberar el desacuerdo de hoy, permites que tu mente repose en la gracia divina. Dios renueva el alma que elige el perdón sobre la herida.",
+            "en": "By releasing today's conflict, you allow your mind to rest in divine grace. God renews the soul that chooses forgiveness over offense.",
+            "pt": "Ao liberar o desentendimento de hoje, você permite que sua mente descanse na graça divina. Deus renova a alma que escolhe o perdão.",
+            "fr": "En libérant le conflit d'aujourd'hui, tu permets à ton esprit de reposer dans la grâce divine. Dieu me renouvelle par le pardon."
+          }
+        },
+        {
+          "id": "escuchar_amor",
+          "label": {
+            "es": "Escuchar con amor",
+            "en": "Listening with love",
+            "pt": "Ouvir com amor",
+            "fr": "Écouter avec amour"
+          },
+          "responseTitle": {
+            "es": "Escuchar con paciencia edifica el alma",
+            "en": "Listening patiently builds up the soul",
+            "pt": "Ouvir com paciência edifica a alma",
+            "fr": "Écouter avec patience édifie l'âme"
+          },
+          "responseText": {
+            "es": "Prestar oído atento y empático al prójimo demuestra la paciencia y el amor de Cristo.",
+            "en": "Giving an attentive and empathetic ear to others shows the patience and love of Christ.",
+            "pt": "Dar ouvidos com atenção e empatia ao próximo demonstra a paciência e o amor de Cristo.",
+            "fr": "Prêter une oreille attentive et empathique envers son prochain montre la patience et l'amour du Christ."
+          },
+          "verses": [
+            "Proverbios 18:13"
+          ],
+          "reflectionHeader": {
+            "es": "La sabiduría de saber comprender",
+            "en": "The wisdom of understanding others",
+            "pt": "A sabedoria de saber compreender",
+            "fr": "La sagesse de savoir comprendre"
+          },
+          "reflection": {
+            "es": "Cuando escuchas antes de responder, construyes puentes de comprensión. Que el Señor bendiga tus conversaciones y te dé sabiduría en el trato diario.",
+            "en": "When you listen before responding, you build bridges of understanding. May the Lord bless your conversations and grant you wisdom.",
+            "pt": "Quando você ouve antes de responder, constrói pontes de compreensão. Que o Senhor abençoe suas conversas e dê sabedoria.",
+            "fr": "Lorsque tu écoutes avant de répondre, tu construis des ponts de compréhension. Que le Seigneur bénisse tes échanges et te donne de la sagesse."
+          }
+        },
+        {
+          "id": "gestos_bondad",
+          "label": {
+            "es": "Gestos de amabilidad",
+            "en": "Acts of kindness",
+            "pt": "Gestos de bondade",
+            "fr": "Actes de bonté"
+          },
+          "responseTitle": {
+            "es": "Un pequeño gesto refleja el amor divino",
+            "en": "A small gesture reflects divine love",
+            "pt": "Um pequeno gesto reflete o amor divino",
+            "fr": "Un petit geste reflète l'amour divin"
+          },
+          "responseText": {
+            "es": "Sembrar amabilidad sin esperar recompensa transforma el ambiente cotidiano y alegra el corazón.",
+            "en": "Sowing kindness without expecting anything in return transforms the environment and cheers the heart.",
+            "pt": "Semear bondade sem esperar recompensa transforma o ambiente e alegra o coração.",
+            "fr": "Semer la bonté sans rien attendre en retour transforme le quotidien et réjouit le cœur."
+          },
+          "verses": [
+            "Gálatas 6:9"
+          ],
+          "reflectionHeader": {
+            "es": "El fruto de la bondad cotidiana",
+            "en": "The fruit of everyday kindness",
+            "pt": "O fruto da bondade cotidiana",
+            "fr": "Le fruit de la bonté quotidienne"
+          },
+          "reflection": {
+            "es": "Ningún acto de amor hecho en el nombre del Señor es en vano. Descansa con la certeza de que tus buenas acciones dieron fruto hoy.",
+            "en": "No act of love done in the Lord's name is in vain. Rest assured that your good deeds bore fruit today.",
+            "pt": "Nenhum ato de amor feito no nome do Senhor é em vão. Descanse com a certeza de que suas boas ações deram fruto hoje.",
+            "fr": "Aucun acte d'amour fait au nom du Seigneur n'est en vain. Repose-toi avec la certitude que tes bonnes actions ont porté du fruit aujourd'hui."
+          }
+        },
+        {
+          "id": "calmar_tensiones",
+          "label": {
+            "es": "Calmar las tensiones",
+            "en": "Calming tensions",
+            "pt": "Acalmar as tensões",
+            "fr": "Apaiser les tensions"
+          },
+          "responseTitle": {
+            "es": "La respuesta blanda apacigua el ánimo",
+            "en": "A soft answer calms the spirit",
+            "pt": "A resposta branda acalma o espírito",
+            "fr": "Une réponse douce apaise l'esprit"
+          },
+          "responseText": {
+            "es": "Responder con serenidad ante el conflicto desarma la ira y promueve la reconciliación.",
+            "en": "Responding with serenity during conflict disarms anger and promotes reconciliation.",
+            "pt": "Responder com serenidade diante do conflito desarma a ira e promove a reconciliação.",
+            "fr": "Répondre avec sérénité face au conflit désarme la colère et favorise la réconciliation."
+          },
+          "verses": [
+            "Proverbios 15:1"
+          ],
+          "reflectionHeader": {
+            "es": "La fuerza de un espíritu apacible",
+            "en": "The strength of a gentle spirit",
+            "pt": "A força de um espírito manso",
+            "fr": "La force d'un esprit paisible"
+          },
+          "reflection": {
+            "es": "La mansedumbre no es debilidad, sino fortaleza bajo control. Al preferir la paz sobre la discusión, honras al Dios de paz en esta noche.",
+            "en": "Gentleness is not weakness, but strength under control. By choosing peace over argument, you honor the God of peace tonight.",
+            "pt": "A mansidão não é fraqueza, mas força sob controle. Ao preferir a paz à discussão, você honra o Deus da paz nesta noite.",
+            "fr": "La douceur n'est pas de la faiblesse, mais une force maîtrisée. En préférant la paix à la dispute, tu honores le Dieu de paix ce soir."
+          }
+        },
+        {
+          "id": "mantener_serenidad",
+          "label": {
+            "es": "Mantener serenidad",
+            "en": "Keeping serenity",
+            "pt": "Manter a serenidade",
+            "fr": "Garder la sérénité"
+          },
+          "responseTitle": {
+            "es": "Reposar en Dios guarda tu corazón",
+            "en": "Resting in God guards your heart",
+            "pt": "Repousar em Deus guarda o coração",
+            "fr": "Reposer en Dieu garde ton cœur"
+          },
+          "responseText": {
+            "es": "Guardar la calma en momentos de prisa o presión ayuda a mantener la armonía alrededor.",
+            "en": "Staying calm during moments of haste or pressure helps maintain harmony all around.",
+            "pt": "Manter a calma em momentos de pressa ou pressão ajuda a manter a harmonia ao redor.",
+            "fr": "Rester calme dans les moments de hâte ou de pression aide à maintenir l'harmonie autour de soi."
+          },
+          "verses": [
+            "Salmos 37:7"
+          ],
+          "reflectionHeader": {
+            "es": "Confiar el descanso a su providencia",
+            "en": "Entrusting rest to His providence",
+            "pt": "Confiar o descanso à sua providência",
+            "fr": "Confier le repos à sa providence"
+          },
+          "reflection": {
+            "es": "Cuando confías en los tiempos del Señor, no te dejas llevar por el afán. Que su calma llene tu hogar y proteja tus sueños.",
+            "en": "When you trust the Lord's timing, you are not swept away by anxiety. May His quietness fill your home and protect your sleep.",
+            "pt": "Quando você confia no tempo do Senhor, não é levado pela ansiedade. Que a calma dele encha seu lar e proteja seus sonhos.",
+            "fr": "Lorsque tu te fies au calendrier du Seigneur, l'inquiétude ne t'emporte pas. Que sa paix remplisse ton foyer et protège tes nuits."
+          }
+        },
+        {
+          "id": "oracion_intercesion",
+          "label": {
+            "es": "Orar por los demás",
+            "en": "Praying for others",
+            "pt": "Orar pelos outros",
+            "fr": "Prier pour les autres"
+          },
+          "responseTitle": {
+            "es": "La oración silenciosa transforma la atmósfera",
+            "en": "Silent prayer transforms the atmosphere",
+            "pt": "A oração silenciosa transforma o ambiente",
+            "fr": "La prière silencieuse transforme l'atmosphère"
+          },
+          "responseText": {
+            "es": "Presentar las necesidades ajenas en oración privada es una muestra profunda de amor fraternal.",
+            "en": "Bringing others' needs in private prayer is a deep expression of brotherly love.",
+            "pt": "Apresentar as necessidades alheias em oração secreta é uma demonstração profunda de amor.",
+            "fr": "Présenter les besoins des autres dans la prière privée est une preuve profonde d'amour."
+          },
+          "verses": [
+            "Mateo 6:6"
+          ],
+          "reflectionHeader": {
+            "es": "El poder del amor en secreto",
+            "en": "The power of love in secret",
+            "pt": "O poder do amor em segredo",
+            "fr": "Le pouvoir de l'amour en secret"
+          },
+          "reflection": {
+            "es": "Dios escucha las peticiones calladas de tu corazón por quienes te rodean. Descansa sabiendo que el Padre sostiene a cada uno en su mano.",
+            "en": "God hears the quiet prayers of your heart for those around you. Rest knowing the Father holds each of them in His hands.",
+            "pt": "Deus ouve as petições silenciosas do seu coração por aqueles ao seu redor. Descanse sabendo que o Pai sustenta a todos em suas mãos.",
+            "fr": "Dieu entend les prières silencieuses de ton cœur pour ceux qui t'entourent. Repose-toi en sachant que le Père tient chacun entre ses mains."
           }
         }
       ]
