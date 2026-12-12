@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -19778,6 +19778,236 @@
             "en": "God hears the quiet prayers of your heart for those around you. Rest knowing the Father holds each of them in His hands.",
             "pt": "Deus ouve as petições silenciosas do seu coração por aqueles ao seu redor. Descanse sabendo que o Pai sustenta a todos em suas mãos.",
             "fr": "Dieu entend les prières silencieuses de ton cœur pour ceux qui t'entourent. Repose-toi en sachant que le Père tient chacun entre ses mains."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera sustentó hoy la gracia de Dios cada uno de tus pasos?",
+        "en": "In what way did God's grace sustain each of your steps today?",
+        "pt": "De que maneira a graça de Deus sustentou cada um dos seus passos hoje?",
+        "fr": "De quelle manière la grâce de Dieu a-t-elle soutenu chacun de tes pas aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "fza_en_debilidad",
+          "label": {
+            "es": "Fuerza en mi debilidad",
+            "en": "Strength in weakness",
+            "pt": "Força na fraqueza",
+            "fr": "Force dans ma faiblesse"
+          },
+          "responseTitle": {
+            "es": "Su gracia te fortalece",
+            "en": "His grace strengthens you",
+            "pt": "Sua graça o fortalece",
+            "fr": "Sa grâce te fortifie"
+          },
+          "responseText": {
+            "es": "Cuando tus propias fuerzas llegaron a su límite, Dios manifestó su poder sustentador. Hoy reconociste que en tu fragilidad se perfecciona la firmeza del Señor.",
+            "en": "When your own strength reached its limit, God manifested His sustaining power. Today you recognized that in your weakness the Lord's firmness is perfected.",
+            "pt": "Quando suas próprias forças chegaram ao limite, Deus manifestou seu poder sustentador. Hoje você reconheceu que na sua fraqueza se aperfeiçoa a firmeza do Senhor.",
+            "fr": "Lorsque tes propres forces ont atteint leurs limites, Dieu a manifesté son pouvoir soutenant. Aujourd'hui, tu as reconnu que dans ta faiblesse se perfectionne la fermeté du Seigneur."
+          },
+          "verses": [
+            "2 Corintios 12:9"
+          ],
+          "reflectionHeader": {
+            "es": "Descanso en su suficiencia",
+            "en": "Resting in His sufficiency",
+            "pt": "Descanso em sua suficiência",
+            "fr": "Repos dans sa suffisance"
+          },
+          "reflection": {
+            "es": "No necesitas llevar todas las cargas sobre tus hombros. Al cerrar esta jornada, deposita tu cansancio en las manos del Padre; su poder es más que suficiente para renovar tus fuerzas durante la noche.",
+            "en": "You don't need to carry every burden on your shoulders. As this day ends, place your fatigue in the Father's hands; His power is more than enough to renew your strength through the night.",
+            "pt": "Você não precisa carregar todos os fardos nos ombros. Ao fechar este dia, deposite seu cansaço nas mãos do Pai; o poder dele é mais que suficiente para renovar suas forças durante a noite.",
+            "fr": "Tu n'as pas besoin de porter tous les fardeaux sur tes épaules. Alors que cette journée s'achève, dépose ta fatigue entre les mains du Père ; sa puissance est plus que suffisante pour renouveler tes forces durant la nuit."
+          }
+        },
+        {
+          "id": "provision_oportuna",
+          "label": {
+            "es": "Provisión a tiempo",
+            "en": "Timely provision",
+            "pt": "Provisão no tempo",
+            "fr": "Pourvoyance à temps"
+          },
+          "responseTitle": {
+            "es": "Dios cubre tu necesidad",
+            "en": "God meets your every need",
+            "pt": "Deus supre sua necessidade",
+            "fr": "Dieu pourvoit à ton besoin"
+          },
+          "responseText": {
+            "es": "Hoy comprobaste que Dios no abandona la obra de sus manos. Su mano generosa cuidó de tus necesidades materiales, emocionales o espirituales en el momento justo.",
+            "en": "Today you confirmed that God does not abandon the work of His hands. His generous hand took care of your material, emotional, or spiritual needs at just the right moment.",
+            "pt": "Hoje você comprovou que Deus não abandona a obra de suas mãos. Sua mão generosa cuidou de suas necessidades materiais, emocionais ou espirituais no momento certo.",
+            "fr": "Aujourd'hui, tu as pu vérifier que Dieu n'abandonne pas l'œuvre de ses mains. Sa main généreuse a pris soin de tes besoins matériels, émotionnels ou spirituels au moment opportun."
+          },
+          "verses": [
+            "Filipenses 4:19"
+          ],
+          "reflectionHeader": {
+            "es": "Confianza en su abundancia",
+            "en": "Trusting in His abundance",
+            "pt": "Confiança em sua abundância",
+            "fr": "Confiance en son abondance"
+          },
+          "reflection": {
+            "es": "El Señor conoce tus necesidades antes de que las expreses. Agradece por su cuidado fiel de hoy y duerme tranquilo, sabiendo que su riqueza en gloria jamás se agota.",
+            "en": "The Lord knows your needs before you even voice them. Give thanks for His faithful care today and sleep peacefully, knowing that His riches in glory are endless.",
+            "pt": "O Senhor conhece suas necessidades antes mesmo de você as expressar. Agradeça pelo cuidado fiel de hoje e durma tranquilo, sabendo que sua riqueza em glória jamais se esgota.",
+            "fr": "Le Seigneur connaît tes besoins avant même que tu ne les exprimes. Remercie-le pour ses soins fidèles d'aujourd'hui et dors en paix, sachant que ses richesses dans la gloire ne s'épuisent jamais."
+          }
+        },
+        {
+          "id": "direccion_en_duda",
+          "label": {
+            "es": "Guía en la duda",
+            "en": "Guidance in doubt",
+            "pt": "Guia na dúvida",
+            "fr": "Guide dans le doute"
+          },
+          "responseTitle": {
+            "es": "Luz para tu camino",
+            "en": "Light for your path",
+            "pt": "Luz para o seu caminho",
+            "fr": "Lumière sur ton chemin"
+          },
+          "responseText": {
+            "es": "En momentos donde la incertidumbre quiso nublar el panorama, la sabiduría de Dios te otorgó claridad para dar el paso correcto y avanzar con seguridad.",
+            "en": "In moments when uncertainty threatened to cloud your view, God's wisdom gave you clarity to take the right step and move forward with confidence.",
+            "pt": "Em momentos onde a incerteza quis nublar o panorama, a sabedoria de Deus lhe deu clareza para dar o passo certo e avançar com segurança.",
+            "fr": "Dans les moments où l'incertitude a voulu troubler ton horizon, la sagesse de Dieu t'a donné la clarté nécessaire pour faire le bon pas et avancer en sécurité."
+          },
+          "verses": [
+            "Salmos 32:8"
+          ],
+          "reflectionHeader": {
+            "es": "Pasos firmes en su verdad",
+            "en": "Firm steps in His truth",
+            "pt": "Passos firmes em sua verdade",
+            "fr": "Des pas fermes dans sa vérité"
+          },
+          "reflection": {
+            "es": "La dirección divina no siempre revela todo el mapa, pero da la luz necesaria para el siguiente paso. Confía tu horizonte a Aquel que vela constantemente por ti.",
+            "en": "Divine direction doesn't always reveal the whole map, but it gives enough light for the next step. Entrust your future to the One who constantly watches over you.",
+            "pt": "A direção divina nem sempre revela todo o mapa, mas dá a luz necessária para o próximo passo. Confie seu horizonte Àquele que zela constantemente por você.",
+            "fr": "La direction divine ne révèle pas toujours toute la carte, mais elle apporte la lumière nécessaire pour le pas suivant. Confie ton avenir à Celui qui veille constamment sur toi."
+          }
+        },
+        {
+          "id": "paciencia_en_espera",
+          "label": {
+            "es": "Calma al esperar",
+            "en": "Calm in waiting",
+            "pt": "Calma ao esperar",
+            "fr": "Calme dans l'attente"
+          },
+          "responseTitle": {
+            "es": "Tu alma reposa en Dios",
+            "en": "Your soul rests in God",
+            "pt": "Sua alma repousa em Deus",
+            "fr": "Ton âme repose en Dieu"
+          },
+          "responseText": {
+            "es": "Aprendiste hoy a guardar silencio y aguardar el tiempo del Señor, permitiendo que la paciencia madurara tu fe en medio del proceso.",
+            "en": "Today you learned to remain quiet and wait for the Lord's timing, allowing patience to mature your faith through the process.",
+            "pt": "Hoje você aprendeu a guardar silêncio e esperar pelo tempo do Senhor, permitindo que a paciência amadurecesse sua fé no meio do processo.",
+            "fr": "Tu as appris aujourd'hui à garder le silence et à attendre le temps du Seigneur, laissant la patience mûrir ta foi au cœur du processus."
+          },
+          "verses": [
+            "Salmos 130:5"
+          ],
+          "reflectionHeader": {
+            "es": "Esperanza que no falla",
+            "en": "Hope that never fails",
+            "pt": "Esperança que não falha",
+            "fr": "Une espérance sans faille"
+          },
+          "reflection": {
+            "es": "Saber esperar en Dios es una muestra profunda de confianza. Su tiempo siempre es perfecto y trae un fruto de paz duradera. Descansa con el corazón en quietud.",
+            "en": "Knowing how to wait on God is a profound expression of trust. His timing is always perfect and yields long-lasting peace. Rest with a quiet heart.",
+            "pt": "Saber esperar em Deus é uma demonstração profunda de confiança. O tempo dele é sempre perfeito e traz um fruto de paz duradoura. Descanse com o coração em quietude.",
+            "fr": "Savoir attendre en Dieu est une preuve profonde de confiance. Son temps est toujours parfait et porte des fruits de paix durable. Repose-toi avec un cœur paisible."
+          }
+        },
+        {
+          "id": "perdon_y_renovacion",
+          "label": {
+            "es": "Corazón renovado",
+            "en": "A renewed heart",
+            "pt": "Coração renovado",
+            "fr": "Un cœur renouvelé"
+          },
+          "responseTitle": {
+            "es": "Limpieza y paz interior",
+            "en": "Cleansing and inner peace",
+            "pt": "Limpeza e paz interior",
+            "fr": "Purification et paix"
+          },
+          "responseText": {
+            "es": "La gracia de Dios te abrazó hoy librándote de cargas de culpa o resentimiento, restaurando en tu interior un espíritu recto y apacible.",
+            "en": "God's grace embraced you today, freeing you from burdens of guilt or resentment and restoring a right, gentle spirit within you.",
+            "pt": "A graça de Deus o abraçou hoje, livrando-o de fardos de culpa ou ressentimento e restaurando em seu interior um espírito reto e aprazível.",
+            "fr": "La grâce de Dieu t'a entouré aujourd'hui, te libérant des fardeaux de culpabilité ou de rancœur et restaurant en toi un esprit droit et apaisé."
+          },
+          "verses": [
+            "Salmos 51:10"
+          ],
+          "reflectionHeader": {
+            "es": "Un nuevo comienzo en Cristo",
+            "en": "A new beginning in Christ",
+            "pt": "Um novo começo em Cristo",
+            "fr": "Un nouveau départ en Christ"
+          },
+          "reflection": {
+            "es": "El perdón de Dios renueva todo nuestro ser. Acuéstate esta noche dejando atrás los fallos del día y abrazando la frescura de su misericordia diaria.",
+            "en": "God's forgiveness renews our whole being. Go to bed tonight leaving behind the day's faults and embracing the freshness of His daily mercy.",
+            "pt": "O perdão de Deus renova todo o nosso ser. Vá para a cama esta noite deixando para trás as falhas do dia e abraçando o frescor de sua misericórdia diária.",
+            "fr": "Le pardon de Dieu renouvelle tout notre être. Couche-toi ce soir en laissant derrière toi les fautes du jour et en accueillant la fraîcheur de sa miséricorde quotidienne."
+          }
+        },
+        {
+          "id": "cobijo_en_tormenta",
+          "label": {
+            "es": "Refugio seguro",
+            "en": "Safe refuge",
+            "pt": "Refúgio seguro",
+            "fr": "Refuge sûr"
+          },
+          "responseTitle": {
+            "es": "Amparo en la tempestad",
+            "en": "Shelter in the storm",
+            "pt": "Amparo na tempestade",
+            "fr": "Abri dans la tempête"
+          },
+          "responseText": {
+            "es": "Aun cuando las presiones externas intentaron desestabilizarte, experimentaste la cobertura protectora del Altísimo guardando tus pensamientos.",
+            "en": "Even when external pressures tried to shake you, you experienced the protective covering of the Most High guarding your thoughts.",
+            "pt": "Mesmo quando as pressões externas tentaram desestabilizá-lo, você experimentou a cobertura protetora do Altíssimo guardando seus pensamentos.",
+            "fr": "Même lorsque les pressions extérieures ont essayé de te déstabiliser, tu as fait l'expérience de la protection du Très-Haut gardant tes pensées."
+          },
+          "verses": [
+            "Salmos 46:1"
+          ],
+          "reflectionHeader": {
+            "es": "Inquebrantable protección",
+            "en": "Unshakable protection",
+            "pt": "Proteção inabalável",
+            "fr": "Protection inébranlable"
+          },
+          "reflection": {
+            "es": "En las manos del Creador estás completamente a salvo. Ninguna turbulencia del mundo puede arrebatar la serenidad de quien habita bajo sus alas.",
+            "en": "In the Creator's hands, you are completely safe. No turbulence in the world can strip away the serenity of one who dwells under His wings.",
+            "pt": "Nas mãos do Criador você está completamente seguro. Nenhuma turbulência do mundo pode tirar a serenidade de quem habita sob suas asas.",
+            "fr": "Entre les mains du Créateur, tu es entièrement en sécurité. Aucune turbulence de ce monde ne peut enlever la sérénité de celui qui habite sous ses ailes."
           }
         }
       ]
