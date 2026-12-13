@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -20008,6 +20008,236 @@
             "en": "In the Creator's hands, you are completely safe. No turbulence in the world can strip away the serenity of one who dwells under His wings.",
             "pt": "Nas mãos do Criador você está completamente seguro. Nenhuma turbulência do mundo pode tirar a serenidade de quem habita sob suas asas.",
             "fr": "Entre les mains du Créateur, tu es entièrement en sécurité. Aucune turbulence de ce monde ne peut enlever la sérénité de celui qui habite sous ses ailes."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera alimentaste hoy tu sed de Dios en medio de tus rutinas?",
+        "en": "In what way did you satisfy your thirst for God amid your daily routines today?",
+        "pt": "De que maneira você alimentou hoje sua sede de Deus em meio às suas rotinas?",
+        "fr": "De quelle manière as-tu étanché aujourd'hui ta soif de Dieu dans ta routine ?"
+      },
+      "options": [
+        {
+          "id": "meditar_palabra",
+          "label": {
+            "es": "Meditar su Palabra",
+            "en": "Meditating on Word",
+            "pt": "Meditar sua Palavra",
+            "fr": "Méditer sa Parole"
+          },
+          "responseTitle": {
+            "es": "La verdad que alimenta el alma",
+            "en": "Truth that nourishes the soul",
+            "pt": "A verdade que alimenta a alma",
+            "fr": "La vérité qui nourrit l'âme"
+          },
+          "responseText": {
+            "es": "Buscar a Dios en su Palabra transforma los momentos ordinarios en encuentros sagrados de renovación.",
+            "en": "Seeking God in His Word transforms ordinary moments into sacred encounters of renewal.",
+            "pt": "Buscar a Deus em sua Palavra transforma momentos ordinários em encontros sagrados de renovação.",
+            "fr": "Chercher Dieu dans sa Parole transforme les moments ordinaires en rencontres sacrées de renouveau."
+          },
+          "verses": [
+            "Salmos 1:2"
+          ],
+          "reflectionHeader": {
+            "es": "Un manantial permanente",
+            "en": "An everlasting spring",
+            "pt": "Uma fonte permanente",
+            "fr": "Une source permanente"
+          },
+          "reflection": {
+            "es": "Al meditar en las Escrituras antes de dormir, permites que la verdad divina eche raíces en tu corazón, trayendo claridad sobre tus pensamientos y serenidad a tu descanso.",
+            "en": "As you meditate on Scripture before sleeping, you allow divine truth to take root in your heart, bringing clarity to your thoughts and serenity to your rest.",
+            "pt": "Ao meditar nas Escrituras antes de dormir, você permite que a verdade divina crie raízes em seu coração, trazendo clareza aos seus pensamentos e serenidade ao seu descanso.",
+            "fr": "En méditant les Écritures avant de dormir, tu laisses la vérité divine prendre racine dans ton cœur, apportant de la clarté à tes pensées et de la sérénité à ton repos."
+          }
+        },
+        {
+          "id": "oracion_sincera",
+          "label": {
+            "es": "Oración sincera",
+            "en": "Sincere prayer",
+            "pt": "Oração sincera",
+            "fr": "Prière sincère"
+          },
+          "responseTitle": {
+            "es": "Desahogo transparente ante Dios",
+            "en": "Honest pouring out before God",
+            "pt": "Desabafo transparente a Deus",
+            "fr": "Épanchement sincère devant Dieu"
+          },
+          "responseText": {
+            "es": "Abrir el corazón sin reservas ante el Señor limpia las pesadumbres y restaura la calma interior.",
+            "en": "Opening your heart unreservedly before the Lord lifts heavy burdens and restores inner calm.",
+            "pt": "Abrir o coração sem reservas diante do Senhor alivia os pesos e restaura a calma interior.",
+            "fr": "Ouvrir son cœur sans réserve devant le Seigneur allège les fardeaux et restaure le calme intérieur."
+          },
+          "verses": [
+            "Salmos 62:8"
+          ],
+          "reflectionHeader": {
+            "es": "Confianza sin máscaras",
+            "en": "Unmasked trust",
+            "pt": "Confiança sem máscaras",
+            "fr": "Confiance sans masque"
+          },
+          "reflection": {
+            "es": "Dios no busca palabras perfectas, sino un corazón transparente. Al depositar tus cargas en Él esta noche, recuerdas que sus oídos están siempre atentos a tus plegarias más profundas.",
+            "en": "God does not seek perfect words, but a transparent heart. As you lay your burdens before Him tonight, remember that His ears are always attentive to your deepest prayers.",
+            "pt": "Deus não busca palavras perfeitas, mas um coração transparente. Ao entregar suas cargas a Ele esta noite, lembre-se de que seus ouvidos estão sempre atentos às suas orações mais profundas.",
+            "fr": "Dieu ne cherche pas des paroles parfaites, mais un cœur transparent. En lui confiant tes fardeaux ce soir, rappelle-toi que ses oreilles sont toujours attentives à tes prières les plus profondes."
+          }
+        },
+        {
+          "id": "gratitud_silenciosa",
+          "label": {
+            "es": "Gratitud en silencio",
+            "en": "Silent gratitude",
+            "pt": "Gratidão em silêncio",
+            "fr": "Gratitude silencieuse"
+          },
+          "responseTitle": {
+            "es": "Reconocer las bondades de hoy",
+            "en": "Acknowledging today's goodness",
+            "pt": "Reconhecer as bondades de hoje",
+            "fr": "Reconnaître les bontés du jour"
+          },
+          "responseText": {
+            "es": "Detenerse a reflexionar en los pequeños detalles despierta un profundo gozo y paz en el alma.",
+            "en": "Pausing to reflect on small details awakens a deep joy and peace within the soul.",
+            "pt": "Parar para refletir nos pequenos detalhes desperta uma profunda alegria e paz na alma.",
+            "fr": "Prendre le temps de méditer sur les petits détails éveille une joie profonde et la paix dans l'âme."
+          },
+          "verses": [
+            "Salmos 103:2"
+          ],
+          "reflectionHeader": {
+            "es": "Memoria del corazón",
+            "en": "Memory of the heart",
+            "pt": "Memória do coração",
+            "fr": "Mémoire du cœur"
+          },
+          "reflection": {
+            "es": "Agradecer en silencio al terminar la jornada transforma tu perspectiva, recordándote que la fidelidad de Dios se ha manifestado de múltiples formas a lo largo de las horas.",
+            "en": "Quietly giving thanks at the end of the day transforms your perspective, reminding you that God's faithfulness manifested in many ways throughout the hours.",
+            "pt": "Agradecer em silêncio ao terminar o dia transforma sua perspectiva, lembrando-o de que a fidelidade de Deus se manifestou de muitas maneiras ao longo das horas.",
+            "fr": "Rendre grâce en silence à la fin de la journée transforme ta perspective, te rappelant que la fidélité de Dieu s'est manifestée de multiples façons tout au long des heures."
+          }
+        },
+        {
+          "id": "comunion_fraterna",
+          "label": {
+            "es": "Comunión con otros",
+            "en": "Fellowship with others",
+            "pt": "Comunhão com outros",
+            "fr": "Communion fraternelle"
+          },
+          "responseTitle": {
+            "es": "Compartir la fe en comunidad",
+            "en": "Sharing faith in community",
+            "pt": "Compartilhar a fé em união",
+            "fr": "Partager la foi ensemble"
+          },
+          "responseText": {
+            "es": "El intercambio fraternal y el apoyo mutuo renuevan el espíritu y fortalecen la esperanza.",
+            "en": "Brotherly fellowship and mutual support renew the spirit and strengthen hope.",
+            "pt": "O intercâmbio fraterno e o apoio mútuo renovam o espírito e fortalecem a esperança.",
+            "fr": "L'échange fraternel et le soutien mutuel renouvellent l'esprit et fortifient l'espérance."
+          },
+          "verses": [
+            "Hebreos 10:24"
+          ],
+          "reflectionHeader": {
+            "es": "Caminar acompañados",
+            "en": "Walking side by side",
+            "pt": "Caminhar acompanhados",
+            "fr": "Marcher ensemble"
+          },
+          "reflection": {
+            "es": "Dios diseñó nuestras vidas para florecer en compañía de otros. Valorar el aliento compartido durante el día nos recuerda que somos parte de un cuerpo vivo sostenido por su amor.",
+            "en": "God designed our lives to flourish alongside others. Valuing shared encouragement during the day reminds us that we are part of a living body sustained by His love.",
+            "pt": "Deus projetou nossas vidas para florescer em companhia de outros. Valorizar o encorajamento compartilhado durante o dia nos lembra que somos parte de um corpo vivo sustentado pelo seu amor.",
+            "fr": "Dieu a conçu nos vies pour s'épanouir en compagnie des autres. Apprécier l'encouragement partagé durant la journée nous rappelle que nous faisons partie d'un corps vivant soutenu par son amour."
+          }
+        },
+        {
+          "id": "alabanza_interior",
+          "label": {
+            "es": "Cántico interior",
+            "en": "Song in my heart",
+            "pt": "Cântico interior",
+            "fr": "Chant intérieur"
+          },
+          "responseTitle": {
+            "es": "Una melodía de adoración",
+            "en": "A melody of worship",
+            "pt": "Uma melodia de adoração",
+            "fr": "Une mélodie d'adoration"
+          },
+          "responseText": {
+            "es": "Alabar a Dios en el pensamiento eleva la mente hacia su majestuosidad y nos desconecta de la prisa.",
+            "en": "Praising God in our thoughts elevates the mind toward His majesty and disconnects us from rush.",
+            "pt": "Louvar a Deus no pensamento eleva a mente para sua majestade e nos desconecta da pressa.",
+            "fr": "Louer Dieu dans sa pensée élève l'esprit vers sa majesté et nous détache de la précipitation."
+          },
+          "verses": [
+            "Salmos 42:8"
+          ],
+          "reflectionHeader": {
+            "es": "Cantar en la noche",
+            "en": "Singing in the night",
+            "pt": "Cantar na noite",
+            "fr": "Chanter dans la nuit"
+          },
+          "reflection": {
+            "es": "Aun cuando la jornada llegue a su fin, una canción de alabanza en el alma nos mantiene conscientes de la presencia divina que nos acompaña en la quietud.",
+            "en": "Even as the day comes to a close, a song of praise in the soul keeps us mindful of the divine presence accompanying us in the stillness.",
+            "pt": "Mesmo quando o dia chega ao fim, uma canção de louvor na alma nos mantém conscientes da presença divina que nos acompanha na quietude.",
+            "fr": "Même lorsque la journée touche à sa fin, un chant de louange dans l'âme nous garde conscients de la présence divine qui nous accompagne dans le calme."
+          }
+        },
+        {
+          "id": "descanso_en_amor",
+          "label": {
+            "es": "Descansar en su amor",
+            "en": "Resting in His love",
+            "pt": "Descansar em seu amor",
+            "fr": "Repos dans son amour"
+          },
+          "responseTitle": {
+            "es": "Refugio para el cansancio",
+            "en": "Refuge for the weary",
+            "pt": "Refúgio para o cansaço",
+            "fr": "Refuge pour la fatigue"
+          },
+          "responseText": {
+            "es": "Rendir el cansancio físico y mental bajo la mirada amorosa de Dios produce un sueño reparador.",
+            "en": "Surrendering physical and mental fatigue under God's loving gaze brings restorative sleep.",
+            "pt": "Entregar o cansaço físico e mental sob o olhar amoroso de Deus produz um sono reparador.",
+            "fr": "Remettre la fatigue physique et mentale sous le regard aimant de Dieu procure un sommeil réparateur."
+          },
+          "verses": [
+            "Sofonías 3:17"
+          ],
+          "reflectionHeader": {
+            "es": "Reposo bajo sus alas",
+            "en": "Rest under His wings",
+            "pt": "Repouso sob suas asas",
+            "fr": "Repos sous ses ailes"
+          },
+          "reflection": {
+            "es": "El descanso verdadero no es solo pausar las tareas, sino confiar en que Dios vela por tu vida mientras duermes. Reposa sabiendo que estás profundamente amado por Él.",
+            "en": "True rest is not just stopping work, but trusting that God watches over your life while you sleep. Rest knowing that you are deeply loved by Him.",
+            "pt": "O descanso verdadeiro não é apenas pausar as tarefas, mas confiar que Deus cuida da sua vida enquanto você dorme. Repouse sabendo que você é profundamente amado por Ele.",
+            "fr": "Le vrai repos ne consiste pas seulement à s'arrêter de travailler, mais à faire confiance à Dieu qui veille sur ta vie pendant que tu dors. Repose-toi en sachant que tu es profondément aimé."
           }
         }
       ]
