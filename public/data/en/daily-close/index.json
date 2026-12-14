@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -20238,6 +20238,236 @@
             "en": "True rest is not just stopping work, but trusting that God watches over your life while you sleep. Rest knowing that you are deeply loved by Him.",
             "pt": "O descanso verdadeiro não é apenas pausar as tarefas, mas confiar que Deus cuida da sua vida enquanto você dorme. Repouse sabendo que você é profundamente amado por Ele.",
             "fr": "Le vrai repos ne consiste pas seulement à s'arrêter de travailler, mais à faire confiance à Dieu qui veille sur ta vie pendant que tu dors. Repose-toi en sachant que tu es profondément aimé."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿Cómo permitiste que la fidelidad de Dios moldeara hoy tus pensamientos?",
+        "en": "How did you allow God's faithfulness to shape your thoughts today?",
+        "pt": "Como você permitiu que a fidelidade de Deus moldasse seus pensamentos hoje?",
+        "fr": "Comment as-tu laissé la fidélité de Dieu façonner tes pensées aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "recordar_promesas_dios",
+          "label": {
+            "es": "Recordar sus promesas",
+            "en": "Remembering promises",
+            "pt": "Lembrar suas promessas",
+            "fr": "Méditer ses promesses"
+          },
+          "responseTitle": {
+            "es": "Sus promesas siguen firmes",
+            "en": "His promises remain firm",
+            "pt": "Suas promessas permanecem",
+            "fr": "Ses promesses restent fermes"
+          },
+          "responseText": {
+            "es": "Al reflexionar sobre las promesas que Dios ha cumplido en tu historia, tus pensamientos se llenan de certidumbre y serenidad.",
+            "en": "As you reflect on the promises God has fulfilled in your life, your thoughts are filled with certainty and serenity.",
+            "pt": "Ao refletir sobre as promessas que Deus cumpriu em sua história, seus pensamentos se enchem de certeza e serenidade.",
+            "fr": "En réfléchissant aux promesses que Dieu a accomplies dans votre vie, vos pensées se remplissent de certitude et de sérénité."
+          },
+          "verses": [
+            "Josué 23:14"
+          ],
+          "reflectionHeader": {
+            "es": "Descanso en su verdad",
+            "en": "Resting in His truth",
+            "pt": "Descanso em sua verdade",
+            "fr": "Repos dans sa vérité"
+          },
+          "reflection": {
+            "es": "Dios no olvida sus palabras ni deja nada a medias. Hoy puedes acostarte sabiendo que el mismo Dios que prometió sostenerte en el pasado es quien guarda tu presente y prepara tu mañana.",
+            "en": "God does not forget His words nor leave anything half-done. Tonight, you can sleep knowing that the same God who promised to uphold you in the past guards your present and prepares your tomorrow.",
+            "pt": "Deus não esquece suas palavras nem deixa nada pela metade. Hoje você pode se deitar sabendo que o mesmo Deus que prometeu sustentá-lo guarda seu presente e prepara seu amanhã.",
+            "fr": "Dieu n'oublie pas ses paroles et ne laisse rien à moitié fait. Ce soir, vous pouvez vous coucher en sachant que le même Dieu qui a promis de vous soutenir garde votre présent et prépare votre lendemain."
+          }
+        },
+        {
+          "id": "soltar_ofensas_pasadas",
+          "label": {
+            "es": "Soltar toda ofensa",
+            "en": "Releasing offenses",
+            "pt": "Soltar toda ofensa",
+            "fr": "Lâcher toute offense"
+          },
+          "responseTitle": {
+            "es": "Un corazón libre de cargas",
+            "en": "A heart free from burdens",
+            "pt": "Um coração livre de cargas",
+            "fr": "Un cœur libre de fardeaux"
+          },
+          "responseText": {
+            "es": "Elegir no guardar malestar en la mente abre espacio para que el consuelo de Dios reine en tus pensamientos esta noche.",
+            "en": "Choosing not to hold onto grievances opens space for God's comfort to reign in your thoughts tonight.",
+            "pt": "Escolher não guardar ressentimentos na mente abre espaço para que o consolo de Deus reine em seus pensamentos esta noite.",
+            "fr": "Choisir de ne pas garder de rancœur laisse de la place à la consolation de Dieu pour régner dans vos pensées ce soir."
+          },
+          "verses": [
+            "Proverbios 19:11"
+          ],
+          "reflectionHeader": {
+            "es": "La ligereza del perdón",
+            "en": "The lightness of forgiveness",
+            "pt": "A leveza do perdão",
+            "fr": "La légèreté du pardon"
+          },
+          "reflection": {
+            "es": "El perdón no solo restaura relaciones, sino que limpia el alma de cargas innecesarias. Al soltar las ofensas antes de dormir, entregas el juicio a Dios y permites que tu descanso sea suave y verdaderamente reparador.",
+            "en": "Forgiveness not only restores relationships, but also cleanses the soul of unnecessary burdens. By releasing offenses before sleep, you hand judgment over to God and allow your rest to be gentle and truly restorative.",
+            "pt": "O perdão não apenas restaura relacionamentos, mas também limpa a alma de cargas desnecessárias. Ao soltar as ofensas antes de dormir, você entrega o julgamento a Deus e permite que seu descanso seja leve.",
+            "fr": "Le pardon ne restaure pas seulement les relations, il nettoie aussi l'âme des fardeaux inutiles. En relâchant les offenses avant de dormir, vous remettez le jugement à Dieu et permettez à votre repos d'être doux."
+          }
+        },
+        {
+          "id": "agradecer_detalles_simples",
+          "label": {
+            "es": "Gozar detalles simples",
+            "en": "Enjoying simple moments",
+            "pt": "Gostar do simples",
+            "fr": "Savourer l'essentiel"
+          },
+          "responseTitle": {
+            "es": "La riqueza de lo sencillo",
+            "en": "The richness of simplicity",
+            "pt": "A riqueza do simples",
+            "fr": "La richesse du simple"
+          },
+          "responseText": {
+            "es": "Reconocer la bondad de Dios en los detalles sencillos transforma la manera en que procesas todo tu día.",
+            "en": "Recognizing God's goodness in simple details transforms how you process your entire day.",
+            "pt": "Reconhecer a bondade de Deus nos detalhes simples transforma a maneira como você processa todo o seu dia.",
+            "fr": "Reconnaître la bonté de Dieu dans les détails simples transforme la façon dont vous traitez toute votre journée."
+          },
+          "verses": [
+            "Eclesiastés 3:13"
+          ],
+          "reflectionHeader": {
+            "es": "Un corazón agradecido",
+            "en": "A grateful, quiet heart",
+            "pt": "Um coração grato",
+            "fr": "Un cœur reconnaissant"
+          },
+          "reflection": {
+            "es": "Muchas veces la grandeza de Dios se revela en los momentos más cotidianos: un aliento de aire, una sonrisa o la paz de este instante. Apreciar estas pequeñas dádivas nos recuerda que nunca nos falta su amor.",
+            "en": "Often, God's greatness is revealed in the most ordinary moments: a breath of air, a smile, or the peace of this instant. Appreciating these small gifts reminds us that His love is never lacking.",
+            "pt": "Muitas vezes a grandeza de Deus se revela nos momentos mais cotidianos: uma respiração, um sorriso ou a paz deste instante. Apreciar essas pequenas dádivas nos lembra que nunca nos falta o seu amor.",
+            "fr": "Souvent, la grandeur de Dieu se révèle dans les moments les plus quotidiens : un souffle d'air, un sourire ou la paix de cet instant. Apprécier ces petits dons nous rappelle que son amour ne nous manque jamais."
+          }
+        },
+        {
+          "id": "confiar_el_futuro",
+          "label": {
+            "es": "Confiar el mañana",
+            "en": "Trusting tomorrow",
+            "pt": "Confiar o amanhã",
+            "fr": "Confier le lendemain"
+          },
+          "responseTitle": {
+            "es": "Tus tiempos están seguros",
+            "en": "Your times are secure",
+            "pt": "Seus tempos estão seguros",
+            "fr": "Vos temps sont sûrs"
+          },
+          "responseText": {
+            "es": "Depositar las incertidumbres del mañana en las manos del Creador libera tu mente de preocupaciones innecesarias.",
+            "en": "Placing tomorrow's uncertainties into the Creator's hands frees your mind from unnecessary worry.",
+            "pt": "Depositar as incertezas do amanhã nas mãos do Criador liberta sua mente de preocupações desnecessárias.",
+            "fr": "Placer les incertitudes de demain entre les mains du Créateur libère votre esprit des inquiétudes inutiles."
+          },
+          "verses": [
+            "Salmos 31:15"
+          ],
+          "reflectionHeader": {
+            "es": "Paz en la soberanía divina",
+            "en": "Peace in divine sovereignty",
+            "pt": "Paz na soberania divina",
+            "fr": "Paix en la souveraineté"
+          },
+          "reflection": {
+            "es": "No necesitas resolver el futuro hoy. Dios ya está en el día de mañana y sostiene cada detalle de tu vida. Descansa con la certeza de que tu destino está bajo la mirada amorosa y soberana del Señor.",
+            "en": "You do not need to solve the future today. God is already in tomorrow and holds every detail of your life. Rest with the assurance that your destiny is under the loving and sovereign gaze of the Lord.",
+            "pt": "Você não precisa resolver o futuro hoje. Deus já está no dia de amanhã e sustenta cada detalhe da sua vida. Descanse com a certeza de que seu destino está sob o olhar amoroso do Senhor.",
+            "fr": "Vous n'avez pas besoin de résoudre l'avenir aujourd'hui. Dieu est déjà dans le lendemain et tient chaque détail de votre vie. Reposez-vous avec la certitude que votre avenir est sous le regard aimant du Seigneur."
+          }
+        },
+        {
+          "id": "buscar_la_humildad",
+          "label": {
+            "es": "Caminar en humildad",
+            "en": "Walking in humility",
+            "pt": "Caminhar em humildade",
+            "fr": "Marcher en humilité"
+          },
+          "responseTitle": {
+            "es": "La hermosura de la humildad",
+            "en": "The beauty of humility",
+            "pt": "A beleza da humildade",
+            "fr": "La beauté de l'humilité"
+          },
+          "responseText": {
+            "es": "Reconocer tu necesidad de Dios mantendrá tus pensamientos protegidos del orgullo y de la autosuficiencia.",
+            "en": "Acknowledging your need for God keeps your thoughts protected from pride and self-sufficiency.",
+            "pt": "Reconhecer sua necessidade de Deus manterá seus pensamentos protegidos do orgulho e da autossuficiência.",
+            "fr": "Reconnaître votre besoin de Dieu protège vos pensées de l'orgueil et de l'autosuffisance."
+          },
+          "verses": [
+            "Miqueas 6:8"
+          ],
+          "reflectionHeader": {
+            "es": "Cerca del Padre",
+            "en": "Close to the Father",
+            "pt": "Perto do Pai",
+            "fr": "Proche du Père"
+          },
+          "reflection": {
+            "es": "La humildad no achica el alma, sino que la acerca a la verdadera fuente de fortaleza. Al reconocer que dependes de la gracia divina en todo momento, encuentras la paz profunda que solo Dios puede dar.",
+            "en": "Humility does not shrink the soul; it draws it closer to the true source of strength. By acknowledging your dependence on divine grace at all times, you find the deep peace that only God can provide.",
+            "pt": "A humildade não diminui a alma, mas a aproxima da verdadeira fonte de força. Ao reconhecer que você depende da graça divina em todos os momentos, você encontra a paz profunda que só Deus pode dar.",
+            "fr": "L'humilité ne rétrécit pas l'âme, elle la rapproche de la vraie source de force. En reconnaissant que vous dépendez de la grâce divine à tout moment, vous trouvez la paix profonde que seul Dieu peut donner."
+          }
+        },
+        {
+          "id": "guardar_silencio_santo",
+          "label": {
+            "es": "Silenciar el ruido",
+            "en": "Silencing the noise",
+            "pt": "Silenciar o ruído",
+            "fr": "Faire taire le bruit"
+          },
+          "responseTitle": {
+            "es": "La calma en su presencia",
+            "en": "Stillness in His presence",
+            "pt": "A calma em sua presença",
+            "fr": "Le calme en sa présence"
+          },
+          "responseText": {
+            "es": "Apagar el ruido de las opiniones ajenas y del entorno permite que la voz serena de Dios acalle tu mente.",
+            "en": "Turning off the noise of outside opinions and surrounding clamor allows God's quiet voice to calm your mind.",
+            "pt": "Desligar o ruído das opiniões externas e do ambiente permite que a voz serena de Deus acalme sua mente.",
+            "fr": "Éteindre le bruit des opinions extérieures et de l'environnement permet à la voix sereine de Dieu de calmer votre esprit."
+          },
+          "verses": [
+            "Habacuc 2:20"
+          ],
+          "reflectionHeader": {
+            "es": "Escuchar la voz suave",
+            "en": "Listening to the gentle voice",
+            "pt": "Ouvir a voz suave",
+            "fr": "Écouter la voix douce"
+          },
+          "reflection": {
+            "es": "El silencio delante de Dios es un santuario para el corazón cansado. En la tranquilidad de esta noche, deja que su presencia hable más fuerte que cualquier pensamiento inquieto y renueve tus fuerzas.",
+            "en": "Silence before God is a sanctuary for the weary heart. In the quiet of this night, let His presence speak louder than any restless thought and renew your strength.",
+            "pt": "O silêncio diante de Deus é um santuário para o coração cansado. Na tranquilidade desta noite, deixe que sua presença fale mais alto do que qualquer pensamento inquieto e renove suas forças.",
+            "fr": "Le silence devant Dieu est un sanctuaire pour le cœur fatigué. Dans le calme de cette nuit, laissez sa présence parler plus fort que toute pensée inquiète et renouveler vos forces."
           }
         }
       ]
