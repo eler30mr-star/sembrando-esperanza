@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -20468,6 +20468,236 @@
             "en": "Silence before God is a sanctuary for the weary heart. In the quiet of this night, let His presence speak louder than any restless thought and renew your strength.",
             "pt": "O silêncio diante de Deus é um santuário para o coração cansado. Na tranquilidade desta noite, deixe que sua presença fale mais alto do que qualquer pensamento inquieto e renove suas forças.",
             "fr": "Le silence devant Dieu est un sanctuaire pour le cœur fatigué. Dans le calme de cette nuit, laissez sa présence parler plus fort que toute pensée inquiète et renouveler vos forces."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera renovaste hoy tu confianza en el cuidado de Dios?",
+        "en": "In what way did you renew your trust in God's care today?",
+        "pt": "De que maneira você renovou hoje sua confiança no cuidado de Deus?",
+        "fr": "De quelle manière as-tu renouvelé aujourd'hui ta confiance dans les soins de Dieu ?"
+      },
+      "options": [
+        {
+          "id": "entregar_cargas",
+          "label": {
+            "es": "Entregar mis cargas",
+            "en": "Surrender my burdens",
+            "pt": "Entregar minhas cargas",
+            "fr": "Déposer mes fardeaux"
+          },
+          "responseTitle": {
+            "es": "La paz de soltar las cargas",
+            "en": "The peace of releasing burdens",
+            "pt": "A paz de soltar as cargas",
+            "fr": "La paix de déposer ses fardeaux"
+          },
+          "responseText": {
+            "es": "Decidiste no llevar sobre tus hombros lo que solo Dios puede sostener. Al entregarle tu cansancio, tu corazón encontró un descanso genuino.",
+            "en": "You chose not to carry what only God can sustain. By handing over your fatigue, your heart found true rest.",
+            "pt": "Você decidiu não carregar o que só Deus pode sustentar. Ao entregar seu cansaço, seu coração encontrou um descanso real.",
+            "fr": "Tu as choisi de ne pas porter ce que seul Dieu peut soutenir. En lui remettant ta fatigue, ton cœur a trouvé un repos véritable."
+          },
+          "verses": [
+            "Salmos 55:22"
+          ],
+          "reflectionHeader": {
+            "es": "Reposo bajo su cuidado",
+            "en": "Resting under His care",
+            "pt": "Repouso sob o cuidado dele",
+            "fr": "Le repos sous son soin"
+          },
+          "reflection": {
+            "es": "Dios no nos diseñó para cargar solos el peso del día. Entregarle tus inquietudes esta noche es un acto de confianza que abre espacio para su paz sobrenatural.",
+            "en": "God did not design us to carry the weight of the day alone. Handing Him your concerns tonight is an act of trust that opens space for His supernatural peace.",
+            "pt": "Deus não nos projetou para carregar o peso do dia sozinhos. Entregar a Ele suas preocupações hoje à noite é um ato de confiança que abre espaço para a paz.",
+            "fr": "Dieu ne nous a pas créés pour porter seuls le poids de la journée. Lui confier tes inquiétudes ce soir est un acte de confiance qui laisse place à sa paix."
+          }
+        },
+        {
+          "id": "aceptar_tiempos",
+          "label": {
+            "es": "Aceptar sus tiempos",
+            "en": "Accept His timing",
+            "pt": "Aceitar seus tempos",
+            "fr": "Accepter son temps"
+          },
+          "responseTitle": {
+            "es": "Confianza en el tiempo divino",
+            "en": "Trusting in divine timing",
+            "pt": "Confiança no tempo divino",
+            "fr": "Confiance dans le temps divin"
+          },
+          "responseText": {
+            "es": "Comprendiste que no necesitas apresurar los procesos de la vida. Dios trabaja en el silencio y cada etapa tiene su propósito perfecto.",
+            "en": "You understood that you don't need to rush life's processes. God works in silence, and every stage has its perfect purpose.",
+            "pt": "Você compreendeu que não precisa apressar os processos da vida. Deus trabalha no silêncio e cada etapa tem seu propósito perfeito.",
+            "fr": "Tu as compris qu'il n'est pas nécessaire de précipiter les choses. Dieu agit dans le silence et chaque étape a son but parfait."
+          },
+          "verses": [
+            "Eclesiastés 3:1"
+          ],
+          "reflectionHeader": {
+            "es": "Paciencia para cada etapa",
+            "en": "Patience for every season",
+            "pt": "Paciência para cada etapa",
+            "fr": "De la patience pour chaque saison"
+          },
+          "reflection": {
+            "es": "Aceptar el ritmo de Dios te libera de la prisa y la frustración. Descansa sabiendo que Él prepara lo mejor para ti a su debido tiempo.",
+            "en": "Accepting God's pace frees you from hurry and frustration. Rest knowing He prepares the best for you in His perfect timing.",
+            "pt": "Aceitar o ritmo de Deus liberta você da pressa e da frustração. Descanse sabendo que Ele prepara o melhor para você no tempo certo.",
+            "fr": "Accepter le rythme de Dieu te libère de la précipitation et de la frustration. Repose-toi en sachant qu'Il prépare le meilleur au moment voulu."
+          }
+        },
+        {
+          "id": "escuchar_con_calma",
+          "label": {
+            "es": "Escuchar con calma",
+            "en": "Listen calmly",
+            "pt": "Escutar com calma",
+            "fr": "Écouter avec calme"
+          },
+          "responseTitle": {
+            "es": "La sabiduría del silencio",
+            "en": "The wisdom of quietness",
+            "pt": "A sabedoria do silêncio",
+            "fr": "La sagesse du silence"
+          },
+          "responseText": {
+            "es": "Hoy preferiste escuchar antes que reaccionar con prisa. Esa calma protegió la paz en tus relaciones y guardó tu espíritu de fricciones innecesarias.",
+            "en": "Today you chose to listen before reacting in haste. That calm protected peace in your relationships and kept your spirit free from friction.",
+            "pt": "Hoje você preferiu ouvir antes de reagir com pressa. Essa calma protegeu a paz em suas relações e guardou seu espírito de atritos desnecessários.",
+            "fr": "Aujourd'hui, tu as préféré écouter avant de réagir précipitamment. Ce calme a protégé la paix dans tes relations et t'a évité des tensions inutiles."
+          },
+          "verses": [
+            "Santiago 1:19"
+          ],
+          "reflectionHeader": {
+            "es": "Prudencia que genera paz",
+            "en": "Prudence that creates peace",
+            "pt": "Prudência que gera paz",
+            "fr": "La prudence qui crée la paix"
+          },
+          "reflection": {
+            "es": "Un corazón dispuesto a oír abre puertas a la reconciliación y la empatía. Al pausar tus reacciones, permites que el amor de Dios guíe tus palabras.",
+            "en": "A heart willing to listen opens doors to reconciliation and empathy. By pausing your reactions, you allow God's love to guide your words.",
+            "pt": "Um coração disposto a ouvir abre portas para a reconciliação e a empatia. Ao pausar suas reações, você permite que o amor de Deus guie suas palavras.",
+            "fr": "Un cœur prêt à écouter ouvre les portes de la réconciliation et de l'empathie. En prenant un temps de recul, tu laisses l'amour de Dieu guider tes mots."
+          }
+        },
+        {
+          "id": "perseverar_con_paciencia",
+          "label": {
+            "es": "Avanzar con paciencia",
+            "en": "Press on with patience",
+            "pt": "Avançar com paciência",
+            "fr": "Avancer avec patience"
+          },
+          "responseTitle": {
+            "es": "Constancia en el camino",
+            "en": "Steadfastness along the path",
+            "pt": "Constância no caminho",
+            "fr": "La persévérance en chemin"
+          },
+          "responseText": {
+            "es": "Decidiste seguir adelante a pesar de la fatiga o los obstáculos. Tu constancia honra a Dios y demuestra la firmeza de tu fe.",
+            "en": "You chose to move forward despite fatigue or obstacles. Your steadfastness honors God and demonstrates the strength of your faith.",
+            "pt": "Você decidiu seguir em frente apesar do cansaço ou dos obstáculos. Sua constância honra a Deus e demonstra a firmeza da sua fé.",
+            "fr": "Tu as choisi de continuer malgré la fatigue ou les obstacles. Ta persévérance honore Dieu et démontre la solidité de ta foi."
+          },
+          "verses": [
+            "Hebreos 12:1"
+          ],
+          "reflectionHeader": {
+            "es": "Fuerza para el camino",
+            "en": "Strength for the journey",
+            "pt": "Força para o caminho",
+            "fr": "De la force pour la route"
+          },
+          "reflection": {
+            "es": "La carrera de la fe no es una marcha veloz, sino una caminata constante. Confía en que Dios renueva tus fuerzas para el tramo de mañana.",
+            "en": "The race of faith is not a sprint, but a steady walk. Trust that God renews your strength for tomorrow's journey.",
+            "pt": "A corrida da fé não é uma prova de velocidade, mas uma caminhada constante. Confie que Deus renova suas forças para o percurso de amanhã.",
+            "fr": "La course de la foi n'est pas une épreuve de vitesse, mais une marche constante. Sois certain que Dieu renouvelle tes forces pour demain."
+          }
+        },
+        {
+          "id": "valorar_lo_esencial",
+          "label": {
+            "es": "Valorar lo esencial",
+            "en": "Value what matters",
+            "pt": "Valorizar o essencial",
+            "fr": "Valoriser l'essentiel"
+          },
+          "responseTitle": {
+            "es": "El tesoro del corazón",
+            "en": "The treasure of the heart",
+            "pt": "O tesouro do coração",
+            "fr": "Le trésor du cœur"
+          },
+          "responseText": {
+            "es": "Pusiste tu atención en lo que realmente perdura: la fe, el amor y la presencia de Dios, dejando a un lado distracciones pasajeras.",
+            "en": "You focused your attention on what truly lasts: faith, love, and God's presence, setting aside fleeting distractions.",
+            "pt": "Você colocou sua atenção no que realmente dura: a fé, o amor e a presença de Deus, deixando de lado distrações passageiras.",
+            "fr": "Tu as concentré ton attention sur ce qui dure vraiment : la foi, l'amour et la présence de Dieu, en laissant de côté les distractions."
+          },
+          "verses": [
+            "Mateo 6:21"
+          ],
+          "reflectionHeader": {
+            "es": "Una mirada de fe",
+            "en": "A perspective of faith",
+            "pt": "Um olhar de fé",
+            "fr": "Un regard de foi"
+          },
+          "reflection": {
+            "es": "Cuando tus prioridades se alinean con el reino de Dios, la vida adquiere un sentido más profundo y descansamos en lo que es eterno.",
+            "en": "When your priorities align with God's kingdom, life takes on deeper meaning and we find rest in what is eternal.",
+            "pt": "Quando suas prioridades se alinham com o reino de Deus, a vida ganha um significado mais profundo e descansamos no que é eterno.",
+            "fr": "Lorsque tes priorités s'alignent sur le royaume de Dieu, la vie prend un sens plus profond et l'on repose dans ce qui est éternel."
+          }
+        },
+        {
+          "id": "fidelidad_en_pequeno",
+          "label": {
+            "es": "Fidelidad en lo pequeño",
+            "en": "Faithful in small things",
+            "pt": "Fidelidade no pequeno",
+            "fr": "Fidélité dans le peu"
+          },
+          "responseTitle": {
+            "es": "El valor de lo cotidiano",
+            "en": "The value of the everyday",
+            "pt": "O valor do cotidiano",
+            "fr": "La valeur du quotidien"
+          },
+          "responseText": {
+            "es": "Serviste y cumpliste con tus tareas sin buscar el aplauso ajeno. Dios observa el amor y la dedicación que pones en cada detalle.",
+            "en": "You served and completed your tasks without seeking applause. God sees the love and dedication you put into every small detail.",
+            "pt": "Você serviu e cumpriu suas tarefas sem buscar o aplauso dos outros. Deus observa o amor e a dedicação que você coloca em cada detalhe.",
+            "fr": "Tu as servi et accompli tes tâches sans chercher l'applaudissement. Dieu voit l'amour et le dévouement que tu mets dans chaque détail."
+          },
+          "verses": [
+            "Lucas 16:10"
+          ],
+          "reflectionHeader": {
+            "es": "Construir con integridad",
+            "en": "Building with integrity",
+            "pt": "Construir com integridade",
+            "fr": "Construire avec intégrité"
+          },
+          "reflection": {
+            "es": "Grandes obras se componen de actos sencillos de obediencia diaria. Descansa sabiendo que tu fidelidad en lo pequeño produce fruto eterno.",
+            "en": "Great works are made of simple acts of daily obedience. Rest knowing your faithfulness in small things brings eternal fruit.",
+            "pt": "Grandes obras são compostas de atos simples de obediência diária. Descanse sabendo que sua fidelidade no pequeno produz fruto eterno.",
+            "fr": "De grandes choses se construisent par de simples actes d'obéissance quotidienne. Repose-toi en sachant que ta fidélité porte du fruit."
           }
         }
       ]
