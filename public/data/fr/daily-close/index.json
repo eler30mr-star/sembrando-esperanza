@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -20698,6 +20698,236 @@
             "en": "Great works are made of simple acts of daily obedience. Rest knowing your faithfulness in small things brings eternal fruit.",
             "pt": "Grandes obras são compostas de atos simples de obediência diária. Descanse sabendo que sua fidelidade no pequeno produz fruto eterno.",
             "fr": "De grandes choses se construisent par de simples actes d'obéissance quotidienne. Repose-toi en sachant que ta fidélité porte du fruit."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera permitiste que el amor de Dios transformara tu actitud hoy?",
+        "en": "In what way did you allow God's love to transform your attitude today?",
+        "pt": "De que maneira você permitiu que o amor de Deus transformasse sua atitude hoje?",
+        "fr": "De quelle manière as-tu laissé l'amour de Dieu transformer ton attitude aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "paciencia_en_la_espera",
+          "label": {
+            "es": "Paciencia en la espera",
+            "en": "Patience in waiting",
+            "pt": "Paciência na espera",
+            "fr": "Patience dans l'attente"
+          },
+          "responseTitle": {
+            "es": "Sembrando paciencia en el corazón",
+            "en": "Sowing patience in your heart",
+            "pt": "Semeando paciência no coração",
+            "fr": "Semer la patience dans son cœur"
+          },
+          "responseText": {
+            "es": "Hoy elegiste mantener la calma cuando las cosas no salieron según tu propio tiempo. Dios usa cada momento de espera para fortalecer tu espíritu y madurar tu fe.",
+            "en": "Today you chose to stay calm when things didn't go according to your own timing. God uses every waiting moment to strengthen your spirit and mature your faith.",
+            "pt": "Hoje você escolheu manter a calma quando as coisas não saíram no seu tempo. Deus usa cada momento de espera para fortalecer seu espírito e amadurecer sua fé.",
+            "fr": "Aujourd'hui, tu as choisi de rester calme quand les choses ne s'arrangeaient pas à ton rythme. Dieu utilise chaque attente pour fortifier ton esprit."
+          },
+          "verses": [
+            "Santiago 5:7"
+          ],
+          "reflectionHeader": {
+            "es": "Descansa en los tiempos perfectos",
+            "en": "Rest in His perfect timing",
+            "pt": "Descanse nos tempos perfeitos",
+            "fr": "Repose-toi sur son temps parfait"
+          },
+          "reflection": {
+            "es": "Al cerrar este día, suelta el deseo de apresurar los procesos. La paciencia fruto del Espíritu te permite descansar sabiendo que la obra de Dios en ti florece a su debido tiempo.",
+            "en": "As this day ends, release the urge to rush things. The patience birthed by the Spirit allows you to rest, knowing God's work in you blooms at just the right moment.",
+            "pt": "Ao fechar este dia, entregue a pressa. A paciência como fruto do Espírito permite descansar sabendo que a obra de Deus em você florescerá no tempo certo.",
+            "fr": "En terminant cette journée, dépose la hâte. La patience produite par l'Esprit te permet de te reposer en sachant que l'œuvre de Dieu en toi mûrit en son temps."
+          }
+        },
+        {
+          "id": "compasion_hacia_otros",
+          "label": {
+            "es": "Compasión hacia otros",
+            "en": "Compassion for others",
+            "pt": "Compaixão pelos outros",
+            "fr": "Compassion envers autrui"
+          },
+          "responseTitle": {
+            "es": "Reflejando la ternura de Cristo",
+            "en": "Reflecting Christ's tenderness",
+            "pt": "Refletindo a ternura de Cristo",
+            "fr": "Refléter la tendresse du Christ"
+          },
+          "responseText": {
+            "es": "Abriste tu corazón para comprender el dolor o la necesidad de alguien a tu alrededor. La empatía es un reflejo vivo del amor incondicional del Padre.",
+            "en": "You opened your heart to understand the pain or need of someone around you. Empathy is a living reflection of the Father's unconditional love.",
+            "pt": "Você abriu seu coração para compreender a dor ou necessidade de alguém ao seu redor. A empatia é um reflexo vivo do amor incondicional do Pai.",
+            "fr": "Tu as ouvert ton cœur pour comprendre la peine ou le besoin de ton prochain. L'empathie est un reflet vivant de l'amour inconditionnel du Père."
+          },
+          "verses": [
+            "1 Pedro 3:8"
+          ],
+          "reflectionHeader": {
+            "es": "El amor transforma tus relaciones",
+            "en": "Love transforms your relationships",
+            "pt": "O amor transforma seus relacionamentos",
+            "fr": "L'amour transforme tes relations"
+          },
+          "reflection": {
+            "es": "Termina la jornada dando gracias por la oportunidad de amar activamente. Cada gesto de amabilidad y comprensión extiende el reino de Dios en la vida de quienes te rodean.",
+            "en": "End the day thanking God for the chance to love actively. Every small act of kindness and understanding extends His kingdom into the lives around you.",
+            "pt": "Termine o dia agradecendo pela oportunidade de amar ativamente. Cada gesto de bondade e compreensão estende o reino de Deus na vida de quem está ao seu redor.",
+            "fr": "Termine la journée en rendant grâce pour l'opportunité d'aimer activement. Chaque geste de gentillesse et de compréhension étend le royaume de Dieu."
+          }
+        },
+        {
+          "id": "humildad_al_aprender",
+          "label": {
+            "es": "Humildad al aprender",
+            "en": "Humility in learning",
+            "pt": "Humildade ao aprender",
+            "fr": "Humilité d'apprendre"
+          },
+          "responseTitle": {
+            "es": "Un corazón dispuesto a corregirse",
+            "en": "A heart ready to learn and grow",
+            "pt": "Um coração disposto a aprender",
+            "fr": "Un cœur prêt à apprendre"
+          },
+          "responseText": {
+            "es": "Reconocer nuestros límites y aceptar la enseñanza diaria abre la puerta a la verdadera sabiduría. Dios bendice a quienes caminan con mansedumbre.",
+            "en": "Recognizing our limits and accepting daily teaching opens the door to true wisdom. God blesses those who walk with gentle humility.",
+            "pt": "Reconhecer nossos limites e aceitar o ensino diário abre a porta para a verdadeira sabedoria. Deus abençoa os que caminham com mansidão.",
+            "fr": "Reconnaître nos limites et accueillir l'apprentissage quotidien ouvre la porte à la vraie sagesse. Dieu bénit ceux qui meurent avec humilité."
+          },
+          "verses": [
+            "Proverbios 11:2"
+          ],
+          "reflectionHeader": {
+            "es": "La sabiduría habita en la humildad",
+            "en": "Wisdom dwells in humility",
+            "pt": "A sabedoria habita na humildade",
+            "fr": "La sagesse demeure dans l'humilité"
+          },
+          "reflection": {
+            "es": "En esta noche, reconoce que no necesitas saberlo todo ni tener siempre la razón. Descansa en la certeza de que Dios te instruye y guía con amor constante.",
+            "en": "Tonight, acknowledge that you don't need to know everything or always be right. Rest in the assurance that God teaches and leads you with steady love.",
+            "pt": "Nesta noite, reconheça que você não precisa saber tudo nem ter sempre razão. Descanse na certeza de que Deus o instrui e guia com amor constante.",
+            "fr": "Ce soir, reconnais que tu n'as pas besoin de tout savoir ni d'avoir toujours raison. Repose-toi sur la certitude que Dieu t'instruit avec amour."
+          }
+        },
+        {
+          "id": "gozo_en_el_servicio",
+          "label": {
+            "es": "Gozo en el servicio",
+            "en": "Joy in serving",
+            "pt": "Alegria em servir",
+            "fr": "Joie de servir"
+          },
+          "responseTitle": {
+            "es": "Manos dispuestas para el bien",
+            "en": "Hands ready for doing good",
+            "pt": "Mãos dispostas para o bem",
+            "fr": "Des mains prêtes pour le bien"
+          },
+          "responseText": {
+            "es": "Al poner tus dones y tiempo a disposición de los demás, experimentaste la alegría genuina que proviene de dar sin esperar nada a cambio.",
+            "en": "By offering your time and gifts for others, you experienced the genuine joy that comes from giving without expecting anything in return.",
+            "pt": "Ao colocar seus dons e tempo à disposição dos outros, você experimentou a verdadeira alegria de dar sem esperar nada em troca.",
+            "fr": "En mettant ton temps et tes talents au service des autres, tu as goûté à la véritable joie de donner sans rien attendre en retour."
+          },
+          "verses": [
+            "Gálatas 6:10"
+          ],
+          "reflectionHeader": {
+            "es": "Servir con un corazón alegre",
+            "en": "Serving with a joyful heart",
+            "pt": "Servindo com um coração alegre",
+            "fr": "Servir avec un cœur joyeux"
+          },
+          "reflection": {
+            "es": "Tu trabajo realizado con amor no es en vano. Al descansar hoy, encomienda al Señor cada esfuerzo y permite que Él renueve tus fuerzas para seguir haciendo el bien.",
+            "en": "Your labor done in love is never in vain. As you sleep, entrust each effort to the Lord and let Him renew your energy to keep doing good.",
+            "pt": "Seu trabalho feito com amor não é em vão. Ao descansar hoje, entregue ao Senhor cada esforço e permita que Ele renove suas forças.",
+            "fr": "Ton travail accompli avec amour n'est pas en vain. En te reposant ce soir, confie tes efforts au Seigneur pour qu'Il me réapprovisionne en forces."
+          }
+        },
+        {
+          "id": "perdon_reconciliador",
+          "label": {
+            "es": "Perdón reconciliador",
+            "en": "Reconciling forgiveness",
+            "pt": "Perdão reconciliador",
+            "fr": "Pardon réconciliateur"
+          },
+          "responseTitle": {
+            "es": "Liberando el peso del rencor",
+            "en": "Releasing the burden of resentment",
+            "pt": "Libertando o peso do rancor",
+            "fr": "Libérer le poids de la rancœur"
+          },
+          "responseText": {
+            "es": "Elegir la reconciliación y soltar la amargura limpia el corazón. Cuando perdonas, permites que la paz de Cristo reine por encima de cualquier fricción.",
+            "en": "Choosing reconciliation and letting go of bitterness cleanses the heart. When you forgive, you allow Christ's peace to reign above any friction.",
+            "pt": "Escolher a reconciliação e soltar a amargura limpa o coração. Quando você perdoa, permite que a paz de Cristo reine sobre qualquer atrito.",
+            "fr": "Choisir la réconciliation et abandonner l'amertume purifie le cœur. En pardonnant, tu laisses la paix du Christ régner sur toutes les tensions."
+          },
+          "verses": [
+            "Efesios 4:31"
+          ],
+          "reflectionHeader": {
+            "es": "La libertad de un corazón limpio",
+            "en": "The freedom of a clean heart",
+            "pt": "A liberdade de um coração limpo",
+            "fr": "La liberté d'un cœur pur"
+          },
+          "reflection": {
+            "es": "No lleves a tu cama cargas innecesarias de resentimiento. Entrega a Dios las ofensas y duerme ligero, sabiendo que la gracia divina te ha restaurado primero.",
+            "en": "Do not take unnecessary weights of resentment to bed. Hand over all offenses to God and sleep lightly, knowing His grace restored you first.",
+            "pt": "Não leve para a cama pesos desnecessários de ressentimento. Entregue as ofensas a Deus e durma leve, sabendo que a graça d'Ele o restaurou primeiro.",
+            "fr": "Ne porte pas au lit le poids inutile du ressentiment. Confie les offenses à Dieu et dors l'esprit léger, sachant que sa grâce t'a restauré en premier."
+          }
+        },
+        {
+          "id": "firmeza_en_la_verdad",
+          "label": {
+            "es": "Firmeza en la verdad",
+            "en": "Standing in truth",
+            "pt": "Firmeza na verdade",
+            "fr": "Fermeté dans la vérité"
+          },
+          "responseTitle": {
+            "es": "Mantener convicciones con amor",
+            "en": "Holding convictions with love",
+            "pt": "Manter convicções com amor",
+            "fr": "Garder ses convictions"
+          },
+          "responseText": {
+            "es": "Permaneciste fiel a tus principios cristianos a pesar de las presiones del entorno. La firmeza guiada por el amor demuestra la solidez de tu fe.",
+            "en": "You stayed faithful to your Christian values despite external pressure. Firmness guided by love demonstrates the solidity of your faith.",
+            "pt": "Você permaneceu fiel aos seus princípios cristãos apesar das pressões. A firmeza guiada pelo amor demonstra a solidez da sua fé.",
+            "fr": "Tu es resté fidèle à tes principes chrétiens malgré les pressions. La fermeté guidée par l'amour démontre la solidité de ta foi."
+          },
+          "verses": [
+            "1 Corintios 16:13"
+          ],
+          "reflectionHeader": {
+            "es": "Fundamentados en la Roca",
+            "en": "Grounded on the Rock",
+            "pt": "Fundamentados na Rocha",
+            "fr": "Fondés sur le Roc"
+          },
+          "reflection": {
+            "es": "Al descansar, dale gracias al Señor por darte la fortaleza espiritual para no ceder ante lo incorrecto. Tu constancia honra a Dios y edifica tu vida.",
+            "en": "As you rest, thank the Lord for giving you spiritual strength not to compromise. Your steadfastness honors God and builds up your life.",
+            "pt": "Ao descansar, agradeça ao Senhor por lhe dar a força espiritual para não ceder. Sua constância honra a Deus e edifica sua vida.",
+            "fr": "En te reposant, remercie le Seigneur de te donner la force spirituelle de ne pas céder. Ta constance honore Dieu et édifie ta vie."
           }
         }
       ]
