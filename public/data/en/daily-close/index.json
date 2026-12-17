@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -20928,6 +20928,236 @@
             "en": "As you rest, thank the Lord for giving you spiritual strength not to compromise. Your steadfastness honors God and builds up your life.",
             "pt": "Ao descansar, agradeça ao Senhor por lhe dar a força espiritual para não ceder. Sua constância honra a Deus e edifica sua vida.",
             "fr": "En te reposant, remercie le Seigneur de te donner la force spirituelle de ne pas céder. Ta constance honore Dieu et édifie ta vie."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera experimentaste hoy la guía de Dios iluminando tu camino?",
+        "en": "In what way did you experience God's guidance lighting your path today?",
+        "pt": "De que maneira você experimentou hoje a guia de Deus iluminando seu caminho?",
+        "fr": "De quelle manière as-tu éprouvé aujourd'hui la direction de Dieu éclairant ton chemin ?"
+      },
+      "options": [
+        {
+          "id": "claridad_en_la_palabra",
+          "label": {
+            "es": "Claridad en la Palabra",
+            "en": "Clarity in the Word",
+            "pt": "Clareza na Palavra",
+            "fr": "Clarté dans la Parole"
+          },
+          "responseTitle": {
+            "es": "La Palabra de Dios ilumina tus pasos",
+            "en": "God's Word illuminates your steps",
+            "pt": "A Palavra de Deus ilumina seus passos",
+            "fr": "La Parole de Dieu illumine tes pas"
+          },
+          "responseText": {
+            "es": "Al abrir las Escrituras hoy, encontraste una dirección precisa para lo que necesitabas resolver.",
+            "en": "As you opened the Scriptures today, you found precise direction for what you needed to address.",
+            "pt": "Ao abrir as Escrituras hoje, você encontrou uma direção precisa para o que precisava resolver.",
+            "fr": "En ouvrant les Écritures aujourd'hui, tu as trouvé une orientation précise para ce que tu devais régler."
+          },
+          "verses": [
+            "Salmos 119:105"
+          ],
+          "reflectionHeader": {
+            "es": "Descansa en la verdad dada",
+            "en": "Rest in the truth provided",
+            "pt": "Descanse na verdade dada",
+            "fr": "Repose-toi dans la vérité"
+          },
+          "reflection": {
+            "es": "Cuando la Biblia ilumina nuestro entendimiento, las sombras de la duda comienzan a disiparse. Agradece esta noche por esa lámpara viva que nunca se apaga y duerme sabiendo que tus pasos están cimentados en su verdad eterna.",
+            "en": "When the Bible illuminates our understanding, the shadows of doubt begin to clear away. Give thanks tonight for that living lamp that never goes out, and sleep knowing your steps are grounded in His eternal truth.",
+            "pt": "Quando a Bíblia ilumina nosso entendimento, as sombras da dúvida começam a se dissipar. Agradeça esta noite por essa lâmpada viva que nunca se apaga e durma sabendo que seus passos estão firmados em sua verdade eterna.",
+            "fr": "Lorsque la Bible illumine notre compréhension, les ombres du doute commencent à se dissiper. Rends grâce ce soir pour cette lampe vivante qui ne s'éteint jamais et dors en sachant que tes pas sont fondés sur sa vérité éternelle."
+          }
+        },
+        {
+          "id": "paz_al_decidir",
+          "label": {
+            "es": "Paz al decidir",
+            "en": "Peace in deciding",
+            "pt": "Paz ao decidir",
+            "fr": "Paix en décidant"
+          },
+          "responseTitle": {
+            "es": "La paz divina orienta tu corazón",
+            "en": "Divine peace directs your heart",
+            "pt": "A paz divina orienta seu coração",
+            "fr": "La paix divine oriente ton cœur"
+          },
+          "responseText": {
+            "es": "Tomaste una determinación sintiendo una tranquilidad profunda que confirmó el camino correcto.",
+            "en": "You made a decision feeling a deep sense of calm that confirmed the right path to take.",
+            "pt": "Você tomou uma decisão sentindo uma tranquilidade profunda que confirmou o caminho certo.",
+            "fr": "Tu as pris une décision en ressentant un calme profond qui a confirmé la bonne direction."
+          },
+          "verses": [
+            "Colosenses 3:15"
+          ],
+          "reflectionHeader": {
+            "es": "Deja que la paz sea tu árbitro",
+            "en": "Let peace be your compass",
+            "pt": "Deixe a paz ser seu guia",
+            "fr": "Laisse la paix être ton guide"
+          },
+          "reflection": {
+            "es": "La paz de Dios actúa como un árbitro en el corazón, indicándonos dónde morar tranquilos. Si hoy esa serenidad gobernó tus elecciones, descansa con gratitud, sabiendo que Él cuida de cada uno de tus rumbos.",
+            "en": "God's peace acts as an umpire in our hearts, showing us where to rest securely. If that calmness governed your choices today, rest with gratitude, knowing He watches over your direction.",
+            "pt": "A paz de Deus atua como um árbitro em nosso coração, mostrando-nos onde morar tranquilos. Se hoje essa serenidade governou suas escolhas, descanse com gratidão, sabendo que Ele cuida dos seus caminhos.",
+            "fr": "La paix de Dieu agit comme un arbitre dans nos cœurs, nous indiquant où résider sereinement. Si cette calme sérénité a guidé tes choix aujourd'hui, repose-toi avec gratitude, sachant qu'Il veille sur tes pas."
+          }
+        },
+        {
+          "id": "luz_en_la_confusion",
+          "label": {
+            "es": "Luz en la confusión",
+            "en": "Light in confusion",
+            "pt": "Luz na confusão",
+            "fr": "Lumière en confusion"
+          },
+          "responseTitle": {
+            "es": "Claridad donde había incertidumbre",
+            "en": "Clarity where there was uncertainty",
+            "pt": "Clareza onde havia incerteza",
+            "fr": "Clarté là où il y avait incertitude"
+          },
+          "responseText": {
+            "es": "En medio del ruido o la duda de la jornada, una idea clara y centrada disipó el temor.",
+            "en": "Amid the day's noise or doubts, a clear and focused thought pushed away fear.",
+            "pt": "No meio do ruído ou da dúvida do dia, um pensamento claro e focado dissipou o medo.",
+            "fr": "Au milieu du bruit ou du doute de la journée, une pensée claire et centrada a dissipé la peur."
+          },
+          "verses": [
+            "Proverbios 4:18"
+          ],
+          "reflectionHeader": {
+            "es": "Confía en la luz de su verdad",
+            "en": "Trust in the light of His truth",
+            "pt": "Confie na luz da sua verdade",
+            "fr": "Fie-toi à la lumière de sa vérité"
+          },
+          "reflection": {
+            "es": "El camino del justo es como la luz de la aurora, que va en aumento hasta que el día es perfecto. Aunque no lo veas todo de golpe, la luz necesaria para el siguiente paso siempre te será dada a tiempo.",
+            "en": "The path of the righteous is like the morning sun, shining ever brighter till the full light of day. Even if you cannot see everything at once, the light needed for your next step is given right on time.",
+            "pt": "O caminho do justo é como a luz da aurora, que vai brilhando mais e mais até ser dia perfeito. Mesmo que você não veja tudo de uma vez, a luz necessária para o próximo passo sempre virá no tempo certo.",
+            "fr": "Le sentier des justes est como la lumière de l'aube, dont éclat augmente jusqu'au milieu du jour. Même si tu ne vois pas tout à la fois, la lumière nécessaire pour ton prochain pas te sera donnée à temps."
+          }
+        },
+        {
+          "id": "freno_oportuno",
+          "label": {
+            "es": "Freno oportuno",
+            "en": "Timely pause",
+            "pt": "Pausa oportuna",
+            "fr": "Pause opportune"
+          },
+          "responseTitle": {
+            "es": "La sabiduría de saber cuándo detenerte",
+            "en": "The wisdom of knowing when to stop",
+            "pt": "A sabedoria de saber quando parar",
+            "fr": "La sagesse de savoir s'arrêter"
+          },
+          "responseText": {
+            "es": "Dios te guardó de una precipitación impulsiva, dándote la prudencia de guardar silencio o esperar.",
+            "en": "God guarded you from impulsive haste, giving you the prudence to keep silent or wait.",
+            "pt": "Deus guardou você de uma atitude precipitada, dando-lhe a prudência de se calar ou esperar.",
+            "fr": "Dieu t'a préservé d'une précipitation impulsive, te donnant la prudence de garder le silence ou d'attendre."
+          },
+          "verses": [
+            "Isaías 30:21"
+          ],
+          "reflectionHeader": {
+            "es": "Gratitud por la protección divina",
+            "en": "Gratitude for divine protection",
+            "pt": "Gratidão pela proteção divina",
+            "fr": "Gratitude pour la protection divine"
+          },
+          "reflection": {
+            "es": "La dirección de Dios no solo nos impulsa a avanzar, sino que con frecuencia nos detiene a tiempo para evitar tropiezos. Agradece por esos frenos silenciosos que cuidan tu andar diario.",
+            "en": "God's guidance not only moves us forward, but often pauses us just in time to avoid stumbling. Be thankful for those quiet stops that protect your daily journey.",
+            "pt": "A guia de Deus não apenas nos impulsiona a avançar, mas frequentemente nos faz parar a tempo para evitar tropeços. Agradeça por essas pausas silenciosas que cuidam da sua caminhada diária.",
+            "fr": "La direction de Dieu ne nos pousse pas seulement à avancer, elle nous arrête souvent à temps para nous éviter d'achopper. Sois reconnaissant pour ces haltes silencieuses qui protègent ta marche."
+          }
+        },
+        {
+          "id": "ayuda_de_un_hermano",
+          "label": {
+            "es": "Ayuda de un hermano",
+            "en": "Help from a friend",
+            "pt": "Ajuda de um irmão",
+            "fr": "Aide d'un frère"
+          },
+          "responseTitle": {
+            "es": "Dios guiando a través del prójimo",
+            "en": "God guiding through others",
+            "pt": "Deus guiando por meio do próximo",
+            "fr": "Dieu guidant à travers autrui"
+          },
+          "responseText": {
+            "es": "Un consejo oportuno o una palabra amable de alguien cercano te trajo claridad y consuelo.",
+            "en": "A timely piece of advice or a kind word from someone close brought you clarity and comfort.",
+            "pt": "Um conselho oportuno ou uma palavra gentil de alguém próximo trouxe clareza e conforto.",
+            "fr": "Un conseil opportun ou un mot bienveillant d'un proche t'a apporté clarté et réconfort."
+          },
+          "verses": [
+            "Proverbios 27:17"
+          ],
+          "reflectionHeader": {
+            "es": "Valorar la comunidad en la fe",
+            "en": "Value community in faith",
+            "pt": "Valorizar a comunidade na fé",
+            "fr": "Valoriser la communauté dans la foi"
+          },
+          "reflection": {
+            "es": "El Señor suele manifestar su voz a través de la comunidad que nos rodea. Al afilar nuestra vida con la de otros creyentes, encontramos fuerza y luz compartida. Da gracias hoy por las personas que bendicen tu caminar.",
+            "en": "The Lord often speaks through the community around us. Sharpening our life with fellow believers brings shared light and strength. Give thanks today for those who enrich your path.",
+            "pt": "O Senhor costuma manifestar sua voz por meio da comunidade ao nosso redor. Ao afiar nossa vida com a de outros irmãos, encontramos força e luz compartilhadas. Agradeça hoje pelas pessoas que abençoam seu caminho.",
+            "fr": "Le Seigneur manifeste souvent sa voix à travers la communauté qui nous entoure. En aiguisant notre vie avec celle des autres croyants, nous trouvons une lumière partagée. Rends grâce pour les personnes qui bénissent ton chemin."
+          }
+        },
+        {
+          "id": "confirmacion_interior",
+          "label": {
+            "es": "Confirmación interior",
+            "en": "Inner confirmation",
+            "pt": "Confirmação interior",
+            "fr": "Confirmation intérieure"
+          },
+          "responseTitle": {
+            "es": "El Espíritu atestigua la verdad",
+            "en": "The Spirit testifies to the truth",
+            "pt": "O Espírito atesta a verdade",
+            "fr": "L'Esprit témoigne de la vérité"
+          },
+          "responseText": {
+            "es": "Sentiste la convicción tranquila de ser amado y guiado por tu Padre celestial en todo momento.",
+            "en": "You felt the gentle conviction of being loved and guided by your heavenly Father at all times.",
+            "pt": "Você sentiu a convicção tranquila de ser amado e guiado pelo seu Pai celestial a todo momento.",
+            "fr": "Tu as ressenti la conviction apaisante d'être aimé et guidé par ton Père céleste à chaque instant."
+          },
+          "verses": [
+            "Romanos 8:16"
+          ],
+          "reflectionHeader": {
+            "es": "Aprender a escuchar la voz apacible",
+            "en": "Learning to listen to the still voice",
+            "pt": "Aprender a ouvir a voz suave",
+            "fr": "Apprendre à écouter la douce voix"
+          },
+          "reflection": {
+            "es": "La mayor certitud de un hijo de Dios es el testimonio interior de que pertenecemos al Señor. Entrega tus temores antes de dormir, seguro de que quien te guía por dentro jamás se duerme ni te abandona.",
+            "en": "The greatest assurance for a child of God is the inner witness that we belong to Him. Hand over your worries before sleeping, knowing that He who guides you within never slumbers nor forsakes you.",
+            "pt": "A maior certeza de um filho de Deus é a testemunha interior de que pertencemos ao Senhor. Entregue seus receios antes de dormir, certo de que Aquele que o guia por dentro jamais dorme ou o abandona.",
+            "fr": "La plus grande certitude d'un enfant de Dieu est le témoignage intérieur de notre appartenance au Seigneur. Remets tes craintes avant de dormir, sûr que Celui qui te guide de l'intérieur ne sommeille jamais."
           }
         }
       ]
