@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -21158,6 +21158,236 @@
             "en": "The greatest assurance for a child of God is the inner witness that we belong to Him. Hand over your worries before sleeping, knowing that He who guides you within never slumbers nor forsakes you.",
             "pt": "A maior certeza de um filho de Deus é a testemunha interior de que pertencemos ao Senhor. Entregue seus receios antes de dormir, certo de que Aquele que o guia por dentro jamais dorme ou o abandona.",
             "fr": "La plus grande certitude d'un enfant de Dieu est le témoignage intérieur de notre appartenance au Seigneur. Remets tes craintes avant de dormir, sûr que Celui qui te guide de l'intérieur ne sommeille jamais."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera confiaste hoy el descanso de tu alma en Dios?",
+        "en": "In what way did you trust the rest of your soul to God today?",
+        "pt": "De que maneira você confiou hoje o descanso da sua alma a Deus?",
+        "fr": "De quelle manière as-tu confié aujourd'hui le repos de ton âme à Dieu ?"
+      },
+      "options": [
+        {
+          "id": "soltar_afanes",
+          "label": {
+            "es": "Soltar los afanes",
+            "en": "Releasing worries",
+            "pt": "Entregar preocupações",
+            "fr": "Relâcher les soucis"
+          },
+          "responseTitle": {
+            "es": "Un corazón ligero para descansar",
+            "en": "A light heart for rest",
+            "pt": "Um coração leve para descansar",
+            "fr": "Un cœur léger pour se reposer"
+          },
+          "responseText": {
+            "es": "Decidiste dejar las cargas del día en manos del Señor, permitiendo que tu mente se libre de inquietudes antes de dormir.",
+            "en": "You chose to leave the day's burdens in the Lord's hands, allowing your mind to be free of anxiety before sleeping.",
+            "pt": "Você decidiu deixar as cargas do dia nas mãos do Senhor, permitindo que sua mente se livre de inquietações antes de dormir.",
+            "fr": "Tu as choisi de laisser les fardeaux du jour entre les mains du Seigneur, libérant ton esprit de toute inquiétude avant de dormir."
+          },
+          "verses": [
+            "Salmos 4:8"
+          ],
+          "reflectionHeader": {
+            "es": "Reposo que restaura el espíritu",
+            "en": "Rest that restores the spirit",
+            "pt": "Repouso que restaura o espírito",
+            "fr": "Un repos qui restaure l'esprit"
+          },
+          "reflection": {
+            "es": "Cuando entregas tus preocupaciones a Dios al final del día, reconoces que su soberanía es mayor que tus afanes. La verdadera paz nocturna no nace de tener todo resuelto, sino de saber que el Creador sostiene cada detalle mientras tú descansas.",
+            "en": "When you hand your worries over to God at the end of the day, you acknowledge that His sovereignty is greater than your troubles. True night peace comes not from having everything resolved, but from knowing the Creator holds every detail while you rest.",
+            "pt": "Quando você entrega suas preocupações a Deus no fim do dia, reconhece que a soberania Dele é maior que seus afazeres. A verdadeira paz noturna não nasce de ter tudo resolvido, mas de saber que o Criador sustenta cada detalhe enquanto você descansa.",
+            "fr": "Lorsque tu remets tes soucis à Dieu à la fin de la journée, tu reconnais que sa souveraineté dépasse tes tracas. La vraie paix nocturne ne vient pas d'avoir tout résolu, mais de savoir que le Créateur veille sur chaque détail pendant ton repos."
+          }
+        },
+        {
+          "id": "refugio_altisimo",
+          "label": {
+            "es": "Refugio en Dios",
+            "en": "Refuge in God",
+            "pt": "Refúgio em Deus",
+            "fr": "Refuge en Dieu"
+          },
+          "responseTitle": {
+            "es": "Bajo la sombra del Todopoderoso",
+            "en": "Under the Almighty's shadow",
+            "pt": "Sob a sombra do Todo-Poderoso",
+            "fr": "À l'ombre du Tout-Puissant"
+          },
+          "responseText": {
+            "es": "Buscaste la protección divina como tu verdadero amparo, reconociendo que cerca de Él nada puede quebrantar tu interior.",
+            "en": "You sought divine protection as your true shelter, recognizing that close to Him nothing can break your inner peace.",
+            "pt": "Você buscou a proteção divina como seu verdadeiro amparo, reconhecendo que perto Dele nada pode quebrar sua paz interior.",
+            "fr": "Tu as cherché la protection divine comme ton vrai refuge, reconnaissant qu'auprès de Lui rien ne peut briser ta paix intérieure."
+          },
+          "verses": [
+            "Salmos 91:1"
+          ],
+          "reflectionHeader": {
+            "es": "Seguridad bajo sus alas",
+            "en": "Safety under His wings",
+            "pt": "Segurança sob suas asas",
+            "fr": "Sécurité sous ses ailes"
+          },
+          "reflection": {
+            "es": "Habitar bajo el cobijo del Altísimo transforma las noches inciertas en espacios de tranquila seguridad. Dios no solo es un lugar al cual acudir, sino la presencia constante que guarda tus pensamientos y tu sueño de todo temor.",
+            "en": "Abiding under the shadow of the Most High transforms uncertain nights into spaces of quiet security. God is not just a place to go to, but the constant presence that guards your thoughts and sleep from all fear.",
+            "pt": "Habitar sob o abrigo do Altíssimo transforma as noites incertas em espaços de tranquila segurança. Deus não é apenas um lugar para ir, mas a presença constante que guarda seus pensamentos e seu sono de todo medo.",
+            "fr": "Demeurer sous l'abri du Très-Haut transforme les nuits incertaines en espaces de paisible sécurité. Dieu n'est pas seulement un lieu de secours, mais la présence constante qui garde tes pensées et ton sommeil de toute crainte."
+          }
+        },
+        {
+          "id": "agradecer_amparo",
+          "label": {
+            "es": "Agradecer su amparo",
+            "en": "Grateful for protection",
+            "pt": "Agradecer sua proteção",
+            "fr": "Reconnaître son soutien"
+          },
+          "responseTitle": {
+            "es": "La certeza de su constante cuidado",
+            "en": "The certainty of His constant care",
+            "pt": "A certeza do seu cuidado constante",
+            "fr": "La certitude de son soin constant"
+          },
+          "responseText": {
+            "es": "Terminas la jornada dando gracias por cómo el Señor guardó tus pasos y te sostuvo en cada momento de este día.",
+            "en": "You end the day giving thanks for how the Lord guarded your steps and sustained you in every moment today.",
+            "pt": "Você termina a jornada dando graças por como o Senhor guardou seus passos e o sustentou em cada momento deste dia.",
+            "fr": "Tu termines la journée en rendant grâce pour la façon dont le Seigneur a gardé tes pas et t'a soutenu à chaque instant."
+          },
+          "verses": [
+            "Salmos 121:5"
+          ],
+          "reflectionHeader": {
+            "es": "Gratitud por el amparo divino",
+            "en": "Gratitude for divine protection",
+            "pt": "Gratidão pela proteção divina",
+            "fr": "Gratitude pour le soutien divin"
+          },
+          "reflection": {
+            "es": "Reconocer el amparo de Dios al anochecer llena el alma de serena gratitud. El mismo Señor que no duerme cuidando de ti durante el día continúa siendo tu sombra protectora mientras descansas para renovar tus fuerzas.",
+            "en": "Acknowledging God's protection at dusk fills the soul with serene gratitude. The same Lord who never slumbers while watching over you during the day remains your protective shadow while you sleep to renew your strength.",
+            "pt": "Reconhecer a proteção de Deus ao anoitecer enche a alma de serena gratidão. O mesmo Senhor que não dorme cuidando de você durante o dia continua sendo sua sombra protetora enquanto você descansa para renovar suas forças.",
+            "fr": "Reconnaître le soutien de Dieu au crépuscule remplit l'âme d'une sereine gratitude. Le même Seigneur qui ne sommeille ni ne dort en veillant sur toi le jour demeure ton ombre protectrice pendant que tu te reposes."
+          }
+        },
+        {
+          "id": "descanso_fidelidad",
+          "label": {
+            "es": "Descansar en su amor",
+            "en": "Resting in His love",
+            "pt": "Descansar no seu amor",
+            "fr": "Reposer dans son amour"
+          },
+          "responseTitle": {
+            "es": "Tu alma encuentra sosiego en Él",
+            "en": "Your soul finds quietness in Him",
+            "pt": "Sua alma encontra sossego Nele",
+            "fr": "Ton âme trouve le calme en Lui"
+          },
+          "responseText": {
+            "es": "Elegiste apoyar tu esperanza en el carácter inmutable de Dios, recordando que su fidelidad es suficiente para hoy y para mañana.",
+            "en": "You chose to lean your hope on God's unchanging character, remembering that His faithfulness is enough for today and tomorrow.",
+            "pt": "Você escolheu apoiar sua esperança no caráter imutável de Deus, lembrando que a fidelidade Dele é suficiente para hoje e amanhã.",
+            "fr": "Tu as choisi d'appuyer ton espérance sur le caractère immuable de Dieu, te rappelant que sa fidélité suffit pour aujourd'hui et demain."
+          },
+          "verses": [
+            "Lamentaciones 3:24"
+          ],
+          "reflectionHeader": {
+            "es": "Fidelidad que calma la mente",
+            "en": "Faithfulness that calms the mind",
+            "pt": "Fidelidade que acalma a mente",
+            "fr": "Fidélité qui calme l'esprit"
+          },
+          "reflection": {
+            "es": "Cuando tu porción y herencia es el Señor, la noche deja de ser una pausa de incertidumbre para convertirse en un recordatorio de su bondad. Mañana habrá nuevas misericordias, pero esta noche puedes descansar seguro en su amor perfecto.",
+            "en": "When the Lord is your portion, night stops being a pause of uncertainty and becomes a reminder of His goodness. Tomorrow will bring fresh mercies, but tonight you can rest secure in His perfect love.",
+            "pt": "Quando sua porção é o Senhor, a noite deixa de ser uma pausa de incerteza para se tornar um lembrete da sua bondade. Amanhã haverá novas misericórdias, mas esta noite você pode descansar seguro no seu amor perfeito.",
+            "fr": "Lorsque le Seigneur est ton partage, la nuit cesse d'être une pause d'incertitude pour devenir un rappel de sa bonté. Demain apportera de nouvelles miséricordes, mais ce soir tu peux reposer en sécurité dans son amour parfait."
+          }
+        },
+        {
+          "id": "entregar_el_dia",
+          "label": {
+            "es": "Rendir el día",
+            "en": "Surrendering the day",
+            "pt": "Entregar o dia",
+            "fr": "Remettre la journée"
+          },
+          "responseTitle": {
+            "es": "Confiar todo en las mejores manos",
+            "en": "Entrusting everything to good hands",
+            "pt": "Confiar tudo nas melhores mãos",
+            "fr": "Tout confier entre de bonnes mains"
+          },
+          "responseText": {
+            "es": "Pusiste en las manos del Padre tanto los logros como los momentos difíciles de la jornada, confiando en su sabia providencia.",
+            "en": "You placed both the achievements and hard moments of the day in the Father's hands, trusting His wise providence.",
+            "pt": "Você colocou nas mãos do Pai tanto as conquistas quanto os momentos difíceis do dia, confiando em sua sábia providência.",
+            "fr": "Tu as remis entre les mains du Père tant les réussites que les moments difficiles de la journée, te confiant en sa providence."
+          },
+          "verses": [
+            "1 Pedro 5:7"
+          ],
+          "reflectionHeader": {
+            "es": "Manos eternas que sostienen la noche",
+            "en": "Eternal hands holding the night",
+            "pt": "Mãos eternas que sustentam a noite",
+            "fr": "Des mains éternelles portent la nuit"
+          },
+          "reflection": {
+            "es": "Descargar sobre Dios cada pensamiento y afán es un acto de profunda humildad y confianza. Al cerrar este día, recuerda que Él cuida de ti con amor personal y detallado; puedes soltar el control y dejar el mañana bajo su potestad.",
+            "en": "Casting every thought and worry upon God is an act of deep humility and trust. As you close this day, remember He cares for you with personal, detailed love; you can release control and leave tomorrow under His authority.",
+            "pt": "Lançar sobre Deus cada pensamento e preocupação é um ato de profunda humildade e confiança. Ao fechar este dia, lembre-se de que Ele cuida de você com amor pessoal e detalhado; você pode soltar o controle e deixar o amanhã sob o poder Dele.",
+            "fr": "Déposer sur Dieu chaque pensée et souci est un acte de profonde humilité et de confiance. En fermant cette journée, rappelle-toi qu'Il prend soin de toi avec amour; tu peux lâcher prise et remettre demain entre ses mains."
+          }
+        },
+        {
+          "id": "silencio_restaurador",
+          "label": {
+            "es": "Paz en el silencio",
+            "en": "Peace in silence",
+            "pt": "Paz no silêncio",
+            "fr": "Paix dans le silence"
+          },
+          "responseTitle": {
+            "es": "La calma que renueva tus fuerzas",
+            "en": "The calm that renews your strength",
+            "pt": "A calma que renova suas forças",
+            "fr": "Le calme qui renouvelle tes forces"
+          },
+          "responseText": {
+            "es": "Buscaste un tiempo de quietud interior para escuchar el susurro de la presencia de Dios antes de reclinar tu cabeza.",
+            "en": "You sought a time of inner quietness to listen to the whisper of God's presence before laying your head down.",
+            "pt": "Você buscou um tempo de quietude interior para ouvir o sussurro da presença de Deus antes de encostar a cabeça.",
+            "fr": "Tu as cherché un moment de calme intérieur pour écouter le murmure de la présence de Dieu avant de te coucher."
+          },
+          "verses": [
+            "Salmos 62:1"
+          ],
+          "reflectionHeader": {
+            "es": "Silencio suave que trae sanidad",
+            "en": "Gentle silence bringing healing",
+            "pt": "Silêncio suave que traz cura",
+            "fr": "Douce quiétude qui guérit"
+          },
+          "reflection": {
+            "es": "En reposar silenciosamente en Dios reside una fortaleza silenciosa y profunda. Al apagar las voces del mundo exterior, la tranquilidad de su Espíritu ministra paz a tu alma y prepara tu corazón para despertar en victoria.",
+            "en": "In quietly resting in God lies a silent and deep strength. As you turn off the noise of the outside world, the stillness of His Spirit ministers peace to your soul and prepares your heart to awake in victory.",
+            "pt": "Em repousar silenciosamente em Deus reside uma força silenciosa e profunda. Ao desligar os ruídos do mundo exterior, a tranquilidade do Espírito Dele ministra paz à sua alma e prepara seu coração para acordar em vitória.",
+            "fr": "Dans le repos silencieux en Dieu réside une force paisible et profonde. En faisant taire les bruits du monde extérieur, la quiétude de son Esprit apporte la paix à ton âme et prépare ton cœur à s'éveiller dans la victoire."
           }
         }
       ]
