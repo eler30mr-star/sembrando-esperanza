@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -21388,6 +21388,236 @@
             "en": "In quietly resting in God lies a silent and deep strength. As you turn off the noise of the outside world, the stillness of His Spirit ministers peace to your soul and prepares your heart to awake in victory.",
             "pt": "Em repousar silenciosamente em Deus reside uma força silenciosa e profunda. Ao desligar os ruídos do mundo exterior, a tranquilidade do Espírito Dele ministra paz à sua alma e prepara seu coração para acordar em vitória.",
             "fr": "Dans le repos silencieux en Dieu réside une force paisible et profonde. En faisant taire les bruits du monde extérieur, la quiétude de son Esprit apporte la paix à ton âme et prépare ton cœur à s'éveiller dans la victoire."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué forma abriste hoy espacio para la presencia de Dios en tus actividades?",
+        "en": "How did you make room for God's presence in your activities today?",
+        "pt": "De que forma você abriu espaço para a presença de Deus nas suas atividades hoje?",
+        "fr": "De quelle manière as-tu fait de la place à Dieu dans tes activités aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "pausas_de_oracion",
+          "label": {
+            "es": "Pausas de oración",
+            "en": "Prayer pauses",
+            "pt": "Pausas de oração",
+            "fr": "Pauses de prière"
+          },
+          "responseTitle": {
+            "es": "Buscar a Dios en la rutina",
+            "en": "Seeking God in routine",
+            "pt": "Buscar a Deus na rotina",
+            "fr": "Chercher Dieu au quotidien"
+          },
+          "responseText": {
+            "es": "Hacer pequeñas pausas durante la jornada te ayuda a recordar que Dios está presente en cada detalle.",
+            "en": "Taking small pauses during the day helps you remember that God is present in every detail.",
+            "pt": "Fazer pequenas pausas durante o dia ajuda você a lembrar que Deus está presente em cada detalhe.",
+            "fr": "Faire de courtes pauses durant la journée vous aide à vous rappeler que Dieu est présent à chaque instant."
+          },
+          "verses": [
+            "Salmos 55:17"
+          ],
+          "reflectionHeader": {
+            "es": "Permanecer en sintonía",
+            "en": "Staying in tune",
+            "pt": "Permanecer em sintonia",
+            "fr": "Rester à l'écoute"
+          },
+          "reflection": {
+            "es": "Al detener tu ritmo por unos instantes, permites que la paz divina renueve tu mente y enfoque tus prioridades.",
+            "en": "By stopping your pace for a few moments, you allow divine peace to renew your mind and focus your priorities.",
+            "pt": "Ao desacelerar por alguns instantes, você permite que a paz divina renove sua mente e foque suas prioridades.",
+            "fr": "En arrêtant votre rythme un instant, vous permettez à la paix divine de renouveler votre esprit et de recentrer vos priorités."
+          }
+        },
+        {
+          "id": "servicio_desinteresado",
+          "label": {
+            "es": "Servir con amor",
+            "en": "Serving with love",
+            "pt": "Servir com amor",
+            "fr": "Servir avec amour"
+          },
+          "responseTitle": {
+            "es": "Manos que reflejan fe",
+            "en": "Hands reflecting faith",
+            "pt": "Mãos que refletem fé",
+            "fr": "Des mains reflétant la foi"
+          },
+          "responseText": {
+            "es": "Dedicar tiempo y esfuerzo para apoyar a los demás transforma las tareas cotidianas en actos de adoración.",
+            "en": "Dedicating time and effort to support others turns daily tasks into acts of worship.",
+            "pt": "Dedicar tempo e esforço para apoiar os outros transforma as tarefas diárias em atos de adoração.",
+            "fr": "Consacrer du temps et des efforts pour soutenir les autres transforme les tâches quotidiennes en actes d'adoration."
+          },
+          "verses": [
+            "Colosenses 3:23"
+          ],
+          "reflectionHeader": {
+            "es": "El valor del servicio",
+            "en": "The value of service",
+            "pt": "O valor do serviço",
+            "fr": "La valeur du service"
+          },
+          "reflection": {
+            "es": "Todo trabajo realizado con entrega y amor cobra un sentido eterno cuando se ofrece de corazón al Señor.",
+            "en": "Any work done with dedication and love gains eternal meaning when offered from the heart to the Lord.",
+            "pt": "Todo trabalho feito com dedicação e amor ganha um sentido eterno quando é oferecido de coração ao Senhor.",
+            "fr": "Tout travail accompli avec dévouement et amour prend un sens éternel lorsqu'il est offert de cœur au Seigneur."
+          }
+        },
+        {
+          "id": "mirada_de_gratitud",
+          "label": {
+            "es": "Reconocer su mano",
+            "en": "Recognizing his hand",
+            "pt": "Reconhecer sua mão",
+            "fr": "Reconnaître sa main"
+          },
+          "responseTitle": {
+            "es": "Ver las bendiciones",
+            "en": "Seeing the blessings",
+            "pt": "Ver as bênçãos",
+            "fr": "Voir les bénédictions"
+          },
+          "responseText": {
+            "es": "Notar la intervención de Dios en las cosas sencillas llena el corazón de gratitud y serenidad.",
+            "en": "Noticing God's intervention in simple things fills the heart with gratitude and serenity.",
+            "pt": "Notar a intervenção de Deus nas coisas simples enche o coração de gratidão e serenidade.",
+            "fr": "Remarquer l'intervention de Dieu dans les choses simples remplit le cœur de gratitude et de sérénité."
+          },
+          "verses": [
+            "1 Tesalonicenses 5:18"
+          ],
+          "reflectionHeader": {
+            "es": "Ojos atentos al bien",
+            "en": "Eyes attentive to good",
+            "pt": "Olhos atentos ao bem",
+            "fr": "Yeux attentifs au bien"
+          },
+          "reflection": {
+            "es": "Dar gracias por lo cotidiano abre las puertas para percibir la constante fidelidad del Creador en tu vida.",
+            "en": "Giving thanks for the everyday opens the doors to perceiving the Creator's constant faithfulness in your life.",
+            "pt": "Dar graças pelo cotidiano abre as portas para perceber a constante fidelidade do Criador em sua vida.",
+            "fr": "Rendre grâce pour le quotidien ouvre les portes pour percevoir la fidélité constante du Créateur dans votre vie."
+          }
+        },
+        {
+          "id": "prudencia_en_acciones",
+          "label": {
+            "es": "Actuar con prudencia",
+            "en": "Acting prudently",
+            "pt": "Agir com prudência",
+            "fr": "Agir avec prudence"
+          },
+          "responseTitle": {
+            "es": "Sabiduría cotidiana",
+            "en": "Everyday wisdom",
+            "pt": "Sabedoria cotidiana",
+            "fr": "Sagesse quotidienne"
+          },
+          "responseText": {
+            "es": "Buscar la dirección divina antes de reaccionar te ayuda a responder con madurez y templanza.",
+            "en": "Seeking divine direction before reacting helps you respond with maturity and self-control.",
+            "pt": "Buscar a direção divina antes de reagir ajuda você a responder com maturidade e temperança.",
+            "fr": "Chercher la direction divine avant de réagir vous aide à répondre avec maturité et maîtrise de soi."
+          },
+          "verses": [
+            "Santiago 1:5"
+          ],
+          "reflectionHeader": {
+            "es": "Guiados por la sabiduría",
+            "en": "Guided by wisdom",
+            "pt": "Guiados pela sabedoria",
+            "fr": "Guidés par la sagesse"
+          },
+          "reflection": {
+            "es": "Pedir sabiduría a Dios en las decisiones diarias te libera de impulsos apresurados y te brinda firmeza.",
+            "en": "Asking God for wisdom in daily decisions frees you from hasty impulses and brings you steadfastness.",
+            "pt": "Pedir sabedoria a Deus nas decisões diárias liberta você de impulsos apressados e traz firmeza.",
+            "fr": "Demander la sagesse à Dieu dans vos choix quotidiens vous libère des impulsions hâtives et vous donne de la fermeté."
+          }
+        },
+        {
+          "id": "ambiente_de_armonia",
+          "label": {
+            "es": "Cultivar la concordia",
+            "en": "Cultivating harmony",
+            "pt": "Cultivar a concórdia",
+            "fr": "Cultiver l'harmonie"
+          },
+          "responseTitle": {
+            "es": "Fomentar un buen clima",
+            "en": "Fostering a good atmosphere",
+            "pt": "Promover um bom clima",
+            "fr": "Favoriser un bon climat"
+          },
+          "responseText": {
+            "es": "Procurar un ambiente sereno y respetuoso refleja la presencia trasformadora del Espíritu Santo.",
+            "en": "Striving for a serene and respectful environment reflects the transforming presence of the Holy Spirit.",
+            "pt": "Buscar um ambiente sereno e respeitoso reflete a presença transformadora do Espírito Santo.",
+            "fr": "Rechercher un environnement serein et respectueux reflète la présence transformatrice du Saint-Esprit."
+          },
+          "verses": [
+            "Romanos 14:19"
+          ],
+          "reflectionHeader": {
+            "es": "Constructores de paz",
+            "en": "Builders of peace",
+            "pt": "Construtores de paz",
+            "fr": "Bâtisseurs de paix"
+          },
+          "reflection": {
+            "es": "Donde hay disposición para edificar y comprender, el amor de Dios florece y bendice a todos alrededor.",
+            "en": "Where there is a willingness to build up and understand, God's love flourishes and blesses everyone around.",
+            "pt": "Onde há disposição para edificar e compreender, o amor de Deus floresce e abençoa a todos ao redor.",
+            "fr": "Là où existe une volonté d'édifier et de comprendre, l'amour de Dieu s'épanouit et bénit chacun autour de vous."
+          }
+        },
+        {
+          "id": "descanso_en_confianza",
+          "label": {
+            "es": "Soltar el cansancio",
+            "en": "Releasing weariness",
+            "pt": "Entregar o cansaço",
+            "fr": "Déposer la fatigue"
+          },
+          "responseTitle": {
+            "es": "Encomendar la jornada",
+            "en": "Entrusting the day",
+            "pt": "Entregar a jornada",
+            "fr": "Confier la journée"
+          },
+          "responseText": {
+            "es": "Entregar tus esfuerzos del día al Señor te permite descansar con la convicción de que Él cuida de ti.",
+            "en": "Entrusting your day's efforts to the Lord allows you to rest with the conviction that He cares for you.",
+            "pt": "Entregar os esforços do seu dia ao Senhor permite descansar com a convicção de que Ele cuida de você.",
+            "fr": "Confier vos efforts de la journée au Seigneur vous permet de vous reposer avec la certitude qu'Il prend soin de vous."
+          },
+          "verses": [
+            "Salmos 127:2"
+          ],
+          "reflectionHeader": {
+            "es": "Reposo bendecido",
+            "en": "Blessed rest",
+            "pt": "Repouso abençoado",
+            "fr": "Repos béni"
+          },
+          "reflection": {
+            "es": "Al concluir tus labores, reconoce que tu valor no reside en la productividad, sino en su gracia incondicional.",
+            "en": "As you finish your labors, recognize that your worth does not lie in productivity, but in His unconditional grace.",
+            "pt": "Ao concluir seus afazeres, reconheça que seu valor não reside na produtividade, mas na graça incondicional dEle.",
+            "fr": "En terminant vos travaux, reconnaissez que votre valeur ne réside pas dans la productivité, mais dans sa grâce inconditionnelle."
           }
         }
       ]
