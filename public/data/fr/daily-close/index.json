@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -21618,6 +21618,236 @@
             "en": "As you finish your labors, recognize that your worth does not lie in productivity, but in His unconditional grace.",
             "pt": "Ao concluir seus afazeres, reconheça que seu valor não reside na produtividade, mas na graça incondicional dEle.",
             "fr": "En terminant vos travaux, reconnaissez que votre valeur ne réside pas dans la productivité, mais dans sa grâce inconditionnelle."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera reconociste hoy la soberanía de Dios en los imprevistos del día?",
+        "en": "How did you recognize God's sovereignty in today's unexpected moments?",
+        "pt": "De que maneira você reconheceu hoje a soberania de Deus nos imprevistos?",
+        "fr": "Comment as-tu reconnu aujourd'hui la souveraineté de Dieu dans l'imprévu ?"
+      },
+      "options": [
+        {
+          "id": "aceptar_cambios",
+          "label": {
+            "es": "Aceptar cambios",
+            "en": "Accepting changes",
+            "pt": "Aceitar mudanças",
+            "fr": "Accepter le changement"
+          },
+          "responseTitle": {
+            "es": "Dios gobierna tus planes",
+            "en": "God rules over your plans",
+            "pt": "Deus governa os seus planos",
+            "fr": "Dieu dirige tes projets"
+          },
+          "responseText": {
+            "es": "Cuando los planes cambian repentinamente, recordar que Dios sostiene el rumbo trae una serenidad profunda.",
+            "en": "When plans shift suddenly, remembering that God holds the course brings profound serenity.",
+            "pt": "Quando os planos mudam de repente, lembrar que Deus sustenta o rumo traz uma serenidade profunda.",
+            "fr": "Quand les plans changent soudainement, se rappeler que Dieu tient la barre apporte une profonde sérénité."
+          },
+          "verses": [
+            "Proverbios 19:21"
+          ],
+          "reflectionHeader": {
+            "es": "Soltar el control para recibir su paz",
+            "en": "Release control to receive His peace",
+            "pt": "Soltar o controle para receber sua paz",
+            "fr": "Lâcher prise pour recevoir sa paix"
+          },
+          "reflection": {
+            "es": "Nuestros horarios y agendas son frágiles, pero la voluntad del Señor permanece inamovible. Al cerrar el día, entrega a Dios todo ajuste inesperado y confía en que Él ordenó cada momento para tu bien.",
+            "en": "Our schedules and agendas are fragile, but the Lord's will remains unshakable. As the day ends, hand over every unexpected shift to God and trust that He ordered each moment for your good.",
+            "pt": "Nossos horários e agendas são frágeis, mas a vontade do Senhor permanece inabalável. Ao fechar o dia, entregue a Deus cada ajuste inesperado e confie que Ele ordenou cada momento para o seu bem.",
+            "fr": "Nos agendas et nos projets sont fragiles, mais la volonté du Seigneur demeure inébranlable. En fin de journée, remets à Dieu chaque changement imprévu et fais confiance au soin qu'il prend de toi."
+          }
+        },
+        {
+          "id": "calma_en_retrasos",
+          "label": {
+            "es": "Calma en retrasos",
+            "en": "Calm in delays",
+            "pt": "Calma nos atrasos",
+            "fr": "Calme dans les retards"
+          },
+          "responseTitle": {
+            "es": "Paz en medio de la espera",
+            "en": "Peace in the midst of waiting",
+            "pt": "Paz no meio da espera",
+            "fr": "Paix au cœur de l'attente"
+          },
+          "responseText": {
+            "es": "Elegir no desesperar ante las demoras demuestra que tu confianza está puesta en los tiempos de Dios.",
+            "en": "Choosing not to despair during delays shows that your trust is rooted in God's perfect timing.",
+            "pt": "Escolher não desesperar diante dos atrasos demonstra que sua confiança está no tempo perfeito de Deus.",
+            "fr": "Choisir de ne pas s'inquiéter face aux retards montre que ta confiance repose sur le temps parfait de Dieu."
+          },
+          "verses": [
+            "Salmos 27:14"
+          ],
+          "reflectionHeader": {
+            "es": "La paciencia que fortalece el alma",
+            "en": "Patience that strengthens the soul",
+            "pt": "A paciência que fortalece a alma",
+            "fr": "La patience qui fortifie l'âme"
+          },
+          "reflection": {
+            "es": "Las pausas involuntarias del día suelen ser altares donde aprendemos a cultivar la paciencia. Agradece a Dios por proteger tu corazón de la prisa y por enseñarte a esperar en Él con quietud.",
+            "en": "Unplanned pauses in our day are often altars where we learn to cultivate patience. Thank God for guarding your heart against hurry and teaching you to wait on Him in quietness.",
+            "pt": "As pausas involuntárias do dia costumam ser altares onde aprendemos a cultivar a paciência. Agradeça a Deus por proteger seu coração da pressa e por ensinar você a esperar Nele com quietude.",
+            "fr": "Les temps d'arrêt involontaires de la journée sont souvent des lieux où nous apprenons la patience. Remercie Dieu de préserver ton cœur de la hâte et de t'apprendre à l'attendre dans le calme."
+          }
+        },
+        {
+          "id": "confiar_planes",
+          "label": {
+            "es": "Confiar sus planes",
+            "en": "Trusting His plans",
+            "pt": "Confiar nos planos",
+            "fr": "Confier ses projets"
+          },
+          "responseTitle": {
+            "es": "Sus caminos son más altos",
+            "en": "His ways are higher",
+            "pt": "Os caminhos Dele são maiores",
+            "fr": "Ses voies sont plus hautes"
+          },
+          "responseText": {
+            "es": "Reconocer que Dios ve el panorama completo te permite soltar la frustración ante lo no planeado.",
+            "en": "Recognizing that God sees the complete picture enables you to let go of frustration over unplanned turns.",
+            "pt": "Reconhecer que Deus vê o quadro completo permite que você solte a frustração diante do inesperado.",
+            "fr": "Reconnaître que Dieu voit l'ensemble de la situation te permet de lâcher la frustration face aux imprévus."
+          },
+          "verses": [
+            "Isaías 55:9"
+          ],
+          "reflectionHeader": {
+            "es": "Descansar en la sabiduría divina",
+            "en": "Resting in divine wisdom",
+            "pt": "Descansar na sabedoria divina",
+            "fr": "Reposer dans la sagesse divine"
+          },
+          "reflection": {
+            "es": "Aunque no comprendamos cada giro de la jornada, Dios dirige nuestros pasos con un propósito de amor. Descansa esta noche sabiendo que tu vida está cuidada por un Padre infinito en sabiduría.",
+            "en": "Even when we don't understand every turn of the journey, God directs our steps with loving purpose. Rest tonight knowing your life is held by a Father infinite in wisdom.",
+            "pt": "Mesmo que não compreendamos cada volta da jornada, Deus dirige nossos passos com um propósito de amor. Descanse esta noite sabendo que sua vida está sob os cuidados de um Pai infinito em sabedoria.",
+            "fr": "Même si nous ne comprenons pas chaque détour de notre chemin, Dieu guide nos pas avec amour. Repose-toi ce soir en sachant que ta vie est entre les mains d'un Père à la sagesse infinie."
+          }
+        },
+        {
+          "id": "responder_con_bien",
+          "label": {
+            "es": "Responder con bien",
+            "en": "Responding with good",
+            "pt": "Responder com o bem",
+            "fr": "Répondre par le bien"
+          },
+          "responseTitle": {
+            "es": "Vencer el mal con el bien",
+            "en": "Overcome evil with good",
+            "pt": "Vencer o mal com o bem",
+            "fr": "Vaincre le mal par le bien"
+          },
+          "responseText": {
+            "es": "Responder con gracia y cortesía ante una interrupción o roce renueva la paz de tu entorno.",
+            "en": "Responding with grace and kindness to friction or interruptions restores peace to your environment.",
+            "pt": "Responder com graça e gentileza diante de uma interrupção ou atrito renova a paz ao seu redor.",
+            "fr": "Répondre avec grâce et douceur face aux frictions ou aux interruptions restaure la paix autour de toi."
+          },
+          "verses": [
+            "Romanos 12:21"
+          ],
+          "reflectionHeader": {
+            "es": "Transformar contratiempos en amor",
+            "en": "Transforming setbacks into love",
+            "pt": "Transformar contratempos em amor",
+            "fr": "Transformer les imprévus en amour"
+          },
+          "reflection": {
+            "es": "Cada interrupción en nuestro día puede convertirse en una oportunidad para reflejar el carácter de Cristo. Al acostarte, agradece por haber sido testimonio de gracia en medio de las tensiones cotidianas.",
+            "en": "Every interruption in our day can become an opportunity to reflect Christ's character. As you go to bed, give thanks for having been a witness of grace amidst daily tensions.",
+            "pt": "Cada interrupção em nosso dia pode se tornar uma oportunidade para refletir o caráter de Cristo. Ao se deitar, agradeça por ter sido testemunho de graça em meio às tensões cotidianas.",
+            "fr": "Chaque interruption de notre journée peut devenir une occasion de refléter le caractère du Christ. En te couchant, remercie Dieu d'avoir pu témoigner de sa grâce au milieu des tensions du jour."
+          }
+        },
+        {
+          "id": "aprender_humildemente",
+          "label": {
+            "es": "Aprender humildemente",
+            "en": "Learn with humility",
+            "pt": "Aprender com humildade",
+            "fr": "Apprendre humblement"
+          },
+          "responseTitle": {
+            "es": "Dios guía a los humildes",
+            "en": "God guides the humble",
+            "pt": "Deus guia os humildes",
+            "fr": "Dieu guide les humbles"
+          },
+          "responseText": {
+            "es": "Aceptar una corrección o un desvío como lección de vida muestra un corazón moldeable ante Dios.",
+            "en": "Accepting correction or a detour as a life lesson demonstrates a heart teachable before God.",
+            "pt": "Aceitar uma correção ou um desvio como lição de vida mostra um coração moldável diante de Deus.",
+            "fr": "Accepter un détour ou un conseil comme une leçon de vie montre un cœur enseignable devant Dieu."
+          },
+          "verses": [
+            "Salmos 25:9"
+          ],
+          "reflectionHeader": {
+            "es": "Un corazón dispuesto a aprender",
+            "en": "A heart willing to learn",
+            "pt": "Um coração disposto a aprender",
+            "fr": "Un cœur disposé à apprendre"
+          },
+          "reflection": {
+            "es": "Dios utiliza con frecuencia las circunstancias inesperadas para enseñar virtudes que no habríamos buscado por nuestra cuenta. Descanse en la certeza de que su enseñanza constante siempre nos perfecciona.",
+            "en": "God often uses unexpected moments to teach virtues we wouldn't have sought on our own. Rest in the certainty that His faithful instruction is refining your spirit daily.",
+            "pt": "Deus frequentemente usa circunstâncias inesperadas para ensinar virtudes que não teríamos buscado por conta própria. Descanse na certeza de que seu ensino constante sempre nos aperfeiçoa.",
+            "fr": "Dieu utilise souvent les imprévus pour nous enseigner des vertus que nous n'aurions pas cherchées seuls. Repose-toi avec la certitude que son enseignement fidèle façonne ton cœur."
+          }
+        },
+        {
+          "id": "alabar_en_todo",
+          "label": {
+            "es": "Alabar en todo tiempo",
+            "en": "Praise at all times",
+            "pt": "Louvar em todo tempo",
+            "fr": "Louer en tout temps"
+          },
+          "responseTitle": {
+            "es": "Una alabanza constante",
+            "en": "A constant praise",
+            "pt": "Um louvor constante",
+            "fr": "Une louange constante"
+          },
+          "responseText": {
+            "es": "Mantener una actitud de alabanza sin importar las circunstancias disipa cualquier desánimo.",
+            "en": "Maintaining an attitude of praise regardless of circumstances dispels all discouragement.",
+            "pt": "Manter uma atitude de louvor independentemente das circunstâncias dissipa todo desânimo.",
+            "fr": "Garder une attitude de louange quelles que soient les circonstances chasse tout découragement."
+          },
+          "verses": [
+            "Salmos 34:1"
+          ],
+          "reflectionHeader": {
+            "es": "Gratitud en cualquier circunstancia",
+            "en": "Gratitude in any circumstance",
+            "pt": "Gratidão em qualquer circunstância",
+            "fr": "Gratitude en toute circonstance"
+          },
+          "reflection": {
+            "es": "La verdadera paz nace cuando la alabanza no depende de lo que sucede a nuestro alrededor, sino de quién es Dios. Termina tu jornada bendiciendo su nombre por su presencia constante en todo instante.",
+            "en": "True peace is born when our praise is anchored not in our surroundings, but in who God is. Conclude your day blessing His name for His constant presence through every moment.",
+            "pt": "A verdadeira paz nasce quando o louvor não depende do que acontece ao nosso redor, mas de quem Deus é. Termine seu dia bendizendo o Seu nome por Sua presença constante em todos os momentos.",
+            "fr": "La vraie paix naît lorsque la louange ne dépend pas des circonstances, mais de qui est Dieu. Termine ta journée en bénissant son nom pour sa présence constante à chaque instant."
           }
         }
       ]
