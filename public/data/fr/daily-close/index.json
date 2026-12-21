@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -21848,6 +21848,236 @@
             "en": "True peace is born when our praise is anchored not in our surroundings, but in who God is. Conclude your day blessing His name for His constant presence through every moment.",
             "pt": "A verdadeira paz nasce quando o louvor não depende do que acontece ao nosso redor, mas de quem Deus é. Termine seu dia bendizendo o Seu nome por Sua presença constante em todos os momentos.",
             "fr": "La vraie paix naît lorsque la louange ne dépend pas des circonstances, mais de qui est Dieu. Termine ta journée en bénissant son nom pour sa présence constante à chaque instant."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿Cómo cultivaste hoy la mansedumbre y la bondad en tus interacciones?",
+        "en": "How did you cultivate gentleness and kindness in your interactions today?",
+        "pt": "Como você cultivou hoje a mansidão e a bondade em suas interações?",
+        "fr": "Comment as-tu cultivé aujourd'hui la douceur et la bonté dans tes interactions ?"
+      },
+      "options": [
+        {
+          "id": "gentleness_response",
+          "label": {
+            "es": "Responder con dulzura",
+            "en": "Gentle response",
+            "pt": "Resposta doce",
+            "fr": "Réponse douce"
+          },
+          "responseTitle": {
+            "es": "El poder de la suavidad",
+            "en": "The power of softness",
+            "pt": "O poder da suavidade",
+            "fr": "Le pouvoir de la douceur"
+          },
+          "responseText": {
+            "es": "Hoy elegiste apagar el fuego de la confrontación con una palabra amable.",
+            "en": "Today you chose to put out the fire of confrontation with a kind word.",
+            "pt": "Hoje você escolheu apagar o fogo do confronto com uma palavra amável.",
+            "fr": "Aujourd'hui, tu as choisi d'éteindre le feu de la confrontation avec une parole aimable."
+          },
+          "verses": [
+            "Proverbios 15:1"
+          ],
+          "reflectionHeader": {
+            "es": "Fuerza en la calma",
+            "en": "Strength in calmness",
+            "pt": "Força na calma",
+            "fr": "Force dans le calme"
+          },
+          "reflection": {
+            "es": "La mansedumbre no es debilidad, sino el control bajo el poder de Dios. Al responder con suavidad, permites que el Espíritu Santo hable a través de ti, transformando un conflicto potencial en una oportunidad de gracia.",
+            "en": "Gentleness is not weakness, but control under God's power. By responding softly, you allow the Holy Spirit to speak through you, transforming a potential conflict into an opportunity for grace.",
+            "pt": "A mansidão não é fraqueza, mas controle sob o poder de Deus. Ao responder com suavidade, você permite que o Espírito Santo fale através de você, transformando um conflito potencial em uma oportunidade de graça.",
+            "fr": "La douceur n'est pas de la faiblesse, mais une maîtrise sous le pouvoir de Dieu. En répondant avec douceur, tu laisses le Saint-Esprit parler à travers toi, transformant un conflit potentiel en une occasion de grâce."
+          }
+        },
+        {
+          "id": "patience_with_others",
+          "label": {
+            "es": "Tener paciencia",
+            "en": "Being patient",
+            "pt": "Ter paciência",
+            "fr": "Être patient"
+          },
+          "responseTitle": {
+            "es": "Soportar en amor",
+            "en": "Forbearing in love",
+            "pt": "Suportar em amor",
+            "fr": "Supporter en amour"
+          },
+          "responseText": {
+            "es": "Has mostrado paciencia ante las faltas de quienes te rodean hoy.",
+            "en": "You have shown patience toward the faults of those around you today.",
+            "pt": "Você mostrou paciência diante das falhas daqueles ao seu redor hoje.",
+            "fr": "Tu as fait preuve de patience face aux fautes de ton entourage aujourd'hui."
+          },
+          "verses": [
+            "Efesios 4:2"
+          ],
+          "reflectionHeader": {
+            "es": "Un reflejo de Cristo",
+            "en": "A reflection of Christ",
+            "pt": "Um reflexo de Cristo",
+            "fr": "Un reflet du Christ"
+          },
+          "reflection": {
+            "es": "Dios es paciente con nosotros cada día. Cuando decides ser paciente con el proceso de otros, estás reflejando el carácter de Jesús. Esa paciencia es una semilla que dará frutos de paz en tus relaciones.",
+            "en": "God is patient with us every day. When you decide to be patient with others' processes, you are reflecting Jesus' character. That patience is a seed that will bear fruit of peace in your relationships.",
+            "pt": "Deus é paciente conosco todos os dias. Quando você decide ser paciente com o processo dos outros, está refletindo o caráter de Jesus. Essa paciência é uma semente que dará frutos de paz em seus relacionamentos.",
+            "fr": "Dieu est patient avec nous chaque jour. Lorsque tu décides d'être patient avec le cheminement des autres, tu reflètes le caractère de Jésus. Cette patience est une semence qui portera des fruits de paix dans tes relations."
+          }
+        },
+        {
+          "id": "hidden_kindness",
+          "label": {
+            "es": "Bondad discreta",
+            "en": "Quiet kindness",
+            "pt": "Bondade discreta",
+            "fr": "Bonté discrète"
+          },
+          "responseTitle": {
+            "es": "Sembrar en lo secreto",
+            "en": "Sowing in secret",
+            "pt": "Semear em segredo",
+            "fr": "Semer dans le secret"
+          },
+          "responseText": {
+            "es": "Realizaste un acto de bondad sin buscar reconocimiento humano.",
+            "en": "You performed an act of kindness without seeking human recognition.",
+            "pt": "Você realizou um ato de bondade sem buscar reconhecimento humano.",
+            "fr": "Tu as accompli un acte de bonté sans chercher de reconnaissance humaine."
+          },
+          "verses": [
+            "Mateo 6:3"
+          ],
+          "reflectionHeader": {
+            "es": "Visto por el Padre",
+            "en": "Seen by the Father",
+            "pt": "Visto pelo Pai",
+            "fr": "Vu par le Père"
+          },
+          "reflection": {
+            "es": "La bondad más pura es la que se hace por amor a Dios y al prójimo, no para ser vistos. Tu Padre, que ve en lo secreto, se regocija en la sinceridad de tu corazón y en tu deseo de bendecir genuinamente.",
+            "en": "The purest kindness is that done for the love of God and neighbor, not to be seen. Your Father, who sees in secret, rejoices in the sincerity of your heart and your desire to genuinely bless.",
+            "pt": "A bondade mais pura é aquela feita por amor a Deus e ao próximo, não para ser vista. Seu Pai, que vê em segredo, se alegra na sinceridade do seu coração e no seu desejo de abençoar genuinamente.",
+            "fr": "La bonté la plus pure est celle que l'on fait par amour pour Dieu et pour son prochain, et non pour être vu. Ton Père, qui voit dans le secret, se réjouit de la sincérité de ton cœur et de ton désir de bénir sincèrement."
+          }
+        },
+        {
+          "id": "active_listening",
+          "label": {
+            "es": "Escuchar de verdad",
+            "en": "Listen deeply",
+            "pt": "Ouvir de verdade",
+            "fr": "Écouter vraiment"
+          },
+          "responseTitle": {
+            "es": "El regalo de la escucha",
+            "en": "The gift of listening",
+            "pt": "O presente da escuta",
+            "fr": "Le cadeau de l'écoute"
+          },
+          "responseText": {
+            "es": "Hoy priorizaste entender a los demás antes que ser escuchado.",
+            "en": "Today you prioritized understanding others over being heard.",
+            "pt": "Hoje você priorizou entender os outros antes de ser ouvido.",
+            "fr": "Aujourd'hui, tu as donné la priorité à la compréhension des autres plutôt qu'au fait d'être entendu."
+          },
+          "verses": [
+            "Santiago 1:19"
+          ],
+          "reflectionHeader": {
+            "es": "Un acto de humildad",
+            "en": "An act of humility",
+            "pt": "Um ato de humildade",
+            "fr": "Un acte d'humilité"
+          },
+          "reflection": {
+            "es": "Escuchar con atención es una forma profunda de mostrar amor. Al ser 'pronto para oír', demuestras que valoras la imagen de Dios en los demás. Es un gesto de humildad que abre puertas a la sanidad y la comunión.",
+            "en": "Listening attentively is a profound way to show love. By being 'quick to hear', you show that you value God's image in others. It is a gesture of humility that opens doors to healing and fellowship.",
+            "pt": "Ouvir com atenção é uma forma profunda de mostrar amor. Ao ser 'pronto para ouvir', você demonstra que valoriza a imagem de Deus nos outros. É um gesto de humildade que abre portas para a cura e a comunhão.",
+            "fr": "Écouter attentivement est une manière profonde de montrer son amour. En étant 'prompt à écouter', tu montres que tu valorises l'image de Dieu chez les autres. C'est un geste d'humilité qui ouvre des portes à la guérison et à la communion."
+          }
+        },
+        {
+          "id": "service_heart",
+          "label": {
+            "es": "Servir al prójimo",
+            "en": "Serve others",
+            "pt": "Servir ao próximo",
+            "fr": "Servir autrui"
+          },
+          "responseTitle": {
+            "es": "Manos que bendicen",
+            "en": "Hands that bless",
+            "pt": "Mãos que abençoam",
+            "fr": "Des mains qui bénissent"
+          },
+          "responseText": {
+            "es": "Ayudaste activamente a alguien, aliviando su carga este día.",
+            "en": "You actively helped someone, easing their burden today.",
+            "pt": "Você ajudou ativamente alguém, aliviando sua carga neste dia.",
+            "fr": "Tu as activement aidé quelqu'un, allégeant son fardeau aujourd'hui."
+          },
+          "verses": [
+            "Gálatas 6:2"
+          ],
+          "reflectionHeader": {
+            "es": "Amor en movimiento",
+            "en": "Love in motion",
+            "pt": "Amor em movimento",
+            "fr": "L'amour en mouvement"
+          },
+          "reflection": {
+            "es": "Servir es el lenguaje del Reino. Al llevar las cargas de otros, cumples la ley de Cristo. Cada pequeño gesto de servicio es una caricia de Dios para el corazón que lo recibe, recordándole que no está solo.",
+            "en": "Serving is the language of the Kingdom. By bearing the burdens of others, you fulfill the law of Christ. Every small gesture of service is a touch from God to the heart that receives it, reminding them they are not alone.",
+            "pt": "Servir é a linguagem do Reino. Ao carregar os fardos dos outros, você cumpre a lei de Cristo. Cada pequeno gesto de serviço é um carinho de Deus para o coração que o recebe, lembrando-o de que não está sozinho.",
+            "fr": "Servir est la langue du Royaume. En portant les fardeaux des autres, tu accomplis la loi du Christ. Chaque petit geste de service est une caresse de Dieu pour le cœur qui le reçoit, lui rappelant qu'il n'est pas seul."
+          }
+        },
+        {
+          "id": "emotional_restraint",
+          "label": {
+            "es": "Dominio propio",
+            "en": "Self-control",
+            "pt": "Domínio próprio",
+            "fr": "Maîtrise de soi"
+          },
+          "responseTitle": {
+            "es": "Corazón bajo mando",
+            "en": "Heart under command",
+            "pt": "Coração sob comando",
+            "fr": "Cœur sous contrôle"
+          },
+          "responseText": {
+            "es": "Lograste gobernar tus impulsos y actuar con sabiduría.",
+            "en": "You managed to govern your impulses and act with wisdom.",
+            "pt": "Você conseguiu governar seus impulsos e agir com sabedoria.",
+            "fr": "Tu as réussi à maîtriser tes impulsions et à agir avec sagesse."
+          },
+          "verses": [
+            "Proverbios 16:32"
+          ],
+          "reflectionHeader": {
+            "es": "Paz sobre el impulso",
+            "en": "Peace over impulse",
+            "pt": "Paz sobre o impulso",
+            "fr": "La paix sur l'impulsion"
+          },
+          "reflection": {
+            "es": "Mayor es el que conquista su propio espíritu que el que toma una ciudad. El dominio propio es un fruto del Espíritu que protege tu testimonio y guarda tu paz interior, permitiendo que la luz de Cristo brille sin sombras.",
+            "en": "Greater is he who conquers his own spirit than he who takes a city. Self-control is a fruit of the Spirit that protects your witness and guards your inner peace, allowing Christ's light to shine without shadows.",
+            "pt": "Melhor é o que domina o seu espírito do que o que toma uma cidade. O domínio próprio é um fruto do Espírito que protege seu testemunho e guarda sua paz interior, permitindo que a luz de Cristo brilhe sem sombras.",
+            "fr": "Mieux vaut celui qui est maître de son cœur que celui qui prend une ville. La maîtrise de soi est un fruit de l'Esprit qui protège ton témoignage et garde ta paix intérieure, laissant la lumière du Christ briller sans ombre."
           }
         }
       ]
