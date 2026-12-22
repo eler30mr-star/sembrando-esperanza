@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -22078,6 +22078,236 @@
             "en": "Greater is he who conquers his own spirit than he who takes a city. Self-control is a fruit of the Spirit that protects your witness and guards your inner peace, allowing Christ's light to shine without shadows.",
             "pt": "Melhor é o que domina o seu espírito do que o que toma uma cidade. O domínio próprio é um fruto do Espírito que protege seu testemunho e guarda sua paz interior, permitindo que a luz de Cristo brilhe sem sombras.",
             "fr": "Mieux vaut celui qui est maître de son cœur que celui qui prend une ville. La maîtrise de soi est un fruit de l'Esprit qui protège ton témoignage et garde ta paix intérieure, laissant la lumière du Christ briller sans ombre."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera permitió que la Palabra de Dios examinara sus reacciones hoy?",
+        "en": "How did you allow God's Word to examine your reactions today?",
+        "pt": "De que maneira você permitiu que a Palavra de Deus examinasse suas reações hoje?",
+        "fr": "De quelle manière as-tu laissé la Parole de Dieu examiner tes réactions aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "discernir_pensamientos",
+          "label": {
+            "es": "Discernir ideas",
+            "en": "Discern thoughts",
+            "pt": "Discernir ideias",
+            "fr": "Discerner les idées"
+          },
+          "responseTitle": {
+            "es": "Luz en lo profundo",
+            "en": "Deep light",
+            "pt": "Luz no profundo",
+            "fr": "Lumière profonde"
+          },
+          "responseText": {
+            "es": "Has permitido que la Verdad penetre más allá de la superficie de tus intenciones.",
+            "en": "You have allowed Truth to penetrate beyond the surface of your intentions.",
+            "pt": "Você permitiu que a Verdade penetrasse além da superfície de suas intenções.",
+            "fr": "Tu as permis à la Vérité de pénétrer au-delà de la surface de tes intentions."
+          },
+          "verses": [
+            "Hebreos 4:12"
+          ],
+          "reflectionHeader": {
+            "es": "El espejo del alma",
+            "en": "The soul's mirror",
+            "pt": "O espelho da alma",
+            "fr": "Le miroir de l'âme"
+          },
+          "reflection": {
+            "es": "La Palabra no solo nos informa, sino que nos revela quiénes somos realmente. Al dejar que ella examine tus pensamientos, encuentras la libertad de corregir el rumbo antes de que el corazón se endurezca.",
+            "en": "The Word does more than inform us; it reveals who we truly are. By letting it examine your thoughts, you find the freedom to correct your course before the heart grows hard.",
+            "pt": "A Palavra não apenas nos informa, mas nos revela quem realmente somos. Ao deixar que ela examine seus pensamentos, você encontra a liberdade de corrigir o rumo antes que o coração se endureça.",
+            "fr": "La Parole ne fait pas que nous informer, elle nous révèle qui nous sommes vraiment. En la laissant examiner tes pensées, tu trouves la liberté de corriger ta trajectoire avant que le cœur ne s'endurcisse."
+          }
+        },
+        {
+          "id": "frenar_impulsos",
+          "label": {
+            "es": "Frenar impulsos",
+            "en": "Curbing impulses",
+            "pt": "Refrear impulsos",
+            "fr": "Freiner les élans"
+          },
+          "responseTitle": {
+            "es": "Control del espíritu",
+            "en": "Spirit's control",
+            "pt": "Controle do espírito",
+            "fr": "Contrôle de l'esprit"
+          },
+          "responseText": {
+            "es": "La disciplina bíblica te ayudó a guardar tus palabras y acciones en momentos clave.",
+            "en": "Biblical discipline helped you guard your words and actions at key moments.",
+            "pt": "A disciplina bíblica ajudou você a guardar suas palavras e ações em momentos-chave.",
+            "fr": "La discipline biblique t'a aidé à garder tes paroles et tes actes aux moments clés."
+          },
+          "verses": [
+            "Salmos 141:3"
+          ],
+          "reflectionHeader": {
+            "es": "Vigilancia interior",
+            "en": "Inner vigilance",
+            "pt": "Vigilância interior",
+            "fr": "Vigilance intérieure"
+          },
+          "reflection": {
+            "es": "Poner un guarda en nuestra boca es un acto de adoración. Al someter tus impulsos a Dios hoy, evitaste que el orgullo o la ira tomaran el control de tu testimonio.",
+            "en": "Setting a guard over our mouth is an act of worship. By submitting your impulses to God today, you prevented pride or anger from taking control of your testimony.",
+            "pt": "Colocar uma guarda em nossa boca é um ato de adoração. Ao submeter seus impulsos a Deus hoje, você evitou que o orgulho ou a ira assumissem o controle do seu testemunho.",
+            "fr": "Mettre une garde à notre bouche est un acte d'adoration. En soumettant tes impulsions à Dieu aujourd'hui, tu as empêché l'orgueil ou la colère de prendre le contrôle de ton témoignage."
+          }
+        },
+        {
+          "id": "buscar_sabiduria",
+          "label": {
+            "es": "Buscar sabiduría",
+            "en": "Seeking wisdom",
+            "pt": "Buscar sabedoria",
+            "fr": "Chercher la sagesse"
+          },
+          "responseTitle": {
+            "es": "Guía de lo alto",
+            "en": "Guidance from above",
+            "pt": "Guia do alto",
+            "fr": "Conseil d'en haut"
+          },
+          "responseText": {
+            "es": "Preferiste la prudencia divina antes que seguir tu propio razonamiento lógico.",
+            "en": "You preferred divine prudence over following your own logical reasoning.",
+            "pt": "Você preferiu a prudência divina em vez de seguir seu próprio raciocínio lógico.",
+            "fr": "Tu as préféré la prudence divine plutôt que de suivre ton propre raisonnement logique."
+          },
+          "verses": [
+            "Santiago 3:17"
+          ],
+          "reflectionHeader": {
+            "es": "Caminos de paz",
+            "en": "Paths of peace",
+            "pt": "Caminhos de paz",
+            "fr": "Chemins de paix"
+          },
+          "reflection": {
+            "es": "La sabiduría que viene de Dios es pura y amable. Al buscarla hoy, has sembrado orden donde podría haber habido caos. Sigue confiando en su discernimiento superior.",
+            "en": "Wisdom from God is pure and gentle. By seeking it today, you have sown order where there could have been chaos. Continue to trust in His superior discernment.",
+            "pt": "A sabedoria que vem de Deus é pura e amável. Ao buscá-la hoje, você semeou ordem onde poderia ter havido caos. Continue confiando no discernimento superior d'Ele.",
+            "fr": "La sagesse qui vient de Dieu est pure et aimable. En la cherchant aujourd'hui, tu as semé l'ordre là où il aurait pu y avoir du chaos. Continue de faire confiance à Son discernement supérieur."
+          }
+        },
+        {
+          "id": "mostrar_piedad",
+          "label": {
+            "es": "Mostrar piedad",
+            "en": "Showing mercy",
+            "pt": "Mostrar piedade",
+            "fr": "Montrer sa pitié"
+          },
+          "responseTitle": {
+            "es": "Corazón compasivo",
+            "en": "Compassionate heart",
+            "pt": "Coração compassivo",
+            "fr": "Cœur compatissant"
+          },
+          "responseText": {
+            "es": "Tu reacción reflejó la misericordia que has recibido gratuitamente de Dios.",
+            "en": "Your reaction reflected the mercy you have freely received from God.",
+            "pt": "Sua reação refletiu a misericórdia que você recebeu gratuitamente de Deus.",
+            "fr": "Ta réaction a reflété la miséricorde que tu as reçue gratuitement de Dieu."
+          },
+          "verses": [
+            "Lucas 6:36"
+          ],
+          "reflectionHeader": {
+            "es": "Reflejo del Padre",
+            "en": "Father's reflection",
+            "pt": "Reflexo do Pai",
+            "fr": "Reflet du Père"
+          },
+          "reflection": {
+            "es": "Ser misericordioso cuando otros fallan es la prueba de que la Palabra vive en ti. Hoy decidiste no juzgar, sino extender la gracia que te sostiene cada mañana.",
+            "en": "Being merciful when others fail is proof that the Word lives in you. Today you chose not to judge, but to extend the grace that sustains you every morning.",
+            "pt": "Ser misericordioso quando outros falham é a prova de que a Palavra vive em você. Hoje você decidiu não julgar, mas estender a graça que o sustenta a cada manhã.",
+            "fr": "Être miséricordieux quand les autres échouent est la preuve que la Parole vit en toi. Aujourd'hui, tu as choisi de ne pas juger, mais d'étendre la grâce qui te soutient chaque matin."
+          }
+        },
+        {
+          "id": "vivir_con_verdad",
+          "label": {
+            "es": "Vivir con verdad",
+            "en": "Living in truth",
+            "pt": "Viver com verdade",
+            "fr": "Vivre en vérité"
+          },
+          "responseTitle": {
+            "es": "Integridad fiel",
+            "en": "Faithful integrity",
+            "pt": "Integridade fiel",
+            "fr": "Intégrité fidèle"
+          },
+          "responseText": {
+            "es": "Has guardado Su Palabra en tu corazón para no desviarte del camino correcto.",
+            "en": "You have hidden His Word in your heart so as not to stray from the right path.",
+            "pt": "Você guardou a Palavra d'Ele no seu coração para não se desviar do caminho certo.",
+            "fr": "Tu as gardé Sa Parole dans ton cœur pour ne pas t'écarter du droit chemin."
+          },
+          "verses": [
+            "Salmos 119:11"
+          ],
+          "reflectionHeader": {
+            "es": "Tesoro interno",
+            "en": "Internal treasure",
+            "pt": "Tesouro interno",
+            "fr": "Trésor intérieur"
+          },
+          "reflection": {
+            "es": "La integridad no es perfección, sino una alineación constante con la voluntad de Dios. Al valorar la verdad sobre la conveniencia, has fortalecido tu carácter espiritual.",
+            "en": "Integrity is not perfection, but a constant alignment with God's will. By valuing truth over convenience, you have strengthened your spiritual character.",
+            "pt": "Integridade não é perfeição, mas um alinhamento constante com a vontade de Deus. Ao valorizar a verdade sobre a conveniência, você fortaleceu seu caráter espiritual.",
+            "fr": "L'intégrité n'est pas la perfection, mais un alignement constant avec la volonté de Dieu. En privilégiant la vérité sur la commodité, tu as fortifié ton caractère spirituel."
+          }
+        },
+        {
+          "id": "firme_en_la_luz",
+          "label": {
+            "es": "Firme en la luz",
+            "en": "Firm in light",
+            "pt": "Firme na luz",
+            "fr": "Ferme dans la lumière"
+          },
+          "responseTitle": {
+            "es": "Libertad real",
+            "en": "Real freedom",
+            "pt": "Liberdade real",
+            "fr": "Liberté réelle"
+          },
+          "responseText": {
+            "es": "Te mantuviste firme en la verdad bíblica a pesar de las presiones externas del día.",
+            "en": "You stood firm in biblical truth despite the external pressures of the day.",
+            "pt": "Você se manteve firme na verdade bíblica, apesar das pressões externas do dia.",
+            "fr": "Tu es resté ferme dans la vérité biblique malgré les pressions extérieures de la journée."
+          },
+          "verses": [
+            "Juan 8:32"
+          ],
+          "reflectionHeader": {
+            "es": "Caminar libre",
+            "en": "Walking free",
+            "pt": "Caminhar livre",
+            "fr": "Marcher libre"
+          },
+          "reflection": {
+            "es": "Conocer la verdad es el primer paso para vivir sin cadenas. Hoy, al reaccionar bajo la luz de Cristo, experimentaste la paz de quien no tiene nada que ocultar.",
+            "en": "Knowing the truth is the first step to living without chains. Today, by reacting under the light of Christ, you experienced the peace of one who has nothing to hide.",
+            "pt": "Conhecer a verdade é o primeiro passo para viver sem correntes. Hoje, ao reagir sob a luz de Cristo, você experimentou a paz de quem não tem nada a esconder.",
+            "fr": "Connaître la vérité est le premier pas pour vivre sans chaînes. Aujourd'hui, en réagissant sous la lumière du Christ, tu as connu la paix de celui qui n'a rien à cacher."
           }
         }
       ]
