@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -22308,6 +22308,236 @@
             "en": "Knowing the truth is the first step to living without chains. Today, by reacting under the light of Christ, you experienced the peace of one who has nothing to hide.",
             "pt": "Conhecer a verdade é o primeiro passo para viver sem correntes. Hoje, ao reagir sob a luz de Cristo, você experimentou a paz de quem não tem nada a esconder.",
             "fr": "Connaître la vérité est le premier pas pour vivre sans chaînes. Aujourd'hui, en réagissant sous la lumière du Christ, tu as connu la paix de celui qui n'a rien à cacher."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿Cómo compartiste hoy la luz de Cristo en tus ocupaciones?",
+        "en": "How did you share Christ's light in your activities today?",
+        "pt": "Como você compartilhou a luz de Cristo nas suas tarefas hoje?",
+        "fr": "Comment as-tu partagé la lumière du Christ aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "hablar_con_gracia",
+          "label": {
+            "es": "Hablar con gracia",
+            "en": "Speak with grace",
+            "pt": "Falar com graça",
+            "fr": "Parler avec grâce"
+          },
+          "responseTitle": {
+            "es": "Palabras que edifican",
+            "en": "Words that build up",
+            "pt": "Palavras que edificam",
+            "fr": "Paroles qui édifient"
+          },
+          "responseText": {
+            "es": "Elegiste hablar con amabilidad, permitiendo que la paz de Dios guiara tus conversaciones.",
+            "en": "You chose to speak with kindness, allowing God's peace to guide your conversations.",
+            "pt": "Você escolheu falar com bondade, permitindo que a paz de Deus guiasse suas conversas.",
+            "fr": "Tu as choisi de parler avec bienveillance, laissant la paix de Dieu guider tes échanges."
+          },
+          "verses": [
+            "Colosenses 4:6"
+          ],
+          "reflectionHeader": {
+            "es": "La dulzura de la verdad",
+            "en": "The sweetness of truth",
+            "pt": "A doçura da verdade",
+            "fr": "La douceur de la vérité"
+          },
+          "reflection": {
+            "es": "Al cerrar el día, agradece por cada palabra de aliento que pudiste pronunciar. Hablar con gracia transforma los ambientes y refleja el amor de Cristo a quienes te rodean. Descansa sabiendo que el Señor usó tus palabras para traer calidez y bendición.",
+            "en": "As the day ends, give thanks for every encouraging word you spoke. Speaking with grace transforms environments and reflects Christ's love to those around you. Rest knowing that the Lord used your words to bring warmth and blessing.",
+            "pt": "Ao fechar o dia, agradeça por cada palavra de incentivo que pôde proferir. Falar com graça transforma os ambientes e reflete o amor de Cristo. Descanse sabendo que o Senhor usou suas palavras para trazer bênção.",
+            "fr": "En fin de journée, rends grâce pour chaque parole d'encouragement prononcée. Parler avec grâce transforme l'atmosphère et reflète l'amour du Christ. Repose-toi en sachant que le Seigneur a utilisé tes mots pour bénir."
+          }
+        },
+        {
+          "id": "luz_en_el_servicio",
+          "label": {
+            "es": "Servir en silencio",
+            "en": "Serve in silence",
+            "pt": "Servir em silêncio",
+            "fr": "Servir en silence"
+          },
+          "responseTitle": {
+            "es": "Brillar con sencillez",
+            "en": "Shine with simplicity",
+            "pt": "Brilhar com simplicidade",
+            "fr": "Briller avec simplicité"
+          },
+          "responseText": {
+            "es": "Buscaste ayudar a otros sin esperar reconocimiento, reflejando el amor práctico de Jesús.",
+            "en": "You sought to help others without expecting recognition, reflecting Jesus' practical love.",
+            "pt": "Você buscou ajudar os outros sem esperar reconhecimento, refletindo o amor prático de Jesus.",
+            "fr": "Tu as cherché à aider les autres sans attendre de reconnaissance, reflétant l'amour de Jésus."
+          },
+          "verses": [
+            "Mateo 5:16"
+          ],
+          "reflectionHeader": {
+            "es": "Obras que honran a Dios",
+            "en": "Works that honor God",
+            "pt": "Obras que honram a Deus",
+            "fr": "Œuvres qui honorent Dieu"
+          },
+          "reflection": {
+            "es": "El servicio humilde es una de las manifestaciones más claras del Evangelio. Aunque nadie haya notado tus gestos cotidianos, Dios vio la disposición de tu corazón. Esta noche, deja que su complacencia traiga un descanso profundo a tu espíritu.",
+            "en": "Humble service is one of the clearest manifestations of the Gospel. Even if no one noticed your daily actions, God saw your heart's readiness. Tonight, let His delight bring deep rest to your spirit.",
+            "pt": "O serviço humilde é uma das manifestações mais claras do Evangelho. Mesmo que ninguém tenha notado seus gestos, Deus viu a disposição do seu coração. Esta noite, deixe que a aprovação d'Ele traga descanso à sua alma.",
+            "fr": "Le service humble est l'une des plus claires manifestations de l'Évangile. Même si personne n'a remarqué tes gestes, Dieu a vu ton cœur. Ce soir, laisse sa bienveillance apporter un repos profond à ton esprit."
+          }
+        },
+        {
+          "id": "aliento_al_afligido",
+          "label": {
+            "es": "Brindar aliento",
+            "en": "Offer encouragement",
+            "pt": "Oferecer alento",
+            "fr": "Offrir du réconfort"
+          },
+          "responseTitle": {
+            "es": "Una mano tendida",
+            "en": "An outstretched hand",
+            "pt": "Uma mão estendida",
+            "fr": "Une main tendue"
+          },
+          "responseText": {
+            "es": "Te detuviste para escuchar y sostener a alguien que necesitaba fuerzas hoy.",
+            "en": "You paused to listen and support someone who needed strength today.",
+            "pt": "Você parou para ouvir e apoiar alguém que precisava de forças hoje.",
+            "fr": "Tu t'es arrêté pour écouter et soutenir quelqu'un qui avait besoin de force aujourd'hui."
+          },
+          "verses": [
+            "1 Tesalonicenses 5:11"
+          ],
+          "reflectionHeader": {
+            "es": "El poder del consuelo",
+            "en": "The power of comfort",
+            "pt": "O poder do consolo",
+            "fr": "Le pouvoir du réconfort"
+          },
+          "reflection": {
+            "es": "Cuando animamos a otros, nos convertimos en instrumentos de la compasión divina. No subestimes el impacto de un mensaje o un gesto oportuno. Entrega al Señor la vida de quienes consolaste hoy y confía en que Él cuidará de ellos mientras duermes.",
+            "en": "When we encourage others, we become instruments of divine compassion. Never underestimate the impact of a timely gesture. Entrust to the Lord the lives of those you comforted today and trust Him to care for them.",
+            "pt": "Quando encorajamos outros, nos tornamos instrumentos da compaixão divina. Não subestime o impacto de um gesto oportuno. Entregue ao Senhor as pessoas que você consolou hoje e confie que Ele cuidará delas.",
+            "fr": "Lorsque nous encourageons les autres, nous devenons des instruments de la compassion divine. Ne sous-estime pas l'impact d'une parole à propos. Confie au Seigneur ceux que tu as réconfortés aujourd'hui."
+          }
+        },
+        {
+          "id": "guardar_la_alegria",
+          "label": {
+            "es": "Guardar la alegría",
+            "en": "Preserve joy",
+            "pt": "Guardar a alegria",
+            "fr": "Préserver la joie"
+          },
+          "responseTitle": {
+            "es": "Gozo inconmovible",
+            "en": "Unshakable joy",
+            "pt": "Gozo inabalável",
+            "fr": "Joie inébranlable"
+          },
+          "responseText": {
+            "es": "Elegiste la alegría del Señor como tu fortaleza en medio de los afanes diarios.",
+            "en": "You chose the joy of the Lord as your strength amid daily worries.",
+            "pt": "Você escolheu a alegria do Senhor como sua força em meio às preocupações diárias.",
+            "fr": "Tu as choisi la joie du Seigneur comme ta force au milieu des soucis quotidiens."
+          },
+          "verses": [
+            "Nehemías 8:10"
+          ],
+          "reflectionHeader": {
+            "es": "Fortalecidos en el Señor",
+            "en": "Strengthened in the Lord",
+            "pt": "Fortalecidos no Senhor",
+            "fr": "Fortifiés dans le Seigneur"
+          },
+          "reflection": {
+            "es": "La alegría cristiana no depende de las circunstancias, sino de la presencia constante de Dios. Hoy permitiste que su gozo iluminara tu rostro y contagiara esperanza. Que esta misma paz llene tu habitación y renueve tu espíritu en esta noche.",
+            "en": "Christian joy does not depend on circumstances, but on God's constant presence. Today you allowed His joy to light up your face and share hope. May this peace fill your home and renew your spirit tonight.",
+            "pt": "A alegria cristã não depende das circunstâncias, mas da presença constante de Deus. Hoje você permitiu que a alegria d'Ele iluminesse seu rosto. Que essa paz encha sua casa e renove seu espírito nesta noite.",
+            "fr": "La joie chrétienne ne dépend pas des circonstances, mais de la présence constante de Dieu. Aujourd'hui, tu as laissé sa joie éclairer ton visage. Que cette paix remplisse ton cœur et meuble ta nuit."
+          }
+        },
+        {
+          "id": "gestos_de_generosidad",
+          "label": {
+            "es": "Dar con generosidad",
+            "en": "Give generously",
+            "pt": "Dar com generosidade",
+            "fr": "Donner généreusement"
+          },
+          "responseTitle": {
+            "es": "Corazón desprendido",
+            "en": "Generous heart",
+            "pt": "Coração generoso",
+            "fr": "Cœur généreux"
+          },
+          "responseText": {
+            "es": "Compartiste de lo que Dios te ha dado, bendiciendo la vida de otros con alegría.",
+            "en": "You shared what God has given you, joyfully blessing the lives of others.",
+            "pt": "Você compartilhou do que Deus lhe deu, abençoando a vida de outros com alegria.",
+            "fr": "Tu as partagé ce que Dieu t'a donné, bénissant avec joie la vie des autres."
+          },
+          "verses": [
+            "Proverbios 11:25"
+          ],
+          "reflectionHeader": {
+            "es": "El gozo de compartir",
+            "en": "The joy of sharing",
+            "pt": "A alegria de partilhar",
+            "fr": "La joie de partager"
+          },
+          "reflection": {
+            "es": "Un corazón generoso refleja la abundancia del Padre Celestial. Al dar de tu tiempo, recursos o atención, abriste espacio para que la gracia fluya. Descansa esta noche con la certeza de que quien sacia a otros también será saciado por Dios.",
+            "en": "A generous heart reflects the abundance of our Heavenly Father. By giving your time, resources, or attention, you opened space for grace to flow. Rest tonight knowing that those who refresh others will themselves be refreshed.",
+            "pt": "Um coração generoso reflete a abundância do Pai Celestial. Ao dar do seu tempo ou recursos, você abriu espaço para a graça fluir. Descanse esta noite sabendo que quem abençoa os outros também será abençoado.",
+            "fr": "Un cœur généreux reflète l'abondance de notre Père céleste. En donnant de ton temps ou de tes ressources, tu as laissé couler la grâce. Repose-toi ce soir avec la certitude que celui qui rafraîchit les autres sera rafraîchi par Dieu."
+          }
+        },
+        {
+          "id": "sembrar_esperanza",
+          "label": {
+            "es": "Sembrar esperanza",
+            "en": "Sow hope",
+            "pt": "Semear esperança",
+            "fr": "Semer l'espérance"
+          },
+          "responseTitle": {
+            "es": "Mirada en las promesas",
+            "en": "Eyes on promises",
+            "pt": "Olhar nas promessas",
+            "fr": "Regard sur les promesses"
+          },
+          "responseText": {
+            "es": "Recordaste a quienes te rodean que en Dios siempre hay un futuro lleno de bienestar.",
+            "en": "You reminded those around you that in God there is always a future full of hope.",
+            "pt": "Você lembrou aos que estão ao seu redor que em Deus sempre há um futuro cheio de paz.",
+            "fr": "Tu as rappelé à ton entourage qu'en Dieu il y a toujours un avenir rempli d'espérance."
+          },
+          "verses": [
+            "Romanos 15:13"
+          ],
+          "reflectionHeader": {
+            "es": "Abundantes en fe",
+            "en": "Abounding in faith",
+            "pt": "Abundantes em fé",
+            "fr": "Abondants en foi"
+          },
+          "reflection": {
+            "es": "La esperanza es un faro en momentos de desánimo. Al mantener tu confianza firme en el Señor, te convertiste en un refugio de fe para otros. Entrega tus anhelos a Dios antes de dormir y permítele llenar tu alma de perfecta paz.",
+            "en": "Hope is a beacon in times of discouragement. By keeping your trust firm in the Lord, you became a refuge of faith for others. Hand over your desires to God before sleeping and let Him fill your soul with perfect peace.",
+            "pt": "A esperança é um farol em momentos de desânimo. Ao manter sua confiança firme no Senhor, você se tornou um refúgio de fé. Entregue seus anseios a Deus antes de dormir e permita que Ele encha sua alma de paz.",
+            "fr": "L'espérance est un phare dans les moments de découragement. En gardant ta foi ferme dans le Seigneur, tu es devenu un refuge pour d'autres. Confie tes désirs à Dieu avant de t'endormir et laisse-le remplir ton âme de paix."
           }
         }
       ]
