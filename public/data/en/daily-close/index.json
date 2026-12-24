@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -22538,6 +22538,236 @@
             "en": "Hope is a beacon in times of discouragement. By keeping your trust firm in the Lord, you became a refuge of faith for others. Hand over your desires to God before sleeping and let Him fill your soul with perfect peace.",
             "pt": "A esperança é um farol em momentos de desânimo. Ao manter sua confiança firme no Senhor, você se tornou um refúgio de fé. Entregue seus anseios a Deus antes de dormir e permita que Ele encha sua alma de paz.",
             "fr": "L'espérance est un phare dans les moments de découragement. En gardant ta foi ferme dans le Seigneur, tu es devenu un refuge pour d'autres. Confie tes désirs à Dieu avant de t'endormir et laisse-le remplir ton âme de paix."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera preparaste hoy tu corazón para recibir la luz de Cristo?",
+        "en": "How did you prepare your heart to receive Christ's light today?",
+        "pt": "De que maneira você preparou hoje seu coração para receber a luz de Cristo?",
+        "fr": "Comment as-tu préparé aujourd'hui ton cœur à accueillir la lumière du Christ ?"
+      },
+      "options": [
+        {
+          "id": "adorar_en_silencio",
+          "label": {
+            "es": "Adorar en silencio",
+            "en": "Silent worship",
+            "pt": "Adorar em silêncio",
+            "fr": "Adorer en silence"
+          },
+          "responseTitle": {
+            "es": "Tu alma contempla la llegada del Salvador",
+            "en": "Your soul contemplates the Savior's arrival",
+            "pt": "Sua alma contempla a chegada do Salvador",
+            "fr": "Ton âme contemple la venue du Sauveur"
+          },
+          "responseText": {
+            "es": "En la quietud de este atardecer, tu corazón se detuvo a contemplar la maravilla de Dios hecho hombre por amor.",
+            "en": "In the stillness of this evening, your heart paused to contemplate the wonder of God made man for love.",
+            "pt": "Na quietude desta tarde, seu coração parou para contemplar a maravilha de Deus feito homem por amor.",
+            "fr": "Dans le calme de ce soir, ton cœur s'est arrêté pour contempler la merveille de Dieu fait homme par amour."
+          },
+          "verses": [
+            "Lucas 2:19"
+          ],
+          "reflectionHeader": {
+            "es": "La paz de la contemplación",
+            "en": "The peace of contemplation",
+            "pt": "A paz da contemplação",
+            "fr": "La paix de la contemplation"
+          },
+          "reflection": {
+            "es": "Al igual que María guardaba todas las cosas en su corazón, el silencio reverente nos permite reconocer la inmensidad del regalo celestial. Descansa sabiendo que Cristo habita en tu contemplación sincera.",
+            "en": "Just as Mary treasured all these things in her heart, reverent silence allows us to recognize the immensity of the heavenly gift. Rest knowing that Christ dwells in your sincere contemplation.",
+            "pt": "Assim como Maria guardava todas essas coisas em seu coração, o silêncio reverente nos permite reconhecer a imensidão do presente celestial. Descanse sabendo que Cristo habita na sua contemplação sincera.",
+            "fr": "Tout comme Marie gardait toutes ces choses dans son cœur, le silence révérencieux nous permet de reconnaître l'immensité du don céleste. Repose-toi en sachant que le Christ habite dans ta sincère contemplation."
+          }
+        },
+        {
+          "id": "dar_gracias_por_jesus",
+          "label": {
+            "es": "Agradecer por Jesús",
+            "en": "Thanking for Jesus",
+            "pt": "Agradecer por Jesus",
+            "fr": "Rendre grâce pour Jésus"
+          },
+          "responseTitle": {
+            "es": "Reconociendo el don supremo del Padre",
+            "en": "Recognizing the Father's supreme gift",
+            "pt": "Reconhecendo o dom supremo do Pai",
+            "fr": "Reconnaître le don suprême du Père"
+          },
+          "responseText": {
+            "es": "Hoy tu gratitud se enfoca en la mayor demostración de amor divino: el envío de su Hijo para darte vida eterna.",
+            "en": "Today your gratitude focuses on the greatest demonstration of divine love: sending His Son to give you eternal life.",
+            "pt": "Hoje sua gratidão se concentra na maior demonstração de amor divino: o envio do seu Filho para lhe dar a vida eterna.",
+            "fr": "Aujourd'hui, ta gratitude se concentre sur la plus grande preuve d'amour divin : l'envoi de son Fils pour te donner la vie éternelle."
+          },
+          "verses": [
+            "Juan 3:16"
+          ],
+          "reflectionHeader": {
+            "es": "El regalo perfecto",
+            "en": "The perfect gift",
+            "pt": "O presente perfeito",
+            "fr": "Le cadeau parfait"
+          },
+          "reflection": {
+            "es": "El regalo de la salvación llena de sentido cualquier bendición terrenal. Al dar gracias por Jesús, tu corazón se alinea con la gozosa abundancia del Reino.",
+            "en": "The gift of salvation fills every earthly blessing with meaning. As you thank God for Jesus, your heart aligns with the joyful abundance of the Kingdom.",
+            "pt": "O presente da salvação enche de sentido qualquer bênção terrena. Ao agradecer por Jesus, seu coração se alinha com a jubilosa abundância do Reino.",
+            "fr": "Le don du salut donne du sens à toute bénédiction terrestre. En rendant grâce pour Jésus, ton cœur s'aligne sur la joyeuse abondance du Royaume."
+          }
+        },
+        {
+          "id": "abrir_la_posada",
+          "label": {
+            "es": "Abrir mi pesebre",
+            "en": "Open my manger",
+            "pt": "Abrir a manjedoura",
+            "fr": "Ouvrir ma crèche"
+          },
+          "responseTitle": {
+            "es": "Un lugar preparado para el Rey de reyes",
+            "en": "A room prepared for the King of kings",
+            "pt": "Um lugar preparado para o Rei dos reis",
+            "fr": "Une place préparée pour le Roi des rois"
+          },
+          "responseText": {
+            "es": "Hiciste espacio en tu vida diaria para que el Señor nazca y reine en tus intenciones, decisiones y afectos.",
+            "en": "You made space in your daily life for the Lord to be born and reign in your intentions, decisions, and affections.",
+            "pt": "Você fez espaço em sua vida diária para que o Senhor nasça e reine em suas intenções, decisões e afetos.",
+            "fr": "Tu as fait de la place dans ta vie quotidienne pour que le Seigneur naisse et règne dans tes intentions, décisions et affections."
+          },
+          "verses": [
+            "Lucas 2:7"
+          ],
+          "reflectionHeader": {
+            "es": "Un corazón como morada",
+            "en": "A heart as a dwelling",
+            "pt": "Um coração como morada",
+            "fr": "Un cœur comme demeure"
+          },
+          "reflection": {
+            "es": "A diferencia de la posada de Belén, hoy decidiste no dejar a Cristo fuera. Al ofrecerle tu humilde espacio interior, Él transforma la sencillez en gloria divina.",
+            "en": "Unlike the inn in Bethlehem, today you chose not to leave Christ outside. By offering Him your humble inner space, He turns simplicity into divine glory.",
+            "pt": "Diferente da hospedaria de Belém, hoje você decidiu não deixar Cristo de fora. Ao lhe oferecer seu humilde espaço interior, Ele transforma a simplicidade em glória divina.",
+            "fr": "Contrairement à l'hôtellerie de Bethléem, tu as choisi aujourd'hui de ne pas laisser le Christ dehors. En lui offrant ton humble espace intérieur, Il transforme la simplicité en gloire divine."
+          }
+        },
+        {
+          "id": "sembrar_paz_divina",
+          "label": {
+            "es": "Sembrar paz divina",
+            "en": "Sow divine peace",
+            "pt": "Semear paz divina",
+            "fr": "Semer la paix divine"
+          },
+          "responseTitle": {
+            "es": "Reflejando la venida del Príncipe de Paz",
+            "en": "Reflecting the coming of the Prince of Peace",
+            "pt": "Refletindo a vinda do Príncipe da Paz",
+            "fr": "Refléter la venue du Prince de la Paix"
+          },
+          "responseText": {
+            "es": "Buscaste reconciliación, calma y perdón en tus relaciones, viviendo como un mensajero del amor de Dios.",
+            "en": "You sought reconciliation, calm, and forgiveness in your relationships, living as a messenger of God's love.",
+            "pt": "Você buscou reconciliação, calma e perdão em seus relacionamentos, vivendo como um mensageiro do amor de Deus.",
+            "fr": "Tu as cherché la réconciliation, le calme et le pardon dans tes relations, vivant comme un messager de l'amour de Dieu."
+          },
+          "verses": [
+            "Isaías 9:6"
+          ],
+          "reflectionHeader": {
+            "es": "Embajadores de la paz",
+            "en": "Ambassadors of peace",
+            "pt": "Embaixadores da paz",
+            "fr": "Ambassadeurs de paix"
+          },
+          "reflection": {
+            "es": "El Príncipe de Paz trae serenidad al corazón humilde. Cuando promueves la armonía entre los tuyos, permites que la luz navideña ilumine las tinieblas del conflicto.",
+            "en": "The Prince of Peace brings serenity to the humble heart. When you promote harmony among your loved ones, you allow Christmas light to illuminate the darkness of conflict.",
+            "pt": "O Príncipe da Paz traz serenidade ao coração humilde. Quando você promove a harmonia entre os seus, permite que a luz do Natal ilumine as trevas do conflito.",
+            "fr": "Le Prince de la Paix apporte la sérénité au cœur humble. Lorsque tu favorises l'harmonie autour de toi, tu laisses la lumière de Noël éclairer les ténébres du conflit."
+          }
+        },
+        {
+          "id": "partillar_esperanza",
+          "label": {
+            "es": "Compartir esperanza",
+            "en": "Share hope",
+            "pt": "Compartilhar esperança",
+            "fr": "Partager l'espoir"
+          },
+          "responseTitle": {
+            "es": "Llevando alegría a quienes te rodean",
+            "en": "Bringing joy to those around you",
+            "pt": "Levando alegria aos que te cercam",
+            "fr": "Apporter la joie à ceux qui t'entourent"
+          },
+          "responseText": {
+            "es": "Extendiste una mano solidaria, una palabra cálida o un gesto generoso para anunciar la llegada del Señor.",
+            "en": "You extended a caring hand, a warm word, or a generous gesture to announce the arrival of the Lord.",
+            "pt": "Você estendeu uma mão solidária, uma palavra calorosa ou um gesto generoso para anunciar a chegada do Senhor.",
+            "fr": "Tu as tendu une main solidaire, dit un mot chaleureux ou fait un geste généreux pour annoncer la venue du Seigneur."
+          },
+          "verses": [
+            "Lucas 2:10-11"
+          ],
+          "reflectionHeader": {
+            "es": "Gozosas buenas nuevas",
+            "en": "Joyful good news",
+            "pt": "Jubilosas boas-novas",
+            "fr": "De joyeuses nouvelles"
+          },
+          "reflection": {
+            "es": "Las buenas nuevas de gran gozo son para todo el pueblo. Al compartir tu fe y tu bondad, te conviertes en un canal de la salvación y el consuelo de Dios para el cansado.",
+            "en": "The good news of great joy is for all people. By sharing your faith and kindness, you become a channel of God's salvation and comfort for the weary.",
+            "pt": "As boas-novas de grande alegria são para todo o povo. Ao compartilhar sua fé e sua bondade, você se torna um canal da salvação e do consolo de Deus para o cansado.",
+            "fr": "La bonne nouvelle d'une grande joie est pour tout le peuple. En partageant ta foi et ta bonté, tu deviens un canal du salut et del réconfort de Dieu pour les fatigués."
+          }
+        },
+        {
+          "id": "recibir_la_luz",
+          "label": {
+            "es": "Recibir su luz",
+            "en": "Receive His light",
+            "pt": "Receber sua luz",
+            "fr": "Recevoir sa lumière"
+          },
+          "responseTitle": {
+            "es": "La luz verdadera ilumina tu camino",
+            "en": "The true light illuminates your path",
+            "pt": "A verdadeira luz ilumina seu caminho",
+            "fr": "La vraie lumière éclaire ton chemin"
+          },
+          "responseText": {
+            "es": "Permitiste que la claridad de Cristo disipara sombras de duda, temor o desánimo al terminar esta jornada.",
+            "en": "You allowed Christ's clarity to dispel shadows of doubt, fear, or discouragement as this day ended.",
+            "pt": "Você permitiu que a clareza de Cristo dissipasse sombras de dúvida, medo ou desânimo ao terminar este dia.",
+            "fr": "Tu as laissé la clarté du Christ dissiper les ombres de doute, de peur ou de découragement en fin de journée."
+          },
+          "verses": [
+            "Juan 1:9"
+          ],
+          "reflectionHeader": {
+            "es": "La luz que vence la noche",
+            "en": "The light overcoming night",
+            "pt": "A luz que vence a noite",
+            "fr": "La lumière surmontant la nuit"
+          },
+          "reflection": {
+            "es": "Cristo vino al mundo como luz verdadera para que nadie camine en tinieblas. Al acoger su resplandor esta noche, encuentras dirección, confianza y paz para todo lo que vendrá.",
+            "en": "Christ came into the world as the true light so that no one walks in darkness. As you welcome His brightness tonight, you find guidance, confidence, and peace for all that lies ahead.",
+            "pt": "Cristo veio ao mundo como luz verdadeira para que ninguém caminhe em trevas. Ao acolher seu resplendor esta noite, você encontra direção, confiança e paz para tudo o que virá.",
+            "fr": "Le Christ est venu dans le monde comme la vraie lumière pour que personne ne marche dans les ténébres. En accueillant son éclat ce soir, tu trouves direction, confiance et paix pour l'avenir."
           }
         }
       ]
