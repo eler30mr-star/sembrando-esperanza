@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -22768,6 +22768,236 @@
             "en": "Christ came into the world as the true light so that no one walks in darkness. As you welcome His brightness tonight, you find guidance, confidence, and peace for all that lies ahead.",
             "pt": "Cristo veio ao mundo como luz verdadeira para que ninguém caminhe em trevas. Ao acolher seu resplendor esta noite, você encontra direção, confiança e paz para tudo o que virá.",
             "fr": "Le Christ est venu dans le monde comme la vraie lumière pour que personne ne marche dans les ténébres. En accueillant son éclat ce soir, tu trouves direction, confiance et paix pour l'avenir."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿Cómo resplandeció hoy el regalo de Jesús en tu corazón?",
+        "en": "How did the gift of Jesus shine in your heart today?",
+        "pt": "Como o presente de Jesus brilhou em seu coração hoje?",
+        "fr": "Comment le cadeau de Jésus a-t-il brillé dans ton cœur aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "amor_encarnado",
+          "label": {
+            "es": "Contemplar su amor",
+            "en": "Contemplate His love",
+            "pt": "Contemplar Seu amor",
+            "fr": "Contempler Son amour"
+          },
+          "responseTitle": {
+            "es": "El Verbo se hizo carne por ti",
+            "en": "The Word became flesh for you",
+            "pt": "O Verbo se fez carne por você",
+            "fr": "La Parole s'est faite chair pour toi"
+          },
+          "responseText": {
+            "es": "Has meditado en el misterio inefable del Dios que se acerca, haciéndose frágil para mostrar la inmensidad de su afecto eterno.",
+            "en": "You have meditated on the ineffable mystery of God coming close, becoming vulnerable to show the vastness of His eternal affection.",
+            "pt": "Você meditou no mistério inefável do Deus que se aproxima, tornando-se frágil para mostrar a imensidão do Seu afeto eterno.",
+            "fr": "Tu as médité sur le mystère ineffable du Dieu qui s'approche, se faisant fragile pour montrer l'immensité de son amour éternel."
+          },
+          "verses": [
+            "Juan 1:14"
+          ],
+          "reflectionHeader": {
+            "es": "Dios habitando en nuestro hogar",
+            "en": "God dwelling in our home",
+            "pt": "Deus habitando em nosso lar",
+            "fr": "Dieu habitant parmi nous"
+          },
+          "reflection": {
+            "es": "Al cerrar este día de Navidad, recuerda que Cristo no solo nació en Belén, sino que vive hoy en tu vida. Descansa sabiendo que su cercanía sostiene cada uno de tus pensamientos y calma tus temores.",
+            "en": "As this Christmas day ends, remember that Christ was not only born in Bethlehem, but lives in your life today. Rest knowing His closeness sustains your every thought and calms your fears.",
+            "pt": "Ao fechar este dia de Natal, lembre-se de que Cristo não apenas nasceu em Belém, mas vive hoje em sua vida. Descanse sabendo que Sua proximidade sustenta seus pensamentos e acalma seus medos.",
+            "fr": "En ce soir de Noël, rappelle-toi que le Christ n'est pas seulement né à Bethléem, mais qu'il vit aujourd'hui dans ta vie. Repose-toi en sachant que sa présence soutient toutes tes pensées et calme tes peurs."
+          }
+        },
+        {
+          "id": "humildad_pesebre",
+          "label": {
+            "es": "Aprender su humildad",
+            "en": "Learn His humility",
+            "pt": "Aprender Sua humildade",
+            "fr": "Apprendre Son humilité"
+          },
+          "responseTitle": {
+            "es": "La grandeza oculta en la sencillez",
+            "en": "Greatness hidden in simplicity",
+            "pt": "A grandeza oculta na simplicidade",
+            "fr": "La grandeur cachée dans la simplicité"
+          },
+          "responseText": {
+            "es": "Elegiste hoy valorar la sencillez de un pesebre sobre los aplausos del mundo, reconociendo la auténtica gloria en el servicio manso.",
+            "en": "Today you chose to value the simplicity of a manger over worldly applause, recognizing true glory in gentle service.",
+            "pt": "Você escolheu hoje valorizar a simplicidade de uma manjedoura em vez dos aplausos do mundo, reconhecendo a verdadeira glória no serviço manso.",
+            "fr": "Tu as choisi aujourd'hui de valoriser la simplicité d'une crèche plutôt que les applaudissements du monde, reconnaissant la vraie gloire dans le service humble."
+          },
+          "verses": [
+            "Filipenses 2:7"
+          ],
+          "reflectionHeader": {
+            "es": "Un corazón dispuesto para el Rey",
+            "en": "A heart prepared for the King",
+            "pt": "Um coração preparado para o Rei",
+            "fr": "Un cœur prêt pour le Roi"
+          },
+          "reflection": {
+            "es": "Jesús no buscó palacios, sino corazones dispuestos. Al ir a dormir, entrega al Señor cualquier altivez y permite que su sencillez transforme tus relaciones y llene tu descanso de profunda paz.",
+            "en": "Jesus did not seek palaces, but willing hearts. As you go to sleep, surrender all pride to the Lord and let His simplicity transform your relationships and fill your rest with deep peace.",
+            "pt": "Jesus não buscou palácios, mas corações dispostos. Ao ir dormir, entregue ao Senhor qualquer altivez e permita que Sua simplicidade transforme suas relações e encha seu descanso de profunda paz.",
+            "fr": "Jésus n'a pas cherché des palais, mais des cœurs disposés. En te couchant, remets au Seigneur toute fierté et laisse sa simplicité transformer tes relations et remplir ton repos d'une paix profonde."
+          }
+        },
+        {
+          "id": "gozo_salvacion",
+          "label": {
+            "es": "Celebrar la salvación",
+            "en": "Celebrate salvation",
+            "pt": "Celebrar a salvação",
+            "fr": "Célébrer le salut"
+          },
+          "responseTitle": {
+            "es": "El regalo supremo de la redención",
+            "en": "The ultimate gift of redemption",
+            "pt": "O presente supremo da redenção",
+            "fr": "Le don suprême de la rédemption"
+          },
+          "responseText": {
+            "es": "Tu alma se alegró al recordar la razón de su llegada: librarte del pecado y darte una esperanza viva que nada puede arrebatar.",
+            "en": "Your soul rejoiced remembering the reason for His coming: to free you from sin and give you a living hope that nothing can take away.",
+            "pt": "Sua alma se alegrou ao lembrar a razão da Sua vinda: libertar você do pecado e lhe dar uma esperança viva que nada pode tirar.",
+            "fr": "Ton âme s'est réjouie en se rappelant la raison de sa venue : te libérer du péché et te donner une espérance vivante que rien ne peut enlever."
+          },
+          "verses": [
+            "Mateo 1:21"
+          ],
+          "reflectionHeader": {
+            "es": "Alegría pura al concluir el día",
+            "en": "Pure joy as the day concludes",
+            "pt": "Alegria pura ao concluir o dia",
+            "fr": "Joie pure à la fin de la journée"
+          },
+          "reflection": {
+            "es": "El mayor tesoro de este día ya ha sido depositado en tu corazón. Cierra los ojos con la seguridad de que perteneces al Salvador que vino a buscarte y a darte vida eterna.",
+            "en": "The greatest treasure of this day has already been placed in your heart. Close your eyes with the assurance that you belong to the Savior who came to seek you and give you eternal life.",
+            "pt": "O maior tesouro deste dia já foi depositado em seu coração. Feche os olhos com a certeza de que você pertence ao Salvador que veio procurá-lo e lhe dar a vida eterna.",
+            "fr": "Le plus grand trésor de ce jour a déjà été déposé dans ton cœur. Ferme les yeux avec la certitude que tu appartiens au Sauveur venu te chercher para te donner la vie éternelle."
+          }
+        },
+        {
+          "id": "paz_prometida",
+          "label": {
+            "es": "Recibir su paz",
+            "en": "Receive His peace",
+            "pt": "Receber Sua paz",
+            "fr": "Recevoir Sa paix"
+          },
+          "responseTitle": {
+            "es": "Paz en la tierra para los hombres",
+            "en": "Peace on earth to all people",
+            "pt": "Paz na terra para os homens",
+            "fr": "Paix sur la terre pour les hommes"
+          },
+          "responseText": {
+            "es": "Abriste espacio en tu espíritu para acoger la calma celestial que trajeron los ángeles, permitiendo que sosiegue tu inquietud.",
+            "en": "You opened room in your spirit to welcome the heavenly calm brought by the angels, allowing it to quiet your anxiety.",
+            "pt": "Você abriu espaço em seu espírito para acolher a calma celestial trazida pelos anjos, permitindo que ela aquietasse sua inquietação.",
+            "fr": "Tu as fait de la place dans ton esprit pour accueillir le calme céleste apporté par les anges, lui permettant d'apaiser ton inquiétude."
+          },
+          "verses": [
+            "Lucas 2:14"
+          ],
+          "reflectionHeader": {
+            "es": "El descanso que trae su venida",
+            "en": "The rest brought by His coming",
+            "pt": "O descanso que Sua vinda traz",
+            "fr": "Le repos apporté par Sa venue"
+          },
+          "reflection": {
+            "es": "La paz de Dios no depende de las circunstancias externas, sino de la presencia del Príncipe de Paz en ti. Que su tranquilidad guarde hoy tu mente y te conceda un sueño sereno.",
+            "en": "God's peace does not depend on external circumstances, but on the presence of the Prince of Peace within you. May His quietness guard your mind tonight and grant you serene sleep.",
+            "pt": "A paz de Deus não depende das circunstâncias externas, mas da presença do Príncipe da Paz em você. Que a Sua tranquilidade guarde sua mente hoje e lhe conceda um sono sereno.",
+            "fr": "La paix de Dieu ne dépend pas des circonstances extérieures, mais de la présence du Prince de la Paix en toi. Que sa tranquillité garde ton esprit ce soir et t'accorde un sommeil serein."
+          }
+        },
+        {
+          "id": "gracia_revelada",
+          "label": {
+            "es": "Remercier Sa grâce",
+            "en": "Thank Him for grace",
+            "pt": "Agradecer a graça",
+            "fr": "Remercier Sa grâce"
+          },
+          "responseTitle": {
+            "es": "La gracia que rescata y transforma",
+            "en": "The grace that rescues and transforms",
+            "pt": "A graça que resgata e transforma",
+            "fr": "La grâce qui sauve et transforme"
+          },
+          "responseText": {
+            "es": "Reconociste que el nacimiento de Jesús es la manifestación visible del favor inmerecido de Dios para renovar todas las cosas.",
+            "en": "You recognized that the birth of Jesus is the visible manifestation of God's unmerited favor renewing all things.",
+            "pt": "Você reconheceu que o nascimento de Jesus é a manifestação visível do favor imerecido de Deus para renovar todas as coisas.",
+            "fr": "Tu as reconnu que la naissance de Jésus est la manifestation visible de la grâce imméritée de Dieu pour renouveler toutes choses."
+          },
+          "verses": [
+            "Tito 2:11"
+          ],
+          "reflectionHeader": {
+            "es": "Gratitud eterna por su perdón",
+            "en": "Eternal gratitude for His pardon",
+            "pt": "Gratidão eterna por Seu perdão",
+            "fr": "Gratitude éternelle pour Son pardon"
+          },
+          "reflection": {
+            "es": "La gracia ha aparecido para enseñarnos a vivir sobria y piadosamente. Al concluir la jornada, da gracias por este regalo perfecto que te cubre por completo y renueva tus fuerzas.",
+            "en": "Grace has appeared to teach us to live soberly and godly lives. As the day concludes, give thanks for this perfect gift that covers you completely and renews your strength.",
+            "pt": "A graça se manifestou para nos ensinar a viver de forma sóbria e piedosa. Ao concluir o dia, dê graças por este presente perfeito que o cobre completamente e renova suas forças.",
+            "fr": "La grâce s'est manifestée pour nous apprendre à vivre avec sagesse et piété. En terminant cette journée, rends grâce pour ce don parfait qui te couvre entièrement et renouvelle tes forces."
+          }
+        },
+        {
+          "id": "luz_inmortal",
+          "label": {
+            "es": "Caminar en su luz",
+            "en": "Walk in His light",
+            "pt": "Caminhar em Sua luz",
+            "fr": "Marcher dans Sa lumière"
+          },
+          "responseTitle": {
+            "es": "Una luz que ninguna sombra apaga",
+            "en": "A light no shadow can overcome",
+            "pt": "Uma luz que nenhuma sombra apaga",
+            "fr": "Une lumière que nulle ombre n'éteint"
+          },
+          "responseText": {
+            "es": "Permitiste que el resplandor de Cristo disipara la tiniebla de la duda y guiar tu andar con seguridad durante el día.",
+            "en": "You allowed the radiance of Christ to dispel the darkness of doubt and guide your path with certainty throughout the day.",
+            "pt": "Você permitiu que o resplendor de Cristo dissipasse a escuridão da dúvida e guiasse seus passos com segurança durante o dia.",
+            "fr": "Tu as laissé la clarté du Christ dissiper l'obscurité du doute et guider tes pas en toute sécurité tout au long de la journée."
+          },
+          "verses": [
+            "Juan 8:12"
+          ],
+          "reflectionHeader": {
+            "es": "Esperanza encendida esta noche",
+            "en": "Hope kindled tonight",
+            "pt": "Esperança acesa esta noite",
+            "fr": "Espérance allumée ce soir"
+          },
+          "reflection": {
+            "es": "La luz del mundo ha venido para quedarse. Aunque la noche sea oscura, en tu alma brilla la llama inagotable de su amor. Duerme en paz, sabiendo que mañana su luz seguirá guiando tus pasos.",
+            "en": "The Light of the world has come to stay. Though the night be dark, the unfailing flame of His love shines in your soul. Sleep in peace, knowing His light will continue to guide your steps tomorrow.",
+            "pt": "A luz do mundo veio para ficar. Mesmo que a noite seja escura, em sua alma brilha a chama inesgotável do Seu amor. Durma em paz, sabendo que amanhã Sua luz continuará guiando seus passos.",
+            "fr": "La lumière du monde est venue pour rester. Même si la nuit est sombre, la flamme inépuisable de son amour brille dans ton âme. Dors en paix, sachant que demain sa lumière continuera de guider tes pas."
           }
         }
       ]
