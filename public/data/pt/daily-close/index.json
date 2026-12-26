@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -22998,6 +22998,236 @@
             "en": "The Light of the world has come to stay. Though the night be dark, the unfailing flame of His love shines in your soul. Sleep in peace, knowing His light will continue to guide your steps tomorrow.",
             "pt": "A luz do mundo veio para ficar. Mesmo que a noite seja escura, em sua alma brilha a chama inesgotável do Seu amor. Durma em paz, sabendo que amanhã Sua luz continuará guiando seus passos.",
             "fr": "La lumière du monde est venue pour rester. Même si la nuit est sombre, la flamme inépuisable de son amour brille dans ton âme. Dors en paix, sachant que demain sa lumière continuera de guider tes pas."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿Cómo cuidaste hoy la quietud de tu corazón al terminar la jornada?",
+        "en": "How did you guard the quietness of your heart at the end of this day?",
+        "pt": "Como você guardou hoje a quietude do seu coração ao encerrar o dia?",
+        "fr": "Comment as-tu préservé aujourd'hui la quiétude de ton cœur ce soir ?"
+      },
+      "options": [
+        {
+          "id": "meditar_en_silencio",
+          "label": {
+            "es": "Meditar en silencio",
+            "en": "Silent meditation",
+            "pt": "Meditar em silêncio",
+            "fr": "Méditer en silence"
+          },
+          "responseTitle": {
+            "es": "Un rincón de sosiego ante Dios",
+            "en": "A quiet space before God",
+            "pt": "Um canto de sossego diante de Deus",
+            "fr": "Un havre de paix devant Dieu"
+          },
+          "responseText": {
+            "es": "Buscaste pausar el bullicio exterior para aquietar el espíritu ante la sola presencia del Señor.",
+            "en": "You sought to pause external noise to quiet your spirit before the sole presence of the Lord.",
+            "pt": "Você buscou pausar o barulho exterior para aquietar o espírito diante da só presença do Senhor.",
+            "fr": "Tu as cherché à faire une pause dans le bruit extérieur pour apaiser ton esprit devant la seule présence du Seigneur."
+          },
+          "verses": [
+            "Salmos 46:10"
+          ],
+          "reflectionHeader": {
+            "es": "El silencio habla de su amor",
+            "en": "Silence speaks of His love",
+            "pt": "O silêncio fala do Seu amor",
+            "fr": "Le silence parle de son amour"
+          },
+          "reflection": {
+            "es": "Al apagar los ruidos de la jornada, abres espacio para que la voz de Dios resuene con ternura. En la quietud, el alma recupera su rumbo y recuerda que Él sostiene soberanamente cada detalle.",
+            "en": "By silencing the noise of the day, you open space for God's voice to echo with tenderness. In stillness, the soul regains its compass and remembers that He sovereignly holds every detail.",
+            "pt": "Ao desligar os ruídos do dia, você abre espaço para que a voz de Deus ressoe com ternura. Na quietude, a alma recupera o rumo e lembra que Ele sustenta soberanamente cada detalhe.",
+            "fr": "En faisant taire les bruits de la journée, tu laisses de la place à la voix de Dieu pour résonner avec tendresse. Dans le calme, l'âme retrouve son cap et se rappelle qu'Il tient chaque détail avec souveraineté."
+          }
+        },
+        {
+          "id": "guardar_la_sencillez",
+          "label": {
+            "es": "Cuidar la sencillez",
+            "en": "Cherish simplicity",
+            "pt": "Cuidar da simplicidade",
+            "fr": "Garder la simplicité"
+          },
+          "responseTitle": {
+            "es": "Contentamiento en lo esencial",
+            "en": "Contentment in what matters",
+            "pt": "Contentamento no essencial",
+            "fr": "Contentement dans l'essentiel"
+          },
+          "responseText": {
+            "es": "Elegiste valorar los pequeños obsequios invisibles del día sin dejarte llevar por excesos ni afanes.",
+            "en": "You chose to value the day's small, invisible gifts without being carried away by excess or worries.",
+            "pt": "Você escolheu valorizar os pequenos presentes invisíveis do dia sem se deixar levar por excessos ou afãs.",
+            "fr": "Tu as choisi de valoriser les petits cadeaux invisibles de la journée sans te laisser emporter par l'excès ou les soucis."
+          },
+          "verses": [
+            "1 Timoteo 6:6"
+          ],
+          "reflectionHeader": {
+            "es": "Riqueza pura en el corazón",
+            "en": "True richness in the heart",
+            "pt": "Riqueza pura no coração",
+            "fr": "Vraie richesse dans le cœur"
+          },
+          "reflection": {
+            "es": "La verdadera abundancia no reside en la acumulación de bienes ni en el aplauso del mundo, sino en un corazón satisfecho con la gracia divina. Dar gracias por lo humilde nos llena de profunda paz.",
+            "en": "True abundance lies not in accumulating goods or receiving worldly applause, but in a heart satisfied with divine grace. Giving thanks for humble things fills us with profound peace.",
+            "pt": "A verdadeira abundância não reside na acumulação de bens nem no aplauso do mundo, mas em um coração satisfeito com a graça divina. Dar graças pelo humilde nos enche de profunda paz.",
+            "fr": "La vraie abondance ne réside pas dans l'accumulation de biens ni dans les applaudissements du monde, mais dans un cœur satisfait de la grâce divine. Rendre grâce pour l'humble nous remplit d'une paix profonde."
+          }
+        },
+        {
+          "id": "renovar_la_esperanza",
+          "label": {
+            "es": "Renovar la esperanza",
+            "en": "Renew hope",
+            "pt": "Renovar a esperança",
+            "fr": "Renouveler l'espoir"
+          },
+          "responseTitle": {
+            "es": "Nuevas fuerzas para tu alma",
+            "en": "New strength for your soul",
+            "pt": "Novas forças para sua alma",
+            "fr": "Des forces nouvelles pour ton âme"
+          },
+          "responseText": {
+            "es": "Depositaste tu cansancio en el Señor para cobrar ánimo renovado ante los retos venideros.",
+            "en": "You placed your weariness in the Lord to gain renewed courage for the challenges ahead.",
+            "pt": "Você depositou seu cansaço no Senhor para ganhar ânimo renovado diante dos desafios futuros.",
+            "fr": "Tu as déposé ta fatigue dans le Seigneur pour puiser un courage renouvelé face aux défis à venir."
+          },
+          "verses": [
+            "Isaías 40:31"
+          ],
+          "reflectionHeader": {
+            "es": "Dios sostiene tus alas",
+            "en": "God sustains your wings",
+            "pt": "Deus sustenta suas asas",
+            "fr": "Dieu soutient tes ailes"
+          },
+          "reflection": {
+            "es": "Quien espera en el Señor no camina con sus propias fuerzas desgastadas, sino impulsado por la gracia. Al descansar esta noche, recuerda que Dios vela por ti y prepara mañanas de restauración.",
+            "en": "Whoever waits on the Lord does not walk with worn-out strength, but propelled by grace. As you rest tonight, remember that God watches over you and prepares mornings of restoration.",
+            "pt": "Quem espera no Senhor não caminha com suas próprias forças desgastadas, mas impulsionado pela graça. Ao descansar esta noite, lembre-se de que Deus cuida de você e prepara manhãs de restauração.",
+            "fr": "Celui qui espère en l'Éternel ne marche pas avec ses propres forces épuisées, mais porté par la grâce. En te reposant ce soir, rappelle-toi que Dieu veille sur toi et prépare des matins de restauration."
+          }
+        },
+        {
+          "id": "permanecer_en_paz",
+          "label": {
+            "es": "Permanecer en paz",
+            "en": "Abide in peace",
+            "pt": "Permanecer em paz",
+            "fr": "Demeurer en paix"
+          },
+          "responseTitle": {
+            "es": "La calma que supera todo temor",
+            "en": "A calm that overcomes all fear",
+            "pt": "A calma que supera todo medo",
+            "fr": "Le calme qui surpasse toute peur"
+          },
+          "responseText": {
+            "es": "Guardaste tu mente en la promesa de tranquilidad que solo Jesucristo puede infundir.",
+            "en": "You guarded your mind in the promise of tranquility that only Jesus Christ can bestow.",
+            "pt": "Você guardou sua mente na promessa de tranquilidade que só Jesus Cristo pode infundir.",
+            "fr": "Tu as gardé ton esprit dans la promesse de tranquillité que seul Jésus-Christ peut donner."
+          },
+          "verses": [
+            "Juan 14:27"
+          ],
+          "reflectionHeader": {
+            "es": "Su paz vela tu descanso",
+            "en": "His peace watches your rest",
+            "pt": "Sua paz guarda seu descanso",
+            "fr": "Sa paix veille sur ton repos"
+          },
+          "reflection": {
+            "es": "La paz que el Señor otorga no depende de las circunstancias externas, sino de su presencia constante. Al recostar tu cabeza, entrega toda inquietud y deja que su abrazo envuelva tu corazón.",
+            "en": "The peace the Lord bestows does not depend on external circumstances, but on His constant presence. As you lay your head down, surrender all worry and let His embrace unfold around your heart.",
+            "pt": "A paz que o Senhor concede não depende das circunstâncias externas, mas da Sua presença constante. Ao recliná-la na almofada, entregue toda inquietação e deixe que Seu abraço envolva seu coração.",
+            "fr": "La paix que le Seigneur donne ne dépend pas des circonstances extérieures, mais de sa présence constante. En posant ta tête ce soir, remets-lui toute inquiétude et laisse son amour entourer ton cœur."
+          }
+        },
+        {
+          "id": "ofrecer_bondad",
+          "label": {
+            "es": "Ofrecer bondad",
+            "en": "Offer kindness",
+            "pt": "Oferecer bondade",
+            "fr": "Offrir de la bonté"
+          },
+          "responseTitle": {
+            "es": "El eco de un gesto generoso",
+            "en": "The echo of a generous heart",
+            "pt": "O eco de um gesto generoso",
+            "fr": "L'écho d'un geste généreux"
+          },
+          "responseText": {
+            "es": "Buscaste tratar a tu prójimo con calidez y paciencia, reflejando el amor que has recibido.",
+            "en": "You sought to treat your neighbor with warmth and patience, reflecting the love you have received.",
+            "pt": "Você buscou tratar seu próximo com calor e paciência, refletindo o amor que recebeu.",
+            "fr": "Tu as cherché à traiter ton prochain avec chaleur et patience, en reflétant l'amour que tu as reçu."
+          },
+          "verses": [
+            "Hebreos 13:2"
+          ],
+          "reflectionHeader": {
+            "es": "El amor de Dios se comparte",
+            "en": "God's love is shared",
+            "pt": "O amor de Deus se compartilha",
+            "fr": "L'amour de Dieu se partage"
+          },
+          "reflection": {
+            "es": "Cada acto desinteresado de bondad es un testimonio silencioso del Evangelio. Al extender la mano u ofrecer palabras de aliento, permites que la luz divina transforme las vidas a tu alrededor.",
+            "en": "Every selfless act of kindness is a quiet testimony of the Gospel. By reaching out or offering encouraging words, you allow divine light to transform the lives around you.",
+            "pt": "Cada ato desinteressado de bondade é um testemunho silencioso do Evangelho. Ao estender a mão ou oferecer palavras de ânimo, você permite que a luz divina transforme as vidas ao seu redor.",
+            "fr": "Chaque acte désintéressé de bonté est un témoignage silencieux de l'Évangile. En tendant la main ou en offrant des mots d'encouragement, tu permets à la lumière divine de transformer les vies autour de toi."
+          }
+        },
+        {
+          "id": "entregar_el_manana",
+          "label": {
+            "es": "Entregar el mañana",
+            "en": "Entrust tomorrow",
+            "pt": "Entregar o amanhã",
+            "fr": "Confier demain"
+          },
+          "responseTitle": {
+            "es": "Confianza total en su providencia",
+            "en": "Full trust in His providence",
+            "pt": "Confiança total na Sua providência",
+            "fr": "Confiance totale en sa providence"
+          },
+          "responseText": {
+            "es": "Rendiste los planes venideros en manos del Padre, reconociendo su guía perfecta.",
+            "en": "You surrendered coming plans into the Father's hands, recognizing His perfect guidance.",
+            "pt": "Você entregou os planos futuros nas mãos do Pai, reconhecendo a guia perfeita dEle.",
+            "fr": "Tu as remis les projets futurs entre les mains du Père, en reconnaissant sa conduite parfaite."
+          },
+          "verses": [
+            "Proverbios 16:3"
+          ],
+          "reflectionHeader": {
+            "es": "Tus días están seguros en Él",
+            "en": "Your days are safe in Him",
+            "pt": "Seus dias estão seguros Nele",
+            "fr": "Tes jours sont en sécurité en Lui"
+          },
+          "reflection": {
+            "es": "Soltar la necesidad de controlarlo todo trae un descanso inestimable al corazón. Dios ya habita en tu mañana; puedes dormir en paz sabiendo que sus caminos son de bien y de verdadera bendición.",
+            "en": "Releasing the need to control everything brings priceless rest to the heart. God is already in your tomorrow; you can sleep in peace knowing His ways are for good and true blessing.",
+            "pt": "Soltar a necessidade de controlar tudo traz um descanso inestimável ao coração. Deus já habita no seu amanhã; você pode dormir em paz sabendo que os caminhos dEle são de bem e de bênção.",
+            "fr": "Lâcher la nécessité de tout contrôler apporte un repos inestimable au cœur. Dieu habite déjà ton lendemain; tu peux dormir en paix en sachant que ses voies sont faites de bien et de bénédiction."
           }
         }
       ]
