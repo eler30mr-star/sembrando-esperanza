@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -23228,6 +23228,236 @@
             "en": "Releasing the need to control everything brings priceless rest to the heart. God is already in your tomorrow; you can sleep in peace knowing His ways are for good and true blessing.",
             "pt": "Soltar a necessidade de controlar tudo traz um descanso inestimável ao coração. Deus já habita no seu amanhã; você pode dormir em paz sabendo que os caminhos dEle são de bem e de bênção.",
             "fr": "Lâcher la nécessité de tout contrôler apporte un repos inestimable au cœur. Dieu habite déjà ton lendemain; tu peux dormir en paix en sachant que ses voies sont faites de bien et de bénédiction."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera buscaste la sabiduría de Dios al tomar tus decisiones hoy?",
+        "en": "How did you seek God's wisdom when making your decisions today?",
+        "pt": "De que maneira você buscou a sabedoria de Deus ao tomar suas decisões hoje?",
+        "fr": "De quelle manière as-tu cherché la sagesse de Dieu dans tes choix aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "consultar_la_biblia",
+          "label": {
+            "es": "Consultar su Palabra",
+            "en": "Consulting His Word",
+            "pt": "Consultar Sua Palavra",
+            "fr": "Consulter sa Parole"
+          },
+          "responseTitle": {
+            "es": "La verdad que guía cada paso",
+            "en": "The truth guiding every step",
+            "pt": "A verdade que guia cada passo",
+            "fr": "La vérité qui guide chaque pas"
+          },
+          "responseText": {
+            "es": "Al buscar en las Escrituras, encontraste la luz necesaria para caminar con seguridad.",
+            "en": "By searching the Scriptures, you found the light needed to walk with confidence.",
+            "pt": "Ao buscar nas Escrituras, você encontrou a luz necessária para caminhar com segurança.",
+            "fr": "En cherchant dans l'Écriture, tu as trouvé la lumière pour marcher avec assurance."
+          },
+          "verses": [
+            "Proverbios 3:6"
+          ],
+          "reflectionHeader": {
+            "es": "La Palabra como brújula diaria",
+            "en": "The Word as a daily compass",
+            "pt": "A Palavra como bússola diária",
+            "fr": "La Parole comme boussole quotidienne"
+          },
+          "reflection": {
+            "es": "Cuando acudimos a la Biblia antes de decidir, permitimos que la verdad eterna ordene nuestros pensamientos. Que esta noche descanses sabiendo que Dios endereza las sendas de quienes confían en Él.",
+            "en": "When we turn to the Bible before making decisions, we allow eternal truth to align our thoughts. May you rest tonight knowing that God makes straight the paths of those who trust Him.",
+            "pt": "Quando recorremos à Bíblia antes de decidir, permitimos que a verdade eterna ordene nossos pensamentos. Que esta noite você descanse sabendo que Deus endireita os caminhos de quem confia Nele.",
+            "fr": "Lorsque nous nous tournons vers la Bible avant de décider, nous laissons la vérité éternelle ordonner nos pensées. Repose-toi ce soir en sachant que Dieu aplanit les sentiers de ceux qui Lui font confiance."
+          }
+        },
+        {
+          "id": "buscar_buen_consejo",
+          "label": {
+            "es": "Buscar buen consejo",
+            "en": "Seeking good counsel",
+            "pt": "Buscar bom conselho",
+            "fr": "Chercher conseil"
+          },
+          "responseTitle": {
+            "es": "La prudencia de escuchar a otros",
+            "en": "The prudence of listening to others",
+            "pt": "A prudência de ouvir os outros",
+            "fr": "La prudence d'écouter les autres"
+          },
+          "responseText": {
+            "es": "Abrir el oído al consejo sabio muestra un corazón dispuesto a aprender y crecer.",
+            "en": "Opening your ear to wise counsel shows a heart willing to learn and grow.",
+            "pt": "Abrir os ouvidos ao conselho sábio mostra um coração disposto a aprender e crescer.",
+            "fr": "Ouvrir son oreille aux conseils sages montre un cœur prêt à apprendre et à grandir."
+          },
+          "verses": [
+            "Proverbios 15:22"
+          ],
+          "reflectionHeader": {
+            "es": "Fortaleza en la comunidad sabia",
+            "en": "Strength in a wise community",
+            "pt": "Fortaleza na comunidade sábia",
+            "fr": "La force d'une communauté sage"
+          },
+          "reflection": {
+            "es": "Dios utiliza a personas sabias a nuestro alrededor para confirmar sus propósitos y librarnos del error. Agradece hoy por quienes aportan claridad a tus decisiones con humildad.",
+            "en": "God uses wise people around us to confirm His purposes and keep us from error. Be thankful tonight for those who bring clarity to your decisions with humility.",
+            "pt": "Deus usa pessoas sábias ao nosso redor para confirmar Seus propósitos e nos livrar do erro. Agradeça hoje por aqueles que trazem clareza às suas decisões com humildade.",
+            "fr": "Dieu utilise des personnes sages autour de nous pour confirmer Ses desseins et nous préserver de l'erreur. Remercie ce soir ceux qui apportent de la clarté dans tes choix."
+          }
+        },
+        {
+          "id": "orar_antes_de_actuar",
+          "label": {
+            "es": "Orar antes de actuar",
+            "en": "Praying before acting",
+            "pt": "Orar antes de agir",
+            "fr": "Prier avant d'agir"
+          },
+          "responseTitle": {
+            "es": "Oración que precede a la acción",
+            "en": "Prayer preceding action",
+            "pt": "Oração que precede a ação",
+            "fr": "La prière avant l'action"
+          },
+          "responseText": {
+            "es": "Detenerte a orar antes de responder o actuar demostró una profunda confianza en Dios.",
+            "en": "Pausing to pray before responding or acting showed a deep trust in God.",
+            "pt": "Pausar para orar antes de responder ou agir demonstrou uma profunda confiança em Deus.",
+            "fr": "Prendre un temps de prière avant d'agir a montré une profonde confiance en Dieu."
+          },
+          "verses": [
+            "Salmos 143:8"
+          ],
+          "reflectionHeader": {
+            "es": "La paz de la oración constante",
+            "en": "The peace of constant prayer",
+            "pt": "A paz da oração constante",
+            "fr": "La paix d'une prière constante"
+          },
+          "reflection": {
+            "es": "Entregar los planes en oración temprano o durante el día nos libra del apresuramiento impulsivo. Descansa en la certeza de que Dios escucha y responde a la petición sincera.",
+            "en": "Surrendering plans in prayer throughout the day protects us from impulsive hurry. Rest in the certainty that God hears and answers sincere prayers.",
+            "pt": "Entregar os planos em oração ao longo do dia nos livra da pressa impulsiva. Descanse na certeza de que Deus ouve e responde à petição sincera.",
+            "fr": "Remettre tes projets dans la prière te préserve de la précipitation. Repose-toi avec la certitude que Dieu écoute et répond à la prière sincère."
+          }
+        },
+        {
+          "id": "meditar_con_calma",
+          "label": {
+            "es": "Meditar con calma",
+            "en": "Reflecting calmly",
+            "pt": "Meditar com calma",
+            "fr": "Méditer avec calme"
+          },
+          "responseTitle": {
+            "es": "Ponderar el camino con paciencia",
+            "en": "Pondering the path with patience",
+            "pt": "Ponderar o caminho com paciência",
+            "fr": "Pondérer le chemin avec patience"
+          },
+          "responseText": {
+            "es": "Tomar distancia para reflexionar te ayudó a discernir lo valioso de lo pasajero.",
+            "en": "Taking time to reflect helped you discern what is valuable from what is fleeting.",
+            "pt": "Tomar distância para refletir ajudou você a discernir o valioso do passageiro.",
+            "fr": "Prendre du recul pour réfléchir t'a aidé à discerner l'essentiel de l'éphémère."
+          },
+          "verses": [
+            "Proverbios 4:26"
+          ],
+          "reflectionHeader": {
+            "es": "Pasos firmes en la reflexión",
+            "en": "Firm steps through reflection",
+            "pt": "Passos firmes na reflexão",
+            "fr": "Des pas fermes dans la réflexion"
+          },
+          "reflection": {
+            "es": "Examinar la dirección de nuestros pasos antes de avanzar evita caídas innecesarias. Al cerrar la jornada, celebra la quietud que permite a la verdad acomodarse en tu alma.",
+            "en": "Examining the direction of our steps before moving forward prevents unnecessary falls. As you close the day, celebrate the quietness that allows truth to settle in your soul.",
+            "pt": "Examinar a direção dos nossos passos antes de avançar evita quedas desnecessárias. Ao encerrar o dia, celebre a quietud que permite à verdade se acomodar na sua alma.",
+            "fr": "Examiner la direction de nos pas avant d'avancer évite des chutes inutiles. En finissant cette journée, célèbre la quiétude qui permet à la vérité de s'installer en toi."
+          }
+        },
+        {
+          "id": "proteger_el_corazon",
+          "label": {
+            "es": "Guardar el corazón",
+            "en": "Guarding the heart",
+            "pt": "Guardar o coração",
+            "fr": "Garder son cœur"
+          },
+          "responseTitle": {
+            "es": "Filtrar deseos con discernimiento",
+            "en": "Filtering desires with discernment",
+            "pt": "Filtrar desejos com discernimento",
+            "fr": "Filtrer les désirs avec discernement"
+          },
+          "responseText": {
+            "es": "Al cuidar tus motivos internos, permitiste que la pureza guiara cada elección.",
+            "en": "By guarding your inner motives, you allowed purity to guide every choice.",
+            "pt": "Ao cuidar dos seus motivos internos, você permitiu que a pureza guiasse cada escolha.",
+            "fr": "En veillant sur tes motivations intérieures, tu as laissé la pureté guider tes choix."
+          },
+          "verses": [
+            "Proverbios 4:23"
+          ],
+          "reflectionHeader": {
+            "es": "La fuente de una vida pura",
+            "en": "The wellspring of a pure life",
+            "pt": "A fonte de uma vida pura",
+            "fr": "La source d'une vie pure"
+          },
+          "reflection": {
+            "es": "De lo que guardamos en el corazón brota la calidad de nuestras decisiones y acciones. Que Dios limpie y cuide tu interior mientras duermes para amanecer con renovada luz.",
+            "en": "From what we guard in the heart flows the quality of our decisions and actions. May God cleanse and protect your inner self as you sleep to awaken with renewed light.",
+            "pt": "Do que guardamos no coração brota a qualidade das nossas decisões e ações. Que Deus limpe e cuide do seu interior enquanto você dorme para amanhecer com luz renovada.",
+            "fr": "De ce que nous gardons dans le cœur découle la qualité de nos choix et de nos actes. Que Dieu garde ton cœur pendant ton sommeil pour te réveiller renouvelé."
+          }
+        },
+        {
+          "id": "confiar_en_su_guia",
+          "label": {
+            "es": "Confiar en su guía",
+            "en": "Trusting His guidance",
+            "pt": "Confiar na Sua guia",
+            "fr": "Faire confiance"
+          },
+          "responseTitle": {
+            "es": "Entrega completa a la voluntad divina",
+            "en": "Complete surrender to divine will",
+            "pt": "Entrega completa à vontade divina",
+            "fr": "Abandon total à la volonté divine"
+          },
+          "responseText": {
+            "es": "Rendir el control personal te dio la libertad para avanzar con fe y tranquilidad.",
+            "en": "Surrendering personal control gave you the freedom to move forward with faith and peace.",
+            "pt": "Render o controle pessoal deu a você a liberdade para avançar com fé e tranquilidade.",
+            "fr": "Lâcher le contrôle personnel t'a donné la liberté d'avancer avec foi et paix."
+          },
+          "verses": [
+            "Isaías 58:11"
+          ],
+          "reflectionHeader": {
+            "es": "Guía continua del Señor",
+            "en": "The Lord's continuous guidance",
+            "pt": "Guia contínua do Senhor",
+            "fr": "La guidance continue du Seigneur"
+          },
+          "reflection": {
+            "es": "La verdadera sabiduría consiste en reconocer que no tenemos todas las respuestas, pero caminamos con quien sí las tiene. Reposa seguro bajo la dirección constante del Señor.",
+            "en": "True wisdom lies in recognizing that we don't have all answers, but we walk with the One who does. Rest securely under the Lord's constant direction.",
+            "pt": "A verdadeira sabedoria consiste em reconhecer que não temos todas as respostas, mas caminhamos com quem as tem. Repouse seguro sob a direção constante do Senhor.",
+            "fr": "La vraie sagesse consiste à reconnaître que nous n'avons pas toutes les réponses, mais que nous marchons avec Celui qui les a. Repose-toi sous Sa direction permanente."
           }
         }
       ]
