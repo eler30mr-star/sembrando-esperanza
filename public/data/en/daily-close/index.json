@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -23458,6 +23458,236 @@
             "en": "True wisdom lies in recognizing that we don't have all answers, but we walk with the One who does. Rest securely under the Lord's constant direction.",
             "pt": "A verdadeira sabedoria consiste em reconhecer que não temos todas as respostas, mas caminhamos com quem as tem. Repouse seguro sob a direção constante do Senhor.",
             "fr": "La vraie sagesse consiste à reconnaître que nous n'avons pas toutes les réponses, mais que nous marchons avec Celui qui les a. Repose-toi sous Sa direction permanente."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera buscaste guardar la integridad de tu corazón hoy?",
+        "en": "How did you strive to keep integrity in your heart today?",
+        "pt": "De que maneira você buscou manter a integridade do coração hoje?",
+        "fr": "Comment as-tu cherché à garder un cœur intègre aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "hablar_con_verdad",
+          "label": {
+            "es": "Hablar con verdad",
+            "en": "Speaking truth",
+            "pt": "Falar a verdade",
+            "fr": "Parler avec vérité"
+          },
+          "responseTitle": {
+            "es": "La honestidad refleja a Cristo",
+            "en": "Honesty reflects Christ",
+            "pt": "A honestidade reflete a Cristo",
+            "fr": "L'honnêteté reflète le Christ"
+          },
+          "responseText": {
+            "es": "Decidiste comunicarte con transparencia y sinceridad, evitando el engaño o la exageración en tus palabras.",
+            "en": "You chose to communicate with transparency and sincerity, avoiding deceit or exaggeration in your words.",
+            "pt": "Você decidiu se comunicar com transparência e sinceridade, evitando o engano ou a exageração nas palavras.",
+            "fr": "Tu as choisi de communiquer avec transparence et sincérité, en évitant la tromperie ou l'exagération."
+          },
+          "verses": [
+            "Efesios 4:25"
+          ],
+          "reflectionHeader": {
+            "es": "Verdad en lo íntimo",
+            "en": "Truth in the inner self",
+            "pt": "Verdade no íntimo",
+            "fr": "La vérité au fond du cœur"
+          },
+          "reflection": {
+            "es": "Cuando alineamos nuestras palabras con la verdad de Dios, traemos luz al entorno y descansamos en su paz. Tu sinceridad de hoy honra a tu Creador.",
+            "en": "When we align our words with God's truth, we bring light to our surroundings and rest in His peace. Your honesty today honors your Creator.",
+            "pt": "Quando alinhamos nossas palavras com a verdade de Deus, trazemos luz ao nosso redor e descansamos em sua paz. Sua sinceridade hoje honra o Criador.",
+            "fr": "Lorsque nous alignons nos paroles sur la vérité de Dieu, nous apportons la lumière autour de nous. Ta sincérité d'aujourd'hui honore ton Créateur."
+          }
+        },
+        {
+          "id": "elegir_la_humildad",
+          "label": {
+            "es": "Elegir la humildad",
+            "en": "Choosing humility",
+            "pt": "Escolher a humildade",
+            "fr": "Choisir l'humilité"
+          },
+          "responseTitle": {
+            "es": "Un espíritu dispuesto a aprender",
+            "en": "A spirit willing to learn",
+            "pt": "Um espírito disposto a aprender",
+            "fr": "Un esprit prêt à apprendre"
+          },
+          "responseText": {
+            "es": "Preferiste anteponer el bienestar ajeno y reconocer tus limitaciones antes que buscar vanagloria o tener la razón.",
+            "en": "You preferred to put others first and recognize your limits rather than seeking self-glory or needing to be right.",
+            "pt": "Você preferiu colocar o bem-estar dos outros em primeiro lugar e reconhecer suas limitações em vez de buscar vanglória.",
+            "fr": "Tu as préféré faire passer les autres en premier y compris en reconnaissant tes limites plutôt que de chercher la vaine gloire."
+          },
+          "verses": [
+            "Filipenses 2:3"
+          ],
+          "reflectionHeader": {
+            "es": "La gracia de ser humilde",
+            "en": "The grace of humility",
+            "pt": "A graça de ser humilde",
+            "fr": "La grâce de l'humilité"
+          },
+          "reflection": {
+            "es": "La verdadera humildad abre el camino para que la gracia divina fluya libremente. Al bajar las armas del orgullo, encuentras verdadero reposo.",
+            "en": "True humility opens the path for divine grace to flow freely. Putting down the weapons of pride brings genuine rest.",
+            "pt": "A verdadeira humildade abre o caminho para que a graça divina flua livremente. Ao abandonar o orgulho, você encontra verdadeiro descanso.",
+            "fr": "La vraie humilité ouvre la voie à la grâce divine. En déposant les armes de l'orgueil, tu trouves un véritable repos."
+          }
+        },
+        {
+          "id": "fidelidad_en_secreto",
+          "label": {
+            "es": "Fidelidad en secreto",
+            "en": "Faithfulness in secret",
+            "pt": "Fidelidade em segredo",
+            "fr": "Fidélité en secret"
+          },
+          "responseTitle": {
+            "es": "Obediencia invisible al mundo",
+            "en": "Obedience unseen by the world",
+            "pt": "Obediência invisível ao mundo",
+            "fr": "Une obéissance invisible"
+          },
+          "responseText": {
+            "es": "Hiciste lo correcto incluso cuando nadie te observaba, buscando agradar a Dios antes que la aprobación humana.",
+            "en": "You did what was right even when no one was watching, seeking to please God rather than human approval.",
+            "pt": "Você fez o que era certo mesmo quando ninguém estava olhando, buscando agradar a Deus antes do aplauso humano.",
+            "fr": "Tu as fait ce qui était juste même quand personne ne regardait, cherchant à plaire à Dieu plutôt qu'aux hommes."
+          },
+          "verses": [
+            "Mateo 6:6"
+          ],
+          "reflectionHeader": {
+            "es": "El Padre ve en lo secreto",
+            "en": "The Father sees in secret",
+            "pt": "O Pai vê em segredo",
+            "fr": "Le Père voit dans le secret"
+          },
+          "reflection": {
+            "es": "Nada de lo que haces por amor a Dios en privado cae en el olvido. Tu fidelidad silenciosa fortalece los cimientos espirituales de tu vida.",
+            "en": "Nothing done in secret out of love for God goes unnoticed. Your silent faithfulness strengthens the spiritual foundations of your life.",
+            "pt": "Nada do que você faz por amor a Deus em segredo é esquecido. Sua fidelidade silenciosa fortalece as bases espirituais da sua vida.",
+            "fr": "Rien de ce que tu fais par amour pour Dieu dans le secret n'est oublié. Ta fidélité silencieuse fortifie ton âme."
+          }
+        },
+        {
+          "id": "perdonar_sin_reservas",
+          "label": {
+            "es": "Perdonar sin reservas",
+            "en": "Forgiving freely",
+            "pt": "Perdoar sem reservas",
+            "fr": "Pardonner sans réserve"
+          },
+          "responseTitle": {
+            "es": "Liberar la amargura del alma",
+            "en": "Releasing bitterness from soul",
+            "pt": "Libertar a amargura da alma",
+            "fr": "Libérer l'âme de l'amertume"
+          },
+          "responseText": {
+            "es": "Optaste por no guardar resentimiento ni cobrar deudas emocionales, imitando el perdón recibido en Cristo.",
+            "en": "You chose not to hold a grudge or count emotional debts, imitating the forgiveness received in Christ.",
+            "pt": "Você optou por não guardar ressentimento nem cobrar dívidas emocionais, imitando o perdão recebido em Cristo.",
+            "fr": "Tu as choisi de ne pas garder de rancœur ni de tenir compte des offenses, imitant le pardon reçu en Christ."
+          },
+          "verses": [
+            "Colosenses 3:13"
+          ],
+          "reflectionHeader": {
+            "es": "Libertad a través del perdón",
+            "en": "Freedom through forgiveness",
+            "pt": "Liberdade pelo perdão",
+            "fr": "La liberté par le pardon"
+          },
+          "reflection": {
+            "es": "Soltar la ofensa es un acto de confianza en la justicia de Dios. Al perdonar hoy, permites que tu corazón duerma liviano y bendecido.",
+            "en": "Releasing offense is an act of trust in God's justice. By forgiving today, you allow your heart to rest light and blessed.",
+            "pt": "Soltar a ofensa é um ato de confiança na justiça de Deus. Ao perdoar hoje, você permite que seu coração durma leve e abençoado.",
+            "fr": "Lâcher prise sur l'offense est un acte de confiance envers Dieu. En pardonnant aujourd'hui, tu permets à ton cœur de s'endormir en paix."
+          }
+        },
+        {
+          "id": "caminar_en_rectitud",
+          "label": {
+            "es": "Caminar en rectitud",
+            "en": "Walking uprightly",
+            "pt": "Caminhar em retidão",
+            "fr": "Marcher avec droiture"
+          },
+          "responseTitle": {
+            "es": "Pasos firmes y transparentes",
+            "en": "Firm and transparent steps",
+            "pt": "Passos firmes e transparentes",
+            "fr": "Des pas fermes et honnêtes"
+          },
+          "responseText": {
+            "es": "Procuraste actuar con justicia en tus responsabilidades diarias, honrando compromisos y cuidando de tus semejantes.",
+            "en": "You strived to act with justice in your daily duties, honoring commitments and caring for those around you.",
+            "pt": "Você buscou agir com justiça em suas tarefas diárias, honrando compromissos e cuidando do seu próximo.",
+            "fr": "Tu as cherché à agir avec justice dans tes tâches quotidiennes, en honorant tes engagements et ton prochain."
+          },
+          "verses": [
+            "Proverbios 10:9"
+          ],
+          "reflectionHeader": {
+            "es": "Seguridad en el buen camino",
+            "en": "Safety on the right path",
+            "pt": "Segurança no bom caminho",
+            "fr": "Sécurité sur le droit chemin"
+          },
+          "reflection": {
+            "es": "Quien camina en integridad camina confiado. Tu decisión de ser justo en el día a día te resguarda bajo la protección divina.",
+            "en": "Whoever walks in integrity walks securely. Your choice to be fair day by day keeps you safe under divine protection.",
+            "pt": "Quem caminha em integridade anda seguro. Sua decisão de ser justo no dia a dia o guarda sob a proteção divina.",
+            "fr": "Celui qui marche dans l'intégrité marche en sécurité. Ton choix d'être juste au quotidien te garde sous la protection divine."
+          }
+        },
+        {
+          "id": "guardar_pensamientos",
+          "label": {
+            "es": "Guardar los pensamientos",
+            "en": "Guarding my thoughts",
+            "pt": "Guardar os pensamentos",
+            "fr": "Garder mes pensées"
+          },
+          "responseTitle": {
+            "es": "Mente enfocada en lo edificante",
+            "en": "Mind focused on what builds up",
+            "pt": "Mente focada no que edifica",
+            "fr": "L'esprit axé sur le bien"
+          },
+          "responseText": {
+            "es": "Frenaste los pensamientos de duda, juicio o impureza para alimentar tu mente con lo bueno y lo puro.",
+            "en": "You stopped thoughts of doubt, judgment, or impurity to feed your mind with what is good and pure.",
+            "pt": "Você deteve pensamentos de dúvida, julgamento ou impureza para alimentar sua mente com o que é bom e puro.",
+            "fr": "Tu as arrêté les pensées de doute ou de jugement pour nourrir ton esprit de ce qui est beau et pur."
+          },
+          "verses": [
+            "Filipenses 4:8"
+          ],
+          "reflectionHeader": {
+            "es": "Paz interior renovada",
+            "en": "Renewed inner peace",
+            "pt": "Paz interior renovada",
+            "fr": "Paix intérieure renouvelée"
+          },
+          "reflection": {
+            "es": "Cuidar la mente es guardar la fuente de tus acciones. Al enfocar hoy tus reflexiones en la belleza de Dios, hallas serenidad para descansar.",
+            "en": "Guarding your mind is guarding the source of your actions. By focusing your thoughts on God's beauty today, you find peace to sleep.",
+            "pt": "Cuidar da mente é guardar a fonte das suas ações. Ao focar seus pensamentos na beleza de Deus hoje, você encontra serenidade para descansar.",
+            "fr": "Protéger ton esprit, c'est protéger la source de tes actes. En orientant tes pensées vers Dieu, tu trouves la sérénité ce soir."
           }
         }
       ]
