@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -23688,6 +23688,236 @@
             "en": "Guarding your mind is guarding the source of your actions. By focusing your thoughts on God's beauty today, you find peace to sleep.",
             "pt": "Cuidar da mente é guardar a fonte das suas ações. Ao focar seus pensamentos na beleza de Deus hoje, você encontra serenidade para descansar.",
             "fr": "Protéger ton esprit, c'est protéger la source de tes actes. En orientant tes pensées vers Dieu, tu trouves la sérénité ce soir."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera fortaleciste hoy tu comunión con Dios al terminar la jornada?",
+        "en": "How did you strengthen your fellowship with God as this day ended?",
+        "pt": "De que maneira você fortaleceu sua comunhão com Deus ao finalizar o dia?",
+        "fr": "Comment as-tu fortifié ta communion avec Dieu en fin de journée ?"
+      },
+      "options": [
+        {
+          "id": "oracion_sincera",
+          "label": {
+            "es": "Oración sincera",
+            "en": "Heartfelt prayer",
+            "pt": "Oração sincera",
+            "fr": "Prière sincère"
+          },
+          "responseTitle": {
+            "es": "Dios está cerca de quienes le invocan",
+            "en": "God is near to all who call on Him",
+            "pt": "Deus está perto dos que o invocam",
+            "fr": "Dieu est proche de ceux qui l'invoquent"
+          },
+          "responseText": {
+            "es": "Al abrir tu corazón sin reservas, permitiste que la paz de Dios inundara los rincones más profundos de tu ser al cerrar este día.",
+            "en": "By opening your heart without holding back, you allowed God's peace to fill the deepest parts of your being as this day ends.",
+            "pt": "Ao abrir seu coração sem reservas, você permitiu que a paz de Deus inundasse os lugares mais profundos do seu ser ao fechar este dia.",
+            "fr": "En ouvrant ton cœur sans réserve, tu as laissé la paix de Dieu inonder les profondeurs de ton être au terme de cette journée."
+          },
+          "verses": [
+            "Salmos 145:18"
+          ],
+          "reflectionHeader": {
+            "es": "Un diálogo transparente al atardecer",
+            "en": "A transparent conversation at evening",
+            "pt": "Um diálogo transparente ao anoitecer",
+            "fr": "Un dialogue transparent le soir"
+          },
+          "reflection": {
+            "es": "La oración sincera no necesita palabras elaboradas, sino un espíritu dispuesto a entregarlo todo al Creador. Al hablarle a Dios con honestidad sobre tus alegrías, temores y cansancios, transformas tu espacio de descanso en un santuario de comunión.",
+            "en": "Heartfelt prayer does not require eloquent words, but a spirit willing to hand everything over to the Creator. Speaking honestly with God about your joys, fears, and weariness transforms your rest into a sanctuary of fellowship.",
+            "pt": "A oração sincera não exige palavras elaboradas, mas um espírito disposto a entregar tudo ao Criador. Ao falar com Deus honestamente sobre suas alegrias, receios e cansaços, você transforma seu descanso em um santuário de comunhão.",
+            "fr": "La prière sincère n'a pas besoin de mots savants, mais d'un esprit prêt à tout remettre entre les mains du Créateur. En lui parlant avec honnêteté de tes joies, tes craintes et ta fatigue, tu transformes ton repos en un sanctuaire de communion."
+          }
+        },
+        {
+          "id": "meditar_palabra",
+          "label": {
+            "es": "Meditar la Palabra",
+            "en": "Pondering the Word",
+            "pt": "Meditar na Palavra",
+            "fr": "Méditer la Parole"
+          },
+          "responseTitle": {
+            "es": "Alimento vivo para el espíritu",
+            "en": "Living food for the spirit",
+            "pt": "Alimento vivo para o espírito",
+            "fr": "Nourriture vivante pour l'esprit"
+          },
+          "responseText": {
+            "es": "Haber guardado un pasaje en tu pensamiento fortalece tu alma frente a las incertidumbres del mañana.",
+            "en": "Treasuring a passage in your thoughts strengthens your soul against tomorrow's uncertainties.",
+            "pt": "Ter guardado uma passagem em seus pensamentos fortalece sua alma diante das incertezas do amanhã.",
+            "fr": "Avoir gardé un passage dans tes pensées fortifie ton âme face aux incertitudes de demain."
+          },
+          "verses": [
+            "Salmos 1:2"
+          ],
+          "reflectionHeader": {
+            "es": "La dulzura de la Verdad divina",
+            "en": "The sweetness of Divine Truth",
+            "pt": "A doçura da Verdade divina",
+            "fr": "La douceur de la Vérité divine"
+          },
+          "reflection": {
+            "es": "Cuando la Palabra de Dios habita abundantemente en tu mente antes de dormir, sus promesas trabajan en silencio renovando tu entendimiento. Que las verdades eternas guíen tus pensamientos nocturnos y te afirmen en la gracia.",
+            "en": "When God's Word dwells richly in your mind before sleep, His promises work quietly to renew your understanding. May eternal truths shape your night thoughts and ground you in grace.",
+            "pt": "Quando a Palavra de Deus habita ricamente em sua mente antes de dormir, Suas promessas trabalham em silêncio renovando seu entendimento. Que as verdades eternas guiem seus pensamentos noturnos e o firmem na graça.",
+            "fr": "Lorsque la Parole de Dieu demeure abondamment dans ton esprit avant le sommeil, ses promesses agissent en silence pour renouveler ton intelligence. Que les vérités éternelles guident tes pensées nocturnes et t'affermissent."
+          }
+        },
+        {
+          "id": "cantos_alabanza",
+          "label": {
+            "es": "Cánticos de alabanza",
+            "en": "Songs of praise",
+            "pt": "Cânticos de louvor",
+            "fr": "Chants de louange"
+          },
+          "responseTitle": {
+            "es": "La gratitud expresada en canto",
+            "en": "Gratitude expressed through song",
+            "pt": "A gratidão expressa em canção",
+            "fr": "La gratitude exprimée en chant"
+          },
+          "responseText": {
+            "es": "Alabar al Señor al finalizar la jornada abre las puertas a una gozosa tranquilidad que proviene del alto.",
+            "en": "Praising the Lord at the end of the day opens the door to a joyful serenity coming from above.",
+            "pt": "Louvar ao Senhor ao finalizar o dia abre as portas para uma tranquila alegria que vem do alto.",
+            "fr": "Louer le Seigneur à la fin de la journée ouvre la porte à une sérénité joyeuse venue d'en haut."
+          },
+          "verses": [
+            "Salmos 104:33"
+          ],
+          "reflectionHeader": {
+            "es": "Elevando la voz al Creador",
+            "en": "Lifting our voice to the Creator",
+            "pt": "Elevando a voz ao Criador",
+            "fr": "Élever notre voix vers le Créateur"
+          },
+          "reflection": {
+            "es": "El canto espiritual cambia nuestra perspectiva de las circunstancias terrenales hacia la gloria de Dios. Sin importar cuán agitado haya sido el día, entonar una melodía de adoración reconecta el alma con la fidelidad constante del Padre.",
+            "en": "Spiritual song shifts our perspective from earthly circumstances toward God's glory. No matter how busy the day was, singing a song of worship reconnects the soul with the Father's constant faithfulness.",
+            "pt": "O cântico espiritual muda nossa perspectiva das circunstâncias terrenas para a glória de Deus. Não importa quão agitado tenha sido o dia, entoar uma melodia de adoração reconecta a alma com a fidelidade constante do Pai.",
+            "fr": "Le chant spirituel déplace notre regard des circonstances terrestres vers la gloire de Dieu. Peu importe l'agitation du jour, élever un chant d'adoration rebranche l'âme sur la fidélité constante du Père."
+          }
+        },
+        {
+          "id": "amor_fraterno",
+          "label": {
+            "es": "Amor fraterno",
+            "en": "Brotherly love",
+            "pt": "Amor fraterno",
+            "fr": "Amour fraternel"
+          },
+          "responseTitle": {
+            "es": "Cristo reflejado en la comunión",
+            "en": "Christ reflected in fellowship",
+            "pt": "Cristo refletido na comunhão",
+            "fr": "Le Christ reflété dans la communion"
+          },
+          "responseText": {
+            "es": "Compartir la fe y el afecto sincero con otros consolida la presencia amorosa de Dios en medio de nosotros.",
+            "en": "Sharing faith and sincere affection with others anchors God's loving presence in our midst.",
+            "pt": "Compartilhar a fé e o afeto sincero com os outros consolida a presença amorosa de Deus no nosso meio.",
+            "fr": "Partager la foi et une affection sincère avec d'autres renforce la présence aimante de Dieu au milieu de nous."
+          },
+          "verses": [
+            "Hebreos 13:1"
+          ],
+          "reflectionHeader": {
+            "es": "La bendición de caminar acompañados",
+            "en": "The blessing of walking together",
+            "pt": "A bênção de caminhar acompanhados",
+            "fr": "La bénédiction de marcher ensemble"
+          },
+          "reflection": {
+            "es": "Dios nos diseñó para vivir la vida de fe en comunidad. Al extender una mano, escuchar con paciencia o edificar a un hermano al terminar el día, testificamos del amor vivo de Cristo y nutrimos el cuerpo de creyentes.",
+            "en": "God designed us to experience the life of faith in community. By reaching out, listening patiently, or encouraging a brother as the day ends, we witness Christ's living love and nourish the body of believers.",
+            "pt": "Deus nos projetou para viver a vida de fé em comunidade. Ao estender a mão, ouvir com paciência ou edificar um irmão ao fim do dia, testemunhamos o amor vivo de Cristo e nutrimos o corpo de crentes.",
+            "fr": "Dieu nous a conçus pour vivre la foi en communauté. En tendant la main, en écoutant avec patience ou en encourageant un frère en fin de journée, nous témoignons de l'amour vivant du Christ."
+          }
+        },
+        {
+          "id": "corazon_agradecido",
+          "label": {
+            "es": "Corazón agradecido",
+            "en": "Grateful heart",
+            "pt": "Coração grato",
+            "fr": "Cœur reconnaissant"
+          },
+          "responseTitle": {
+            "es": "Reconocer las bondades de Dios",
+            "en": "Recognizing the goodness of God",
+            "pt": "Reconhecer as bondades de Deus",
+            "fr": "Reconnaître les bontés de Dieu"
+          },
+          "responseText": {
+            "es": "Detenerte a contar tus bendiciones ilumina las sombras del cansancio y llena la mente de verdadera esperanza.",
+            "en": "Pausing to count your blessings brightens the shadows of fatigue and fills your mind with true hope.",
+            "pt": "Parar para contar suas bênçãos ilumina as sombras do cansaço e enche a mente de verdadeira esperança.",
+            "fr": "Prendre le temps de compter tes bénédictions illumine l'ombre de la fatigue et remplit l'esprit d'une véritable espérance."
+          },
+          "verses": [
+            "Salmos 100:4"
+          ],
+          "reflectionHeader": {
+            "es": "Un altar de gratitud al terminar el día",
+            "en": "An altar of thanks at the end of day",
+            "pt": "Um altar de gratidão ao fim do dia",
+            "fr": "Un autel de gratitude en fin de journée"
+          },
+          "reflection": {
+            "es": "La gratitud cambia la manera en que percibimos nuestras horas transcurridas. Al reconocer la mano de Dios en cada detalle cotidiano, tu corazón se vuelve un terreno fértil para el gozo y el descanso apacible.",
+            "en": "Gratitude changes how we perceive the hours behind us. By recognizing God's hand in every daily detail, your heart becomes fertile ground for joy and peaceful rest.",
+            "pt": "A gratidão muda a forma como percebemos as horas que passaram. Ao reconhecer a mão de Deus em cada detalhe cotidiano, seu coração se torna um terreno fértil para a alegria e o descanso suave.",
+            "fr": "La gratitude transforme la manière dont nous percevons les heures écoulées. En reconnaissant la main de Dieu dans chaque détail, ton cœur devient une terre fertile pour la joie et un repos paisible."
+          }
+        },
+        {
+          "id": "quietud_alma",
+          "label": {
+            "es": "Quietud del alma",
+            "en": "Stillness of soul",
+            "pt": "Quietude da alma",
+            "fr": "Quiétude de l'âme"
+          },
+          "responseTitle": {
+            "es": "Reposo seguro en los brazos del Padre",
+            "en": "Safe rest in the Father's arms",
+            "pt": "Repouso seguro nos braços do Pai",
+            "fr": "Repos paisible dans les bras du Père"
+          },
+          "responseText": {
+            "es": "Aquietar tus pensamientos en la presencia divina te permite soltar las cargas y conciliar un sueño reparador.",
+            "en": "Stilling your thoughts in the divine presence allows you to release burdens and sleep restoratively.",
+            "pt": "Aquietar seus pensamentos na presença divina permite soltar os fardos e ter um sono reparador.",
+            "fr": "Apaiser tes pensées dans la présence divine te permet de déposer les fardeaux et de trouver un sommeil réparateur."
+          },
+          "verses": [
+            "Salmos 131:2"
+          ],
+          "reflectionHeader": {
+            "es": "Soltar las ansias y descansar",
+            "en": "Releasing worries and resting",
+            "pt": "Soltar as preocupações e descansar",
+            "fr": "Déposer les soucis et se reposer"
+          },
+          "reflection": {
+            "es": "Como un niño saciado en brazos de su madre, el creyente encuentra sosiego al saber que Dios vela por su vida. Deposita todas tus inquietudes en su bondad y permite que la quietud divina arrulle tu descanso esta noche.",
+            "en": "Like a contented child in its mother's arms, the believer finds calm knowing God watches over their life. Place all your anxieties in His goodness and let divine stillness lull your rest tonight.",
+            "pt": "Como uma criança desmamada nos braços da mãe, o crente encontra sossego ao saber que Deus cuida de sua vida. Deposite todas as preocupações na bondade d'Ele e deixe que a quietude divina embale seu descanso.",
+            "fr": "Comme un enfant apaisé contre sa mère, le croyant trouve le calme en sachant que Dieu veille sur sa vie. Dépose toutes tes inquiétudes dans sa bonté et laisse la quiétude divine bercer ton repos."
           }
         }
       ]
