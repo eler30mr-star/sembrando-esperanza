@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -23918,6 +23918,236 @@
             "en": "Like a contented child in its mother's arms, the believer finds calm knowing God watches over their life. Place all your anxieties in His goodness and let divine stillness lull your rest tonight.",
             "pt": "Como uma criança desmamada nos braços da mãe, o crente encontra sossego ao saber que Deus cuida de sua vida. Deposite todas as preocupações na bondade d'Ele e deixe que a quietude divina embale seu descanso.",
             "fr": "Comme un enfant apaisé contre sa mère, le croyant trouve le calme en sachant que Dieu veille sur sa vie. Dépose toutes tes inquiétudes dans sa bonté et laisse la quiétude divine bercer ton repos."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera sostuviste hoy tu fe frente a las exigencias del día?",
+        "en": "How did you sustain your faith through today's demands?",
+        "pt": "De que maneira você sustentou sua fé diante das exigências de hoje?",
+        "fr": "Comment as-tu maintenu ta foi face aux exigences de la journée ?"
+      },
+      "options": [
+        {
+          "id": "gracia_sostenedora",
+          "label": {
+            "es": "Confiar en la gracia",
+            "en": "Trusting in grace",
+            "pt": "Confiar na graça",
+            "fr": "Confier en la grâce"
+          },
+          "responseTitle": {
+            "es": "La gracia que basta en la debilidad",
+            "en": "Grace that is sufficient in weakness",
+            "pt": "A graça que basta na fraqueza",
+            "fr": "La grâce qui suffit dans la faiblesse"
+          },
+          "responseText": {
+            "es": "Hoy reconociste que tus propias fuerzas no eran suficientes, y decidiste apoyarte en la gracia de Dios para continuar.",
+            "en": "Today you recognized that your own strength was not enough, choosing to rely on God's grace to keep going.",
+            "pt": "Hoje você reconheceu que suas próprias forças não eram suficientes e decidiu se apoiar na graça de Deus para continuar.",
+            "fr": "Aujourd'hui, tu as reconnu que tes propres forces ne suffisaient pas et tu as choisi de t'appuyer sur la grâce de Dieu."
+          },
+          "verses": [
+            "2 Corintios 12:9"
+          ],
+          "reflectionHeader": {
+            "es": "Paz al descansar en el favor divino",
+            "en": "Peace in resting upon divine favor",
+            "pt": "Paz ao descansar no favor divino",
+            "fr": "Paix en se reposant sur la grâce divine"
+          },
+          "reflection": {
+            "es": "No necesitas llevar el peso del día en tus propios hombros. La gracia del Señor se perfecciona en tus limitaciones, permitiéndote cerrar la jornada con un corazón tranquilo y fortalecido.",
+            "en": "You do not need to carry the weight of the day on your own shoulders. The Lord's grace is perfected in your limitations, allowing you to close this day with a quiet and strengthened heart.",
+            "pt": "Você não precisa carregar o peso do dia sobre seus próprios ombros. A graça do Senhor se aperfeiçoa nas suas limitações, permitindo que você encerre o dia com um coração calmo e fortalecido.",
+            "fr": "Tu n'as pas à porter le poids de la journée sur tes seules épaules. La grâce du Seigneur se manifeste pleinement dans tes limites, te permettant de terminer ce jour avec un cœur apaisé."
+          }
+        },
+        {
+          "id": "perseverar_paciencia",
+          "label": {
+            "es": "Perseverar con calma",
+            "en": "Patient perseverance",
+            "pt": "Perseverar com calma",
+            "fr": "Persévérer en paix"
+          },
+          "responseTitle": {
+            "es": "La constancia que da frutos eternos",
+            "en": "Constancy that yields eternal fruit",
+            "pt": "A constância que dá frutos eternos",
+            "fr": "La persévérance qui porte du fruit"
+          },
+          "responseText": {
+            "es": "Permaneciste fiel en las tareas cotidianas, entendiendo que la paciencia construye un carácter firme ante las pruebas.",
+            "en": "You remained faithful in daily tasks, understanding that patience builds a steadfast character during challenges.",
+            "pt": "Você permaneceu fiel nas tarefas diárias, entendendo que a paciência constrói um caráter firme diante dos desafios.",
+            "fr": "Tu es resté fidèle dans les tâches quotidiennes, sachant que la patience façonne un caractère solide face aux épreuves."
+          },
+          "verses": [
+            "Hebreos 10:36"
+          ],
+          "reflectionHeader": {
+            "es": "La paciencia que aguarda el cumplimiento",
+            "en": "Patience waiting for fulfillment",
+            "pt": "A paciência que aguarda o cumprimento",
+            "fr": "La patience dans l'attente de la promesse"
+          },
+          "reflection": {
+            "es": "La perseverancia no es mera resistencia, sino una muestra activa de confianza en el propósito divino. Al descansar esta noche, recuerda que cada paso dado con paciencia tiene su recompensa.",
+            "en": "Perseverance is not mere endurance, but an active display of trust in God's purpose. As you rest tonight, remember that every step taken with patience bears reward.",
+            "pt": "A perseverança não é mero suporte, mas uma demonstração ativa de confiança no propósito divino. Ao descansar esta noite, lembre-se de que cada passo dado com paciência traz sua recompensa.",
+            "fr": "La persévérance n'est pas une simple résistance, mais une preuve active de confiance dans le dessein de Dieu. En te reposant ce soir, rappelle-toi que chaque pas patient portera sa récompense."
+          }
+        },
+        {
+          "id": "entregar_resultados",
+          "label": {
+            "es": "Rendir los resultados",
+            "en": "Surrendering outcomes",
+            "pt": "Entregar os resultados",
+            "fr": "Remettre les résultats"
+          },
+          "responseTitle": {
+            "es": "Confiar el crecimiento a las manos de Dios",
+            "en": "Trusting the growth to God's hands",
+            "pt": "Confiar o crescimento às mãos de Deus",
+            "fr": "Confier la croissance aux mains de Dieu"
+          },
+          "responseText": {
+            "es": "Hiciste tu parte con dedicación y soltaste el control final, sabiendo que el fruto verdadero proviene solo de Dios.",
+            "en": "You did your part with dedication and released final control, knowing true fruitfulness comes from God alone.",
+            "pt": "Você fez a sua parte com dedicação e entregou o controle final, sabendo que o fruto verdadeiro vem só de Deus.",
+            "fr": "Tu as fait ta part avec dévouement et tu as lâché prise sur le résultat, sachant que le vrai fruit vient de Dieu seul."
+          },
+          "verses": [
+            "1 Corintios 3:6"
+          ],
+          "reflectionHeader": {
+            "es": "Libertad al confiar la cosecha a Dios",
+            "en": "Freedom in trusting God with the harvest",
+            "pt": "Liberdade ao confiar a colheita a Deus",
+            "fr": "Liberté en confiant la moisson à Dieu"
+          },
+          "reflection": {
+            "es": "Sembrar y regar son nuestras tareas, pero hacer crecer es obra exclusiva del Creador. Al concluir el día, entrega tus esfuerzos y descansa en la certeza de su fidelidad.",
+            "en": "Planting and watering are our tasks, but causing growth belongs to the Creator. As the day ends, surrender your efforts and rest in the certainty of His faithfulness.",
+            "pt": "Plantar e regar são tarefas nossas, mas fazer crescer é obra exclusiva do Criador. Ao encerrar o dia, entregue seus esforços e descanse na certeza da sua fidelidade.",
+            "fr": "Planter et arroser sont nos tâches, mais donner la croissance appartient au Créateur. À la fin de cette journée, remets tes efforts et repose-toi dans la certitude de sa fidélité."
+          }
+        },
+        {
+          "id": "renovar_fuerzas",
+          "label": {
+            "es": "Renovar las fuerzas",
+            "en": "Renewing strength",
+            "pt": "Renovar as forças",
+            "fr": "Renouveler ses forces"
+          },
+          "responseTitle": {
+            "es": "El socorro divino para el cansado",
+            "en": "Divine help for the weary",
+            "pt": "O socorro divino para o cansado",
+            "fr": "Le secours divin pour l'épuisé"
+          },
+          "responseText": {
+            "es": "Buscaste el aliento del Espíritu cuando sentiste desgaste, permitiendo que Dios renovara el vigor de tu espíritu.",
+            "en": "You sought the Spirit's breath when feeling spent, allowing God to renew the strength of your spirit.",
+            "pt": "Você buscou o alento do Espírito quando se sentiu cansado, permitindo que Deus renovasse o vigor do seu espírito.",
+            "fr": "Tu as cherché le souffle de l'Esprit face à la fatigue, laissant Dieu renouveler la vigueur de ton esprit."
+          },
+          "verses": [
+            "Isaías 40:29"
+          ],
+          "reflectionHeader": {
+            "es": "Restauración en la presencia divina",
+            "en": "Restoration in the divine presence",
+            "pt": "Restauração na presença divina",
+            "fr": "Restauration dans la présence de Dieu"
+          },
+          "reflection": {
+            "es": "Dios no se cansa ni se fatiga, y se complace en dar nuevas fuerzas a quien acude a Él. Esta noche es un espacio regalado para reponer tu mente, cuerpo y alma en su amor.",
+            "en": "God does not grow tired or weary, and He delights in giving fresh strength to those who come to Him. Tonight is a gift of space to restore your mind, body, and soul in His love.",
+            "pt": "Deus não se cansa nem se fatiga, e tem prazer em dar novas forças a quem recorre a Ele. Esta noite é um presente para renovar mente, corpo e alma no seu amor.",
+            "fr": "Dieu ne se fatigue ni ne s'épuise, et il se plaît à redonner des forces à celui qui vient à lui. Cette nuit est une grâce pour restaurer ton esprit, ton corps et ton âme dans son amour."
+          }
+        },
+        {
+          "id": "esperanza_firmes",
+          "label": {
+            "es": "Mirar con esperanza",
+            "en": "Looking with hope",
+            "pt": "Olhar com esperança",
+            "fr": "Regarder avec espoir"
+          },
+          "responseTitle": {
+            "es": "La certeza de lo que aún no se ve",
+            "en": "The certainty of what is not yet seen",
+            "pt": "A certeza do que ainda não se vê",
+            "fr": "La certitude de ce qu'on ne voit pas"
+          },
+          "responseText": {
+            "es": "Decidiste fijar la mirada en las promesas eternas por encima de las circunstancias visibles del día a día.",
+            "en": "You chose to fix your gaze on eternal promises above the visible circumstances of daily life.",
+            "pt": "Você decidiu fixar o olhar nas promessas eternas acima das circunstâncias visíveis do dia a dia.",
+            "fr": "Tu as choisi de fixer ton regard sur les promesses éternelles au-dessus des circonstances visibles du quotidien."
+          },
+          "verses": [
+            "Hebreos 11:1"
+          ],
+          "reflectionHeader": {
+            "es": "La fe como ancla del alma",
+            "en": "Faith as an anchor for the soul",
+            "pt": "A fé como âncora da alma",
+            "fr": "La foi comme ancre de l'âme"
+          },
+          "reflection": {
+            "es": "Caminar por fe implica confiar en que Dios sostiene el mañana aunque no veamos el mapa completo. Duerme en la seguridad de que su bondad ya está preparando lo que viene.",
+            "en": "Walking by faith means trusting that God holds tomorrow even when we cannot see the whole map. Sleep secure that His goodness is already preparing what comes next.",
+            "pt": "Caminhar por fé significa confiar que Deus sustenta o amanhã mesmo sem vermos o mapa completo. Durma na segurança de que a sua bondade já está preparando o que virá.",
+            "fr": "Marcher par la foi, c'est croire que Dieu tient demain entre ses mains même sans voir toute la route. Dors paisiblement, sachant que sa bonté prépare déjà ce qui vient."
+          }
+        },
+        {
+          "id": "gozo_constante",
+          "label": {
+            "es": "Guardar la alegría",
+            "en": "Guarding inner joy",
+            "pt": "Guardar a alegria",
+            "fr": "Garder la joie"
+          },
+          "responseTitle": {
+            "es": "El gozo que no depende del entorno",
+            "en": "Joy independent of circumstances",
+            "pt": "A alegria que não depende do mundo",
+            "fr": "La joie indépendante de tout"
+          },
+          "responseText": {
+            "es": "Elegiste alegrarte en la salvación y el carácter de Dios, más allá de la abundancia o la escasez del día.",
+            "en": "You chose to rejoice in salvation and in God's character, beyond the day's abundance or lack.",
+            "pt": "Você escolheu se alegrar na salvação e no caráter de Deus, além da abundância ou escassez do dia.",
+            "fr": "Tu as choisi de te réjouir dans le salut et dans l'amour de Dieu, indépendamment des hauts et des bas du jour."
+          },
+          "verses": [
+            "Habacuc 3:18"
+          ],
+          "reflectionHeader": {
+            "es": "Alabanza de un corazón confiado",
+            "en": "Praise from a trusting heart",
+            "pt": "Louvor de um coração confiante",
+            "fr": "Louange d'un cœur confiant"
+          },
+          "reflection": {
+            "es": "El gozo del Señor es una fuente inagotable que permanece firme cuando todo lo demás cambia. Termina el día celebrando su presencia constante y la paz que Él regala.",
+            "en": "The joy of the Lord is an endless fountain that stands firm when all else changes. End the day celebrating His constant presence and the peace He freely gives.",
+            "pt": "A alegria do Senhor é uma fonte inesgotável que permanece firme quando tudo muda. Termine o dia celebrando sua presença constante e a paz que Ele concede.",
+            "fr": "La joie du Seigneur est une source intarissable qui demeure ferme quand tout change. Termine la journée en célébrant sa présence constante et la paix qu'il te donne."
           }
         }
       ]
