@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -24148,6 +24148,236 @@
             "en": "The joy of the Lord is an endless fountain that stands firm when all else changes. End the day celebrating His constant presence and the peace He freely gives.",
             "pt": "A alegria do Senhor é uma fonte inesgotável que permanece firme quando tudo muda. Termine o dia celebrando sua presença constante e a paz que Ele concede.",
             "fr": "La joie du Seigneur est une source intarissable qui demeure ferme quand tout change. Termine la journée en célébrant sa présence constante et la paix qu'il te donne."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera cierras este año en la presencia de Dios?",
+        "en": "How are you closing this year in God's presence?",
+        "pt": "De que maneira você encerra este ano na presença de Deus?",
+        "fr": "Comment conclus-tu cette année en la présence de Dieu ?"
+      },
+      "options": [
+        {
+          "id": "gratitud_fidelidad",
+          "label": {
+            "es": "Agradecer su fidelidad",
+            "en": "His faithfulness",
+            "pt": "Agradecer fidelidade",
+            "fr": "Merci pour Sa fidélité"
+          },
+          "responseTitle": {
+            "es": "Gratitud por todo lo vivido",
+            "en": "Gratitude for all experienced",
+            "pt": "Gratidão por tudo vivido",
+            "fr": "Gratitude pour l'année"
+          },
+          "responseText": {
+            "es": "Entregas el año con un corazón lleno de gratitud, reconociendo que la fidelidad de Dios te ha sostenido en cada momento.",
+            "en": "You hand over the year with a thankful heart, recognizing that God's faithfulness sustained you in every moment.",
+            "pt": "Você entrega o ano com gratidão, reconhecendo que a fidelidade de Deus o sustentou em cada momento.",
+            "fr": "Tu remets l'année avec gratitude, reconnaissant que la fidélité de Dieu t'a soutenu à chaque instant."
+          },
+          "verses": [
+            "Lamentaciones 3:22-23"
+          ],
+          "reflectionHeader": {
+            "es": "Su misericordia nunca falla",
+            "en": "His mercy never fails",
+            "pt": "Sua misericórdia nunca falha",
+            "fr": "Sa miséricorde ne faillit pas"
+          },
+          "reflection": {
+            "es": "Mirar atrás y contemplar la bondad de Dios fortalece la fe. Al cerrar esta etapa, recuerda que cada día fue una muestra de su gracia incondicional.",
+            "en": "Looking back to contemplate God's goodness strengthens faith. As this chapter closes, remember each day was a sign of His unconditional grace.",
+            "pt": "Olhar para trás e contemplar a bondade de Deus fortalece a fé. Ao fechar esta etapa, lembre-se de que cada dia foi prova de Sua graça.",
+            "fr": "Regarder en arrière et contempler la bonté de Dieu fortifie la foi. En fermant ce chapitre, rappelle-toi que chaque jour fut une preuve de Sa grâce."
+          }
+        },
+        {
+          "id": "soltar_el_pasado",
+          "label": {
+            "es": "Soltar el pasado",
+            "en": "Letting go of past",
+            "pt": "Soltar o passado",
+            "fr": "Laisser le passé"
+          },
+          "responseTitle": {
+            "es": "Paz al cerrar ciclos",
+            "en": "Peace in closing chapters",
+            "pt": "Paz ao fechar ciclos",
+            "fr": "Paix en tournant la page"
+          },
+          "responseText": {
+            "es": "Decides liberar los errores, cargas y pesares del pasado, confiando en que Dios hace nuevas todas las cosas.",
+            "en": "You choose to release past mistakes, burdens, and regrets, trusting that God makes all things new.",
+            "pt": "Você decide liberar erros, cargas e pesares do passado, confiando que Deus faz novas todas as coisas.",
+            "fr": "Tu choisis de libérer erreurs, fardeaux et regrets du passé, confiant que Dieu fait toutes choses nouvelles."
+          },
+          "verses": [
+            "Filipenses 3:13"
+          ],
+          "reflectionHeader": {
+            "es": "Caminar hacia lo nuevo",
+            "en": "Walking toward the new",
+            "pt": "Caminhar para o novo",
+            "fr": "Marcher vers la nouveauté"
+          },
+          "reflection": {
+            "es": "Dejar atrás lo que ya pasó abre espacio para lo que Dios tiene preparado. Confía en su capacidad de restaurar y renovar tu vida.",
+            "en": "Leaving behind what has passed makes room for what God has prepared. Trust in His capacity to restore and renew your life.",
+            "pt": "Deixar para trás o que passou abre espaço para o que Deus preparou. Confie em Sua capacidade de restaurar e renovar sua vida.",
+            "fr": "Laisser derrière soi ce qui est passé fait de la place pour ce que Dieu a préparé. Fais confiance à Sa capacité de restaurer ta vie."
+          }
+        },
+        {
+          "id": "esperanza_en_manana",
+          "label": {
+            "es": "Esperanza en el mañana",
+            "en": "Hope for tomorrow",
+            "pt": "Esperança no amanhã",
+            "fr": "Espoir pour demain"
+          },
+          "responseTitle": {
+            "es": "Confianza en sus planes",
+            "en": "Trust in His plans",
+            "pt": "Confiança em Seus planos",
+            "fr": "Confiance dans Ses projets"
+          },
+          "responseText": {
+            "es": "Miras el futuro sin temor, sabiendo que el Señor ya está en el mañana velando por tu camino.",
+            "en": "You look to the future without fear, knowing the Lord is already in tomorrow watching over your path.",
+            "pt": "Você olha para o futuro sem medo, sabendo que o Senhor já está no amanhã cuidando do seu caminho.",
+            "fr": "Tu regardes l'avenir sans crainte, sachant que le Seigneur est déjà dans le lendemain pour veiller sur toi."
+          },
+          "verses": [
+            "Jeremías 29:11"
+          ],
+          "reflectionHeader": {
+            "es": "Un futuro lleno de bien",
+            "en": "A future full of good",
+            "pt": "Um futuro cheio de bem",
+            "fr": "Un avenir rempli de bien"
+          },
+          "reflection": {
+            "es": "Los planes de Dios para tu vida están trazados con amor y bienestar. Descansa sabiendo que tu historia está guardada en sus manos.",
+            "en": "God's plans for your life are designed with love and peace. Rest knowing your story is held in His hands.",
+            "pt": "Os planos de Deus para sua vida são traçados com amor e bem-estar. Descanse sabendo que sua história está em Suas mãos.",
+            "fr": "Les projets de Dieu pour ta vie sont conçus avec amour et bienveillance. Repose-toi en sachant que ton histoire est entre Ses mains."
+          }
+        },
+        {
+          "id": "perdonar_y_sanar",
+          "label": {
+            "es": "Perdonar y sanar",
+            "en": "Forgive and heal",
+            "pt": "Perdoar e curar",
+            "fr": "Pardonner et guérir"
+          },
+          "responseTitle": {
+            "es": "Sanidad en el corazón",
+            "en": "Healing in the heart",
+            "pt": "Cura no coração",
+            "fr": "Guérison du cœur"
+          },
+          "responseText": {
+            "es": "Eliges perdonar las ofensas recibidas durante el año para comenzar un nuevo ciclo libre de amargura.",
+            "en": "You choose to forgive offenses received during the year to start a new season free from bitterness.",
+            "pt": "Você escolhe perdoar as ofensas recebidas durante o ano para começar um novo ciclo livre de amargura.",
+            "fr": "Tu choisis de pardonner les offenses de l'année pour commencer un nouveau cycle libre d'amertume."
+          },
+          "verses": [
+            "Efesios 4:32"
+          ],
+          "reflectionHeader": {
+            "es": "La libertad del perdón",
+            "en": "The freedom of forgiveness",
+            "pt": "A liberdade do perdão",
+            "fr": "La liberté du pardon"
+          },
+          "reflection": {
+            "es": "Perdonar es un regalo que te libera a ti mismo. Al soltar las rencillas del pasado, tu corazón se llena de la paz de Cristo.",
+            "en": "Forgiving is a gift that frees yourself. By releasing past grievances, your heart fills with Christ's peace.",
+            "pt": "Perdoar é um presente que liberta você mesmo. Ao soltar as mágoas do passado, seu coração se enche da paz de Cristo.",
+            "fr": "Pardonner est un cadeau qui te libère toi-même. En lâchant les griefs du passé, ton cœur se remplit de la paix du Christ."
+          }
+        },
+        {
+          "id": "refugio_en_senor",
+          "label": {
+            "es": "Refugio en el Señor",
+            "en": "Refuge in the Lord",
+            "pt": "Refúgio no Senhor",
+            "fr": "Refuge en Dieu"
+          },
+          "responseTitle": {
+            "es": "Bajo sus alas eternas",
+            "en": "Under His eternal wings",
+            "pt": "Sob Suas asas eternas",
+            "fr": "Sous Ses ailes éternelles"
+          },
+          "responseText": {
+            "es": "Terminas el año buscando refugio en la presencia del Altísimo, reconociendo su protección constante.",
+            "en": "You end the year seeking refuge in the presence of the Most High, recognizing His constant protection.",
+            "pt": "Você termina o ano buscando refúgio na presença do Altíssimo, reconhecendo Sua proteção constante.",
+            "fr": "Tu termines l'année en cherchant refuge dans la présence du Très-Haut, reconnaissant Sa protection constante."
+          },
+          "verses": [
+            "Deuteronomio 33:27"
+          ],
+          "reflectionHeader": {
+            "es": "El Dios eterno es tu morada",
+            "en": "The eternal God is your home",
+            "pt": "O Deus eterno é a sua morada",
+            "fr": "Le Dieu éternel est ton refuge"
+          },
+          "reflection": {
+            "es": "Los años cambian, pero el Señor permanece inmutable. En sus brazos eternos encuentras la verdadera seguridad para el tiempo que viene.",
+            "en": "Years change, but the Lord remains unchanging. In His everlasting arms you find true security for the time to come.",
+            "pt": "Os anos mudam, mas o Senhor permanece inalterável. Em Seus braços eternos você encontra verdadeira segurança para o tempo que vem.",
+            "fr": "Les années changent, mais le Seigneur demeure immuable. Dans Ses bras éternels, tu trouves une vraie sécurité pour le temps à venir."
+          }
+        },
+        {
+          "id": "celebrar_su_bondad",
+          "label": {
+            "es": "Celebrar su bondad",
+            "en": "Celebrate His goodness",
+            "pt": "Celebrar Sua bondade",
+            "fr": "Célébrer Sa bonté"
+          },
+          "responseTitle": {
+            "es": "Corona de bondad",
+            "en": "Crown of goodness",
+            "pt": "Coroa de bondade",
+            "fr": "Couronne de bonté"
+          },
+          "responseText": {
+            "es": "Reconoces cómo Dios coronó este año con sus bienes, manifestando su amor en cada detalle de tu vida.",
+            "en": "You recognize how God crowned this year with His bounty, showing His love in every detail of your life.",
+            "pt": "Você reconhece como Deus coroou este ano com Seus bens, manifestando Seu amor em cada detalhe.",
+            "fr": "Tu reconnais comment Dieu a couronné cette année de Ses bienfaits, manifestant Son amour dans chaque détail."
+          },
+          "verses": [
+            "Salmos 65:11"
+          ],
+          "reflectionHeader": {
+            "es": "Un año bajo su favor",
+            "en": "A year under His favor",
+            "pt": "Um ano sob Seu favor",
+            "fr": "Une année sous Son favori"
+          },
+          "reflection": {
+            "es": "Incluso en medio de los retos, la gracia de Dios ha dejado huellas de bendición. Alaba su nombre por el año transcurrido.",
+            "en": "Even amidst challenges, God's grace left footprints of blessing. Praise His name for the year that has passed.",
+            "pt": "Mesmo em meio aos desafios, a graça de Deus deixou marcas de bênção. Louve o Seu nome pelo ano decorrido.",
+            "fr": "Même au milieu des défis, la grâce de Dieu a laissé des empreintes de bénédiction. Loue Son nom pour l'année écoulée."
           }
         }
       ]
