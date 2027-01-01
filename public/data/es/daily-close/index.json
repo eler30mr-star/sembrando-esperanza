@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -24378,6 +24378,236 @@
             "en": "Even amidst challenges, God's grace left footprints of blessing. Praise His name for the year that has passed.",
             "pt": "Mesmo em meio aos desafios, a graça de Deus deixou marcas de bênção. Louve o Seu nome pelo ano decorrido.",
             "fr": "Même au milieu des défis, la grâce de Dieu a laissé des empreintes de bénédiction. Loue Son nom pour l'année écoulée."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿De qué manera buscas iniciar tu caminar con Dios hoy?",
+        "en": "How do you seek to begin your walk with God today?",
+        "pt": "De que maneira você busca iniciar sua caminhada com Deus hoje?",
+        "fr": "De quelle manière cherches-tu à commencer ta marche avec Dieu aujourd'hui ?"
+      },
+      "options": [
+        {
+          "id": "vision_guiada",
+          "label": {
+            "es": "Pedir su dirección",
+            "en": "Ask for His direction",
+            "pt": "Pedir Sua direção",
+            "fr": "Demander Sa direction"
+          },
+          "responseTitle": {
+            "es": "Pasos guiados por el Señor",
+            "en": "Steps guided by the Lord",
+            "pt": "Passos guiados pelo Senhor",
+            "fr": "Pas guidés par le Seigneur"
+          },
+          "responseText": {
+            "es": "Has decidido que tus planes nazcan de la voluntad de Dios, rindiendo tu propia ruta a su sabiduría.",
+            "en": "You have decided that your plans be born from God's will, surrendering your own route to His wisdom.",
+            "pt": "Você decidiu que seus planos nasçam da vontade de Deus, rendendo sua própria rota à sabedoria d'Ele.",
+            "fr": "Tu as décidé que tes projets naissent de la volonté de Dieu, soumettant ton propre itinéraire à Sa sagesse."
+          },
+          "verses": [
+            "Proverbios 16:9"
+          ],
+          "reflectionHeader": {
+            "es": "Un mapa trazado por la gracia",
+            "en": "A map drawn by grace",
+            "pt": "Um mapa traçado pela graça",
+            "fr": "Une carte tracée par la grâce"
+          },
+          "reflection": {
+            "es": "Al comenzar esta nueva etapa, recuerda que el éxito no se mide por la velocidad, sino por la compañía. Deja que el Espíritu Santo sea quien trace el rumbo de tus decisiones diarias.",
+            "en": "As you begin this new stage, remember that success is not measured by speed, but by company. Let the Holy Spirit be the one who charts the course of your daily decisions.",
+            "pt": "Ao iniciar esta nova fase, lembre-se que o sucesso não é medido pela velocidade, mas pela companhia. Deixe que o Espírito Santo trace o rumo de suas decisões diárias.",
+            "fr": "En commençant cette nouvelle étape, rappelle-toi que le succès ne se mesure pas à la vitesse, mais à la compagnie. Laisse le Saint-Esprit tracer le cours de tes décisions quotidiennes."
+          }
+        },
+        {
+          "id": "habito_palabra",
+          "label": {
+            "es": "Hábito de su Palabra",
+            "en": "Word as a habit",
+            "pt": "Hábito da Palavra",
+            "fr": "Habitude de Sa Parole"
+          },
+          "responseTitle": {
+            "es": "Cimentado en la Verdad",
+            "en": "Grounded in Truth",
+            "pt": "Alicerçado na Verdade",
+            "fr": "Fondé sur la Vérité"
+          },
+          "responseText": {
+            "es": "Buscas que la Escritura sea el alimento constante que fortalezca tu fe y aclare tu entendimiento.",
+            "en": "You seek for Scripture to be the constant nourishment that strengthens your faith and clears your understanding.",
+            "pt": "Você busca que a Escritura seja o alimento constante que fortaleça sua fé e esclareça seu entendimento.",
+            "fr": "Tu cherches à ce que l'Écriture soit la nourriture constante qui fortifie ta foi et éclaire ton intelligence."
+          },
+          "verses": [
+            "Josué 1:8"
+          ],
+          "reflectionHeader": {
+            "es": "Luz para cada jornada",
+            "en": "Light for every journey",
+            "pt": "Luz para cada jornada",
+            "fr": "Lumière pour chaque voyage"
+          },
+          "reflection": {
+            "es": "La constancia en la Palabra de Dios no es una carga, sino un refugio. Al meditar en ella, permites que la mente de Cristo transforme tu manera de ver el mundo desde el primer día.",
+            "en": "Consistency in God's Word is not a burden, but a refuge. By meditating on it, you allow the mind of Christ to transform your way of seeing the world from day one.",
+            "pt": "A constância na Palavra de Deus não é um fardo, mas um refúgio. Ao meditar nela, você permite que a mente de Cristo transforme sua maneira de ver o mundo desde o primeiro dia.",
+            "fr": "La persévérance dans la Parole de Dieu n'est pas un fardeau, mais un refuge. En la méditant, tu laisses la pensée du Christ transformer ta vision du monde dès le premier jour."
+          }
+        },
+        {
+          "id": "confianza_novedad",
+          "label": {
+            "es": "Abrazar lo nuevo",
+            "en": "Embrace the new",
+            "pt": "Abraçar o novo",
+            "fr": "Embrasser la nouveauté"
+          },
+          "responseTitle": {
+            "es": "Fe ante lo desconocido",
+            "en": "Faith before the unknown",
+            "pt": "Fé diante do desconhecido",
+            "fr": "La foi devant l'inconnu"
+          },
+          "responseText": {
+            "es": "Has puesto tu confianza en que Dios está haciendo algo nuevo y hermoso, incluso en lo que aún no ves.",
+            "en": "You have placed your trust in that God is doing something new and beautiful, even in what you don't yet see.",
+            "pt": "Você colocou sua confiança em que Deus está fazendo algo novo e belo, inclusive no que você ainda não vê.",
+            "fr": "Tu as mis ta confiance dans le fait que Dieu fait quelque chose de nouveau et de beau, même dans ce que tu ne vois pas encore."
+          },
+          "verses": [
+            "Isaías 43:19"
+          ],
+          "reflectionHeader": {
+            "es": "Caminando sobre promesas",
+            "en": "Walking on promises",
+            "pt": "Caminhando sobre promessas",
+            "fr": "Marcher sur les promesses"
+          },
+          "reflection": {
+            "es": "Lo desconocido puede causar temor, pero la soberanía de Dios trae calma. Confía en que Aquel que te trajo hasta aquí, ya ha preparado el camino que tienes por delante.",
+            "en": "The unknown can cause fear, but God's sovereignty brings calm. Trust that He who brought you here has already prepared the path ahead of you.",
+            "pt": "O desconhecido pode causar medo, mas a soberania de Deus traz calma. Confie que Aquele que te trouxe até aqui já preparou o caminho que está à sua frente.",
+            "fr": "L'inconnu peut causer de la peur, mais la souveraineté de Dieu apporte le calme. Aie confiance : Celui qui t'a conduit jusqu'ici a déjà préparé le chemin devant toi."
+          }
+        },
+        {
+          "id": "servicio_alegre",
+          "label": {
+            "es": "Servir con alegría",
+            "en": "Serve with joy",
+            "pt": "Servir com alegria",
+            "fr": "Servir avec joie"
+          },
+          "responseTitle": {
+            "es": "Manos dispuestas al amor",
+            "en": "Hands ready for love",
+            "pt": "Mãos prontas para o amor",
+            "fr": "Mains prêtes pour l'amour"
+          },
+          "responseText": {
+            "es": "Tu deseo es ser un canal de la bendición de Dios para otros, actuando con sinceridad y entrega.",
+            "en": "Your desire is to be a channel of God's blessing to others, acting with sincerity and dedication.",
+            "pt": "Seu desejo é ser um canal da bênção de Deus para outros, agindo com sinceridade e entrega.",
+            "fr": "Ton désir est d'être un canal de la bénédiction de Dieu pour les autres, en agissant avec sincérité et dévouement."
+          },
+          "verses": [
+            "1 Juan 3:18"
+          ],
+          "reflectionHeader": {
+            "es": "El gozo de dar",
+            "en": "The joy of giving",
+            "pt": "O prazer de dar",
+            "fr": "La joie de donner"
+          },
+          "reflection": {
+            "es": "El servicio es la expresión más alta del amor cristiano. Al buscar el bienestar del prójimo, reflejas el corazón de Jesús y encuentras un propósito profundo en cada acción.",
+            "en": "Service is the highest expression of Christian love. By seeking the well-being of others, you reflect the heart of Jesus and find deep purpose in every action.",
+            "pt": "O serviço é a expressão mais alta do amor cristão. Ao buscar o bem-estar do próximo, você reflete o coração de Jesus e encontra um propósito profundo em cada ação.",
+            "fr": "Le service est l'expression la plus haute de l'amour chrétien. En cherchant le bien-être d'autrui, tu reflètes le cœur de Jésus et trouves un sens profond à chaque action."
+          }
+        },
+        {
+          "id": "oido_atento",
+          "label": {
+            "es": "Oído atento",
+            "en": "Attentive ear",
+            "pt": "Ouvido atento",
+            "fr": "Une oreille attentive"
+          },
+          "responseTitle": {
+            "es": "Sensibilidad al Espíritu",
+            "en": "Sensitivity to the Spirit",
+            "pt": "Sensibilidade ao Espírito",
+            "fr": "Sensibilité à l'Esprit"
+          },
+          "responseText": {
+            "es": "Anhelas vivir en una escucha constante, permitiendo que la voz suave de Dios guíe tus impulsos.",
+            "en": "You long to live in constant listening, allowing God's gentle voice to guide your impulses.",
+            "pt": "Você anseia viver em uma escuta constante, permitindo que a voz suave de Deus guie seus impulsos.",
+            "fr": "Tu aspires à vivre dans une écoute constante, laissant la voix douce de Dieu guider tes impulsions."
+          },
+          "verses": [
+            "1 Samuel 3:10"
+          ],
+          "reflectionHeader": {
+            "es": "Paz en el susurro divino",
+            "en": "Peace in the divine whisper",
+            "pt": "Paz no sussurro divino",
+            "fr": "Paix dans le murmure divin"
+          },
+          "reflection": {
+            "es": "En un mundo lleno de ruido, elegir escuchar a Dios es un acto de valentía. Esa quietud interior te permitirá discernir Su voluntad en los detalles más pequeños del día.",
+            "en": "In a world full of noise, choosing to listen to God is an act of bravery. That inner stillness will allow you to discern His will in the smallest details of the day.",
+            "pt": "Em um mundo cheio de ruído, escolher ouvir a Deus é um ato de coragem. Essa quietude interior permitirá que você discirna a vontade d'Ele nos menores detalhes do dia.",
+            "fr": "Dans un monde plein de bruit, choisir d'écouter Dieu est un acte de courage. Ce calme intérieur te permettra de discerner Sa volonté dans les moindres détails de la journée."
+          }
+        },
+        {
+          "id": "paciencia_tiempos",
+          "label": {
+            "es": "Esperar sus tiempos",
+            "en": "Wait for His timing",
+            "pt": "Esperar Seus tempos",
+            "fr": "Attendre Son temps"
+          },
+          "responseTitle": {
+            "es": "Descanso en Su soberanía",
+            "en": "Resting in His sovereignty",
+            "pt": "Descanso em Sua soberania",
+            "fr": "Repos dans Sa souveraineté"
+          },
+          "responseText": {
+            "es": "Reconoces que Dios tiene el control del reloj y decides descansar en Su perfecta sincronía.",
+            "en": "You recognize that God is in control of the clock and decide to rest in His perfect timing.",
+            "pt": "Você reconhece que Deus tem o controle do relógio e decide descansar em Sua perfeita sincronia.",
+            "fr": "Tu reconnais que Dieu contrôle l'horloge et tu décides de te reposer dans Sa parfaite synchronisation."
+          },
+          "verses": [
+            "Eclesiastés 3:11"
+          ],
+          "reflectionHeader": {
+            "es": "Belleza en la espera",
+            "en": "Beauty in the waiting",
+            "pt": "Beleza na espera",
+            "fr": "La beauté dans l'attente"
+          },
+          "reflection": {
+            "es": "La impaciencia suele robarnos la paz, pero la confianza en los tiempos de Dios nos devuelve la esperanza. Todo florece cuando Él lo determina; descansa hoy en esa promesa.",
+            "en": "Impatience often steals our peace, but trust in God's timing restores our hope. Everything blooms when He determines; rest in that promise today.",
+            "pt": "A impaciência costuma roubar nossa paz, mas a confiança nos tempos de Deus nos devolve a esperança. Tudo floresce quando Ele determina; descanse hoje nessa promessa.",
+            "fr": "L'impatience nous vole souvent la paix, mais la confiance dans le temps de Dieu nous rend l'espérance. Tout fleurit quand Il le décide ; repose-toi aujourd'hui sur cette promesse."
           }
         }
       ]
