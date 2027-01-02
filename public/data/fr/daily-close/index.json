@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "reflections": [
     {
       "date": "2026-09-16",
@@ -24608,6 +24608,236 @@
             "en": "Impatience often steals our peace, but trust in God's timing restores our hope. Everything blooms when He determines; rest in that promise today.",
             "pt": "A impaciência costuma roubar nossa paz, mas a confiança nos tempos de Deus nos devolve a esperança. Tudo floresce quando Ele determina; descanse hoje nessa promessa.",
             "fr": "L'impatience nous vole souvent la paix, mais la confiance dans le temps de Dieu nous rend l'espérance. Tout fleurit quand Il le décide ; repose-toi aujourd'hui sur cette promesse."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "status": "published",
+      "generatedBy": "gemini",
+      "generatorVersion": 2,
+      "question": {
+        "es": "¿Cómo estás fortaleciendo los cimientos de tu vida en este inicio de año?",
+        "en": "How are you strengthening your life's foundations at the start of this year?",
+        "pt": "Como você está fortalecendo os alicerces da sua vida neste início de ano?",
+        "fr": "Comment renforces-tu les fondations de ta vie en ce début d'année ?"
+      },
+      "options": [
+        {
+          "id": "cimiento_roca",
+          "label": {
+            "es": "Sobre la Roca",
+            "en": "Upon the Rock",
+            "pt": "Sobre a Rocha",
+            "fr": "Sur le Roc"
+          },
+          "responseTitle": {
+            "es": "Cimientos sólidos",
+            "en": "Solid Foundations",
+            "pt": "Alicerce Sólido",
+            "fr": "Fondations Solides"
+          },
+          "responseText": {
+            "es": "Has buscado hoy edificar tus planes y pensamientos sobre la verdad inmutable de la Palabra.",
+            "en": "Today you have sought to build your plans and thoughts upon the unchangeable truth of the Word.",
+            "pt": "Hoje você buscou edificar seus planos e pensamentos sobre a verdade imutável da Palavra.",
+            "fr": "Tu as cherché aujourd'hui à bâtir tes projets et tes pensées sur la vérité immuable de la Parole."
+          },
+          "verses": [
+            "Mateo 7:24"
+          ],
+          "reflectionHeader": {
+            "es": "Seguridad eterna",
+            "en": "Eternal Security",
+            "pt": "Segurança Eterna",
+            "fr": "Sécurité Éternelle"
+          },
+          "reflection": {
+            "es": "Cualquier estructura es tan fuerte como su base. Al cerrar este día, descansa sabiendo que al poner a Cristo como tu fundamento, nada de lo que venga podrá derribar la paz que Él te otorga.",
+            "en": "Any structure is only as strong as its base. As you close this day, rest knowing that by making Christ your foundation, nothing that comes can tear down the peace He grants you.",
+            "pt": "Qualquer estrutura é tão forte quanto sua base. Ao encerrar este dia, descanse sabendo que, ao colocar Cristo como seu fundamento, nada do que vier poderá derrubar a paz que Ele lhe concede.",
+            "fr": "Toute structure n'est forte que par sa base. En terminant cette journée, repose-toi en sachant qu'en plaçant le Christ comme fondement, rien de ce qui viendra ne pourra ébranler la paix qu'Il te donne."
+          }
+        },
+        {
+          "id": "puerta_cerrada",
+          "label": {
+            "es": "Puerta cerrada",
+            "en": "Closed Door",
+            "pt": "Porta Fechada",
+            "fr": "Porte Fermée"
+          },
+          "responseTitle": {
+            "es": "Intimidad genuina",
+            "en": "Genuine Intimacy",
+            "pt": "Intimidade Genuína",
+            "fr": "Intimité Sincère"
+          },
+          "responseText": {
+            "es": "Dedicaste un momento a solas con el Padre, donde no hay máscaras, solo tú y Su amor.",
+            "en": "You dedicated a moment alone with the Father, where there are no masks, just you and His love.",
+            "pt": "Você dedicou um momento a sós com o Pai, onde não há máscaras, apenas você e o amor d'Ele.",
+            "fr": "Tu as consacré un moment seul avec le Père, là où il n'y a pas de masques, seulement toi et Son amour."
+          },
+          "verses": [
+            "Mateo 6:6"
+          ],
+          "reflectionHeader": {
+            "es": "Visto por el Padre",
+            "en": "Seen by the Father",
+            "pt": "Visto pelo Pai",
+            "fr": "Vu par le Père"
+          },
+          "reflection": {
+            "es": "La verdadera fortaleza se cultiva en lo secreto. No necesitas el aplauso del mundo para ser valioso ante Dios; Su mirada sobre tu vida es la única aprobación que realmente sostiene tu alma.",
+            "en": "True strength is cultivated in secret. You do not need the world's applause to be valuable before God; His gaze upon your life is the only approval that truly sustains your soul.",
+            "pt": "A verdadeira força é cultivada no secreto. Você não precisa do aplauso do mundo para ser valioso diante de Deus; o olhar d'Ele sobre sua vida é a única aprovação que realmente sustenta sua alma.",
+            "fr": "La vraie force se cultive dans le secret. Tu n'as pas besoin des applaudissements du monde pour avoir de la valeur aux yeux de Dieu ; Son regard sur ta vie est la seule approbation qui soutient réellement ton âme."
+          }
+        },
+        {
+          "id": "busqueda_primera",
+          "label": {
+            "es": "Búsqueda primera",
+            "en": "Seeking First",
+            "pt": "Busca em Primeiro",
+            "fr": "Chercher d'Abord"
+          },
+          "responseTitle": {
+            "es": "Prioridad celestial",
+            "en": "Heavenly Priority",
+            "pt": "Prioridade Celestial",
+            "fr": "Priorité Céleste"
+          },
+          "responseText": {
+            "es": "Has intentado hoy poner el Reino de Dios por encima de las preocupaciones cotidianas.",
+            "en": "Today you have tried to put the Kingdom of God above everyday worries.",
+            "pt": "Hoje você tentou colocar o Reino de Deus acima das preocupações cotidianas.",
+            "fr": "Tu as essayé aujourd'hui de placer le Royaume de Dieu au-dessus des préoccupations quotidiennes."
+          },
+          "verses": [
+            "Mateo 6:33"
+          ],
+          "reflectionHeader": {
+            "es": "Orden divino",
+            "en": "Divine Order",
+            "pt": "Ordem Divina",
+            "fr": "Ordre Divin"
+          },
+          "reflection": {
+            "es": "Cuando el corazón se alinea con los propósitos de Dios, lo demás encuentra su lugar correcto. Confía en que Él cuidará de tus necesidades mientras tú te ocupas de amarle y seguirle.",
+            "en": "When the heart aligns with God's purposes, everything else finds its correct place. Trust that He will care for your needs while you occupy yourself with loving and following Him.",
+            "pt": "Quando o coração se alinha aos propósitos de Deus, tudo o mais encontra seu lugar correto. Confie que Ele cuidará de suas necessidades enquanto você se ocupa em amá-Lo e segui-Lo.",
+            "fr": "Quand le cœur s'aligne sur les desseins de Dieu, tout le reste trouve sa juste place. Aie confiance qu'Il prendra soin de tes besoins pendant que tu t'occupes de L'aimer et de Le suivre."
+          }
+        },
+        {
+          "id": "amor_obras",
+          "label": {
+            "es": "Amor en obras",
+            "en": "Love in Deeds",
+            "pt": "Amor em Obras",
+            "fr": "L'amour en Actes"
+          },
+          "responseTitle": {
+            "es": "Fe tangible",
+            "en": "Tangible Faith",
+            "pt": "Fé Tangível",
+            "fr": "Foi Tangible"
+          },
+          "responseText": {
+            "es": "Reflejaste la libertad de Cristo a través del servicio y el cariño hacia quienes te rodean.",
+            "en": "You reflected Christ's freedom through service and affection toward those around you.",
+            "pt": "Você refletiu a liberdade de Cristo por meio do serviço e do carinho com aqueles ao seu redor.",
+            "fr": "Tu as reflété la liberté du Christ à travers le service et l'affection envers ceux qui t'entourent."
+          },
+          "verses": [
+            "Gálatas 5:13"
+          ],
+          "reflectionHeader": {
+            "es": "Libres para servir",
+            "en": "Free to Serve",
+            "pt": "Livres para Servir",
+            "fr": "Libres pour Servir"
+          },
+          "reflection": {
+            "es": "Fuimos rescatados no para el egoísmo, sino para ser canales de bendición. Cada pequeño acto de amor realizado hoy ha sido una semilla del Reino que dará fruto a su debido tiempo.",
+            "en": "We were rescued not for selfishness, but to be channels of blessing. Every small act of love performed today has been a seed of the Kingdom that will bear fruit in due time.",
+            "pt": "Fomos resgatados não para o egoísmo, mas para sermos canais de bênção. Cada pequeno ato de amor realizado hoje foi uma semente do Reino que dará fruto no tempo certo.",
+            "fr": "Nous avons été sauvés non pour l'égoïsme, mais pour être des canaux de bénédiction. Chaque petit acte d'amour accompli aujourd'hui a été une semence du Royaume qui portera du fruit en son temps."
+          }
+        },
+        {
+          "id": "atencion_pastor",
+          "label": {
+            "es": "Atención al Pastor",
+            "en": "Heeding the Shepherd",
+            "pt": "Atenção ao Pastor",
+            "fr": "Écoute du Berger"
+          },
+          "responseTitle": {
+            "es": "Voz de guía",
+            "en": "Guiding Voice",
+            "pt": "Voz de Guia",
+            "fr": "Voix de Guide"
+          },
+          "responseText": {
+            "es": "Buscaste agudizar tu oído para distinguir la voz del Buen Pastor en medio del ruido.",
+            "en": "You sought to sharpen your hearing to distinguish the Good Shepherd's voice amidst the noise.",
+            "pt": "Você buscou aguçar seus ouvidos para distinguir a voz do Bom Pastor em meio ao ruído.",
+            "fr": "Tu as cherché à aiguiser ton ouïe pour distinguer la voix du Bon Berger au milieu du bruit."
+          },
+          "verses": [
+            "Juan 10:27"
+          ],
+          "reflectionHeader": {
+            "es": "Saber escuchar",
+            "en": "Knowing How to Listen",
+            "pt": "Saber Ouvir",
+            "fr": "Savoir Écouter"
+          },
+          "reflection": {
+            "es": "El Pastor siempre está hablando, pero requiere un corazón dispuesto a escuchar. Esta noche, guarda silencio y permite que Su voz de consuelo y dirección sea lo último que resuene en tu mente.",
+            "en": "The Shepherd is always speaking, but it requires a heart willing to listen. Tonight, keep silent and allow His voice of comfort and direction to be the last thing that resonates in your mind.",
+            "pt": "O Pastor está sempre falando, mas isso requer um coração disposto a ouvir. Esta noite, faça silêncio e permita que Sua voz de consolo e direção seja a última coisa a ecoar em sua mente.",
+            "fr": "Le Berger parle toujours, mais cela demande un cœur disposé à écouter. Ce soir, garde le silence et laisse Sa voix de réconfort et de direction être la dernière chose qui résonne en toi."
+          }
+        },
+        {
+          "id": "carrera_constante",
+          "label": {
+            "es": "Carrera constante",
+            "en": "Steady Race",
+            "pt": "Corrida Constante",
+            "fr": "Course Constante"
+          },
+          "responseTitle": {
+            "es": "Perseverancia fiel",
+            "en": "Faithful Endurance",
+            "pt": "Perseverança Fiel",
+            "fr": "Persévérance Fidèle"
+          },
+          "responseText": {
+            "es": "Aceptaste el desafío de seguir adelante con paciencia, sin dejarte desanimar por la prisa.",
+            "en": "You accepted the challenge to keep going with patience, without letting yourself be discouraged by haste.",
+            "pt": "Você aceitou o desafio de seguir em frente com paciência, sem se deixar desanimar pela pressa.",
+            "fr": "Tu as accepté le défi de continuer avec patience, sans te laisser décourager par l'empressement."
+          },
+          "verses": [
+            "Hebreos 12:1"
+          ],
+          "reflectionHeader": {
+            "es": "Paso a paso",
+            "en": "Step by Step",
+            "pt": "Passo a Passo",
+            "fr": "Pas à Pas"
+          },
+          "reflection": {
+            "es": "La vida cristiana no es una carrera de velocidad, sino de resistencia. Al despojarnos de las cargas innecesarias hoy, nos preparamos para correr con mayor ligereza y gozo el día de mañana.",
+            "en": "The Christian life is not a sprint, but a race of endurance. By stripping away unnecessary burdens today, we prepare ourselves to run with greater lightness and joy tomorrow.",
+            "pt": "A vida cristã não é uma corrida de velocidade, mas de resistência. Ao nos despojarmos das cargas desnecessárias hoje, nos preparamos para correr com maior leveza e alegria o dia de amanhã.",
+            "fr": "La vie chrétienne n'est pas un sprint, mais une course d'endurance. En nous dépouillant des fardeaux inutiles aujourd'hui, nous nous préparons à courir avec plus de légèreté et de joie demain."
           }
         }
       ]
